@@ -139,6 +139,8 @@ def read_lines(path: Path) -> list[dict]:
 def append_lines(path: Path, items: list[dict]) -> None:
     path.parent.mkdir(exist_ok=True)
     with path.open("a", encoding="utf-8", newline="\n") as f:
+        if f.tell() and not path.read_bytes().endswith(b"\n"):
+            f.write("\n")  # the last line lost its newline; never join a new record onto it
         for it in items:
             f.write(json.dumps(it, ensure_ascii=False, separators=(",", ":")) + "\n")
 
@@ -426,7 +428,8 @@ def sync_calendar(root: Path, incoming: dict, today: str | None = None) -> dict:
     fresh = []
     lost = []  # events that leave the calendar here; kept in calendar/dropped.jsonl (retention, 18 Nov 2026)
     for e in incoming.get("events", []):
-        if e["date"] < today and e["id"] not in before and not e.get("occurred"):
+        past = _is_time(f"{e['date']}T00:00:00Z") and e["date"] < today  # an unreadable date is kept for check
+        if past and e["id"] not in before and not e.get("occurred"):
             lost.append(("first_seen_past", {**e, "origin": origin}))
             continue  # an expiry already past when first seen
         prev = before.get(e["id"], {})
@@ -631,7 +634,7 @@ def register(draft_path: Path, root: Path = ROOT, when: str | None = None) -> li
     regs = registers.ids(root / "doctrine")
     when = when or now_utc()
     existing = {f.get("id") for f in read_lines(root / FORECASTS)}
-    ready, problems = [], []
+    ready, problems, batch = [], [], set()
     for d in doc["drafts"]:
         if not d.get("approved") or d.get("registered_at"):
             continue
@@ -640,6 +643,10 @@ def register(draft_path: Path, root: Path = ROOT, when: str | None = None) -> li
         if item["id"] in existing:
             problems.append(f"{item['id']}: already in the ledger")
             continue
+        if item["id"] in batch:
+            problems.append(f"{item['id']}: approved twice in this drafts file")
+            continue
+        batch.add(item["id"])
         errs = forecast_problems(item, regs)
         if errs:
             problems += [f"{item['id']}: {e}" for e in errs]
