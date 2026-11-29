@@ -139,10 +139,8 @@ class CalendarSyncInput(unittest.TestCase):
                 verdict.sync_calendar(self.tmp, {"source": "headwind", "events": events}, today=TODAY)
                 self.assertIn(needle, " ".join(verdict.calendar_problems(self.tmp, self.regs)))
 
-    @unittest.expectedFailure
     def test_a_date_not_written_yyyy_mm_dd_is_not_filed_as_already_past(self):
-        # Known bug: sync_calendar compares e["date"] < today as strings, so "20/12/2026" sorts before "2026-..." and
-        # a future event is recorded as first_seen_past and left out, with nothing for the check to report.
+        # "20/12/2026" sorts before "2026-..." as a string; it must not be recorded as first_seen_past and left out.
         ev = {"id": "2026-12-20-x", "date": "20/12/2026", "title": "t", "kind": "rule_date",
               "source": {"publisher": "P", "url": "https://example.org"}}
         try:

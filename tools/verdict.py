@@ -428,7 +428,8 @@ def sync_calendar(root: Path, incoming: dict, today: str | None = None) -> dict:
     fresh = []
     lost = []  # events that leave the calendar here; kept in calendar/dropped.jsonl (retention, 18 Nov 2026)
     for e in incoming.get("events", []):
-        if e["date"] < today and e["id"] not in before and not e.get("occurred"):
+        past = _is_time(f"{e['date']}T00:00:00Z") and e["date"] < today  # an unreadable date is kept for check
+        if past and e["id"] not in before and not e.get("occurred"):
             lost.append(("first_seen_past", {**e, "origin": origin}))
             continue  # an expiry already past when first seen
         prev = before.get(e["id"], {})
