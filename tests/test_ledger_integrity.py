@@ -163,10 +163,8 @@ class Writes(unittest.TestCase):
         path.write_text('{"id":"a"}\n\n{"id":"b"}\n', encoding="utf-8")
         self.assertEqual([r["id"] for r in verdict.read_lines(path)], ["a", "b"])
 
-    @unittest.expectedFailure
     def test_append_to_a_file_without_a_final_newline_keeps_both_records(self):
-        # Known bug: append_lines opens the file in "a" mode and writes straight after the last byte, so a ledger
-        # file whose last line lost its newline gets the new record joined onto that line.
+        # A ledger file whose last line lost its newline must not get the new record joined onto that line.
         path = self.tmp / "ledger" / "x.jsonl"
         path.parent.mkdir()
         path.write_text('{"id":"a"}', encoding="utf-8")

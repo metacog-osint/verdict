@@ -139,6 +139,8 @@ def read_lines(path: Path) -> list[dict]:
 def append_lines(path: Path, items: list[dict]) -> None:
     path.parent.mkdir(exist_ok=True)
     with path.open("a", encoding="utf-8", newline="\n") as f:
+        if f.tell() and not path.read_bytes().endswith(b"\n"):
+            f.write("\n")  # the last line lost its newline; never join a new record onto it
         for it in items:
             f.write(json.dumps(it, ensure_ascii=False, separators=(",", ":")) + "\n")
 
