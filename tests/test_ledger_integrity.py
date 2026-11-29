@@ -207,17 +207,15 @@ class Writes(unittest.TestCase):
         self.assertIn("already in the ledger", str(cm.exception))
         self.assertEqual(self.raw(verdict.FORECASTS), ledger)
 
-    @unittest.expectedFailure
     def test_the_same_id_twice_in_one_drafts_file_is_not_registered_twice(self):
-        # Known bug: register checks each draft only against the ledger as read before the batch, so two approved
-        # drafts with one id are both appended; `check` reports the duplicate only afterwards.
+        # Two approved drafts with one id are refused like an id already in the ledger: nothing is registered.
         self.write_drafts((APPROVER, self.item(1)), (APPROVER, self.item(1, probability=0.65)))
-        try:
+        drafts = self.drafts.read_bytes()
+        with self.assertRaises(SystemExit) as cm:
             verdict.register(self.drafts, self.tmp, when=WHEN)
-        except SystemExit:
-            pass  # refused: fine
-        ids = [f["id"] for f in verdict.read_lines(self.tmp / verdict.FORECASTS)]
-        self.assertEqual(len(ids), len(set(ids)))
+        self.assertIn("approved twice", str(cm.exception))
+        self.assertIsNone(self.raw(verdict.FORECASTS))
+        self.assertEqual(self.drafts.read_bytes(), drafts)
 
     def test_ingest_counts_add_up_and_skip_past_duplicate_and_incomplete_items(self):
         good = self.item(1)

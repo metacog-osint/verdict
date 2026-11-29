@@ -633,7 +633,7 @@ def register(draft_path: Path, root: Path = ROOT, when: str | None = None) -> li
     regs = registers.ids(root / "doctrine")
     when = when or now_utc()
     existing = {f.get("id") for f in read_lines(root / FORECASTS)}
-    ready, problems = [], []
+    ready, problems, batch = [], [], set()
     for d in doc["drafts"]:
         if not d.get("approved") or d.get("registered_at"):
             continue
@@ -642,6 +642,10 @@ def register(draft_path: Path, root: Path = ROOT, when: str | None = None) -> li
         if item["id"] in existing:
             problems.append(f"{item['id']}: already in the ledger")
             continue
+        if item["id"] in batch:
+            problems.append(f"{item['id']}: approved twice in this drafts file")
+            continue
+        batch.add(item["id"])
         errs = forecast_problems(item, regs)
         if errs:
             problems += [f"{item['id']}: {e}" for e in errs]
