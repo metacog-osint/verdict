@@ -3,12 +3,15 @@
 Every event the calendar held, and every event the origin sent, must end up either in calendar/events.json or in
 calendar/dropped.jsonl: a sync never loses one silently. Run as a plain script or with unittest.
 """
+import contextlib
+import io
 import json
 import shutil
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -149,6 +152,54 @@ class CalendarSyncInput(unittest.TestCase):
             return  # refused loudly: fine
         self.assertNotIn(ev["id"], {d["id"] for d in self.dropped()})
         self.assertTrue(verdict.calendar_problems(self.tmp, self.regs), "a bad date must fail the check")
+
+
+    def test_an_empty_list_from_an_origin_with_future_events_is_refused_and_changes_nothing(self):
+        for origin in ("cordon", "headwind"):
+            with self.subTest(origin):
+                cal, drop = self.raw(verdict.CALENDAR), self.raw(verdict.DROPPED)
+                with self.assertRaises(verdict.SyncRefused):
+                    verdict.sync_calendar(self.tmp, {"source": origin, "events": []}, today=TODAY, expect=origin)
+                self.assertEqual((self.raw(verdict.CALENDAR), self.raw(verdict.DROPPED)), (cal, drop))
+
+    def test_a_payload_naming_another_program_is_refused_and_changes_nothing(self):
+        cal, drop = self.raw(verdict.CALENDAR), self.raw(verdict.DROPPED)
+        incoming = load("cordon_incoming.json")
+        for named in ("headwind", None):
+            with self.subTest(source=named):
+                payload = {**incoming, "source": named} if named else {"events": incoming["events"]}
+                with self.assertRaises(verdict.SyncRefused):
+                    verdict.sync_calendar(self.tmp, payload, today=TODAY, expect="cordon")
+                self.assertEqual((self.raw(verdict.CALENDAR), self.raw(verdict.DROPPED)), (cal, drop))
+
+    def test_a_normal_sync_with_the_expected_source_still_merges(self):
+        r = verdict.sync_calendar(self.tmp, load("cordon_incoming.json"), today=TODAY, expect="cordon")
+        self.assertEqual(r["added"], ["2026-11-18-cdc-malaria-yemen-removed", "2027-03-31-easa-czib-2026-07"])
+        self.assertEqual(r["dropped"], ["2027-02-28-easa-czib-2026-06"])
+
+    def cli_sync(self, payload: dict, name: str = "cordon") -> tuple[int, str]:
+        """Run `calendar --sync <name>` against this temp root, with <name> served from a local file."""
+        src = self.tmp / "served.json"
+        src.write_text(json.dumps(payload), encoding="utf-8")
+        err = io.StringIO()
+        with mock.patch.object(verdict, "ROOT", self.tmp), \
+                mock.patch.dict(verdict.SYNC_SOURCES, {name: str(src)}), \
+                contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(err):
+            code = verdict.main(["calendar", "--sync", name])
+        return code, err.getvalue()
+
+    def test_the_sync_command_checks_the_payload_names_the_program_asked_for(self):
+        cal, drop = self.raw(verdict.CALENDAR), self.raw(verdict.DROPPED)
+        code, err = self.cli_sync({**load("cordon_incoming.json"), "source": "headwind"}, name="cordon")
+        self.assertEqual(code, 1)
+        self.assertIn("refused", err)
+        self.assertEqual((self.raw(verdict.CALENDAR), self.raw(verdict.DROPPED)), (cal, drop))
+        code, err = self.cli_sync({"source": "cordon", "events": []}, name="cordon")
+        self.assertEqual(code, 1)
+        self.assertIn("sent no events", err)
+        self.assertEqual((self.raw(verdict.CALENDAR), self.raw(verdict.DROPPED)), (cal, drop))
+        code, _ = self.cli_sync(load("cordon_incoming.json"), name="cordon")
+        self.assertIn("2027-03-31-easa-czib-2026-07", self.events())
 
 
 if __name__ == "__main__":

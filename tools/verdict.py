@@ -398,7 +398,11 @@ def record_dropped(root: Path, lost: list, today: str) -> int:
     return len(new)
 
 
-def sync_calendar(root: Path, incoming: dict, today: str | None = None) -> dict:
+class SyncRefused(ValueError):
+    """A calendar sync that would trust a payload it should not; nothing has been written."""
+
+
+def sync_calendar(root: Path, incoming: dict, today: str | None = None, expect: str | None = None) -> dict:
     """Merge another program's dated events (Cordon's or Headwind's data/events.json) into calendar/events.json.
 
     Events from that origin dated today or later are replaced by the incoming set; past ones stay as history.
@@ -411,9 +415,15 @@ def sync_calendar(root: Path, incoming: dict, today: str | None = None) -> dict:
     - an event carries a forecast only when it is dated on or before that forecast's known_at, so the next date is
       never linked to a forecast about this one, and a link that breaks the rule is removed;
     - an event a forecast is linked to is never dropped, whatever its date: it is the date that forecast is about.
+
+    Two payloads are refused with SyncRefused before anything is written: one whose `source` is not `expect` (the
+    program the sync was asked for), and an empty event list that would drop future events of that origin (an
+    origin that briefly serves nothing must not empty its part of the calendar).
     """
     today = today or now_utc()[:10]
     origin = incoming.get("source", "unknown")
+    if expect is not None and origin != expect:
+        raise SyncRefused(f"payload names source {origin!r}, but the sync was asked for {expect!r}: nothing changed")
     path = root / CALENDAR
     cal = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"events": []}
     before = {e["id"]: e for e in cal["events"]}
@@ -461,6 +471,10 @@ def sync_calendar(root: Path, incoming: dict, today: str | None = None) -> dict:
                     continue
                 kept_linked.append(e["id"])
         kept.append(e)
+    stopped = [e["id"] for reason, e in lost if reason == "origin_stopped_sending"]
+    if not incoming.get("events") and stopped:
+        raise SyncRefused(f"{origin} sent no events, which would drop {len(stopped)} future event(s) of that origin "
+                          f"({', '.join(stopped[:5])}{', ...' if len(stopped) > 5 else ''}): nothing changed")
     cal["events"] = sorted(kept + fresh, key=lambda e: (e["date"], e["id"]))
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(cal, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
@@ -892,7 +906,12 @@ def main(argv=None) -> int:
                     incoming = json.loads(r.read(4_000_000))
             else:
                 incoming = json.loads(Path(a.sync).read_text(encoding="utf-8"))
-            print(json.dumps(sync_calendar(ROOT, incoming)))
+            expect = next((name for name, url in SYNC_SOURCES.items() if url == a.sync), None)
+            try:
+                print(json.dumps(sync_calendar(ROOT, incoming, expect=expect)))
+            except SyncRefused as e:
+                print(f"Calendar sync refused: {e}", file=sys.stderr)
+                return 1
         errs = calendar_problems(ROOT, registers.ids(ROOT / "doctrine"))
         for e in errs:
             print("  -", e)
