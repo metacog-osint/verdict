@@ -1,0 +1,9 @@
+{
+  "events": [
+    {"id": "2026-11-16-easa-czib-2026-04", "date": "2026-11-16", "title": "EASA conflict-zone bulletin CZIB-2026-04-R2 (airspace of Iran) expires unless renewed", "kind": "bulletin_expiry", "countries": ["IR"], "source": {"publisher": "EASA", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs", "descriptor": "CZIB-2026-04-R2, valid until 2026-11-16 (read by Cordon)"}, "ref": "CZIB-2026-04", "origin": "cordon", "added": "2026-10-31"},
+    {"id": "2026-12-01-xx-legislative", "date": "2026-12-01", "title": "Test country: parliamentary election", "kind": "election", "countries": ["FR"], "source": {"publisher": "Test electoral commission", "url": "https://example.org/election"}, "added": "2026-10-31"},
+    {"id": "2026-12-09-fomc-decision", "date": "2026-12-09", "title": "Federal Reserve FOMC rate decision", "kind": "rule_date", "countries": ["US"], "source": {"publisher": "Board of Governors of the Federal Reserve System", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"}, "ref": "FOMC", "origin": "headwind", "added": "2026-11-15"},
+    {"id": "2027-01-31-easa-czib-2026-05", "date": "2027-01-31", "title": "EASA conflict-zone bulletin CZIB-2026-05-R3 (airspace of Iraq) expires unless renewed", "kind": "bulletin_expiry", "countries": ["IQ"], "source": {"publisher": "EASA", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"}, "ref": "CZIB-2026-05", "origin": "cordon", "added": "2026-11-17"},
+    {"id": "2027-02-28-easa-czib-2026-06", "date": "2027-02-28", "title": "EASA conflict-zone bulletin CZIB-2026-06-R3 (airspace of Lebanon) expires unless renewed", "kind": "bulletin_expiry", "countries": ["LB"], "source": {"publisher": "EASA", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"}, "ref": "CZIB-2026-06", "origin": "cordon", "added": "2026-11-17"}
+  ]
+}

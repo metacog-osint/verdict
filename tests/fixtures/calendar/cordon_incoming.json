@@ -1,0 +1,9 @@
+{
+  "source": "cordon",
+  "events": [
+    {"id": "2026-11-10-easa-czib-2026-08", "date": "2026-11-10", "title": "EASA conflict-zone bulletin CZIB-2026-08-R3 (airspace of Jordan) expires unless renewed", "kind": "bulletin_expiry", "countries": ["JO"], "source": {"publisher": "EASA", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"}, "ref": "CZIB-2026-08"},
+    {"id": "2026-11-18-cdc-malaria-yemen-removed", "date": "2026-11-18", "title": "Malaria in Yemen: CDC removed its level 2 travel health notice", "kind": "advisory_change", "occurred": true, "countries": ["YE"], "source": {"publisher": "US Centers for Disease Control and Prevention (CDC), Travelers' Health", "url": "https://wwwnc.cdc.gov/travel/notices/level2/malaria-yemen"}, "ref": "CDC"},
+    {"id": "2027-01-31-easa-czib-2026-05", "date": "2027-01-31", "title": "EASA conflict-zone bulletin CZIB-2026-05-R3 (airspace of Iraq) expires unless renewed", "kind": "bulletin_expiry", "countries": ["IQ"], "source": {"publisher": "EASA", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"}, "ref": "CZIB-2026-05"},
+    {"id": "2027-03-31-easa-czib-2026-07", "date": "2027-03-31", "title": "EASA conflict-zone bulletin CZIB-2026-07R4 (airspace of the Persian Gulf and Gulf of Oman) expires unless renewed", "kind": "bulletin_expiry", "countries": ["BH", "KW", "QA", "OM", "AE"], "source": {"publisher": "EASA", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"}, "ref": "CZIB-2026-07"}
+  ]
+}

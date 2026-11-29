@@ -16,7 +16,11 @@ jobs:
       - name: Doctrine kit copy and registers (tic-doctrine)
         run: python doctrine/kit/tic.py kitcheck && python doctrine/kit/tic.py registers doctrine
       - name: Tests
-        run: python tests/test_verdict.py && python tests/test_direction_record.py && python tests/test_vis_record.py
+        run: |
+          python tests/test_verdict.py && python tests/test_direction_record.py && python tests/test_vis_record.py
+          python tests/test_ledger_integrity.py
+          python tests/test_calendar_sync.py
+          python tests/test_site_data.py
       - name: Ledger valid, linted, and append-only since the previous commit
         env:
           BASE: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || github.event.before }}
