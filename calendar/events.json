@@ -1152,6 +1152,24 @@
       "added": "2026-11-18"
     },
     {
+      "id": "2026-12-01-canada-sa-update",
+      "date": "2026-12-01",
+      "title": "Saudi Arabia: Canada's travel advice: Risk level section – Avoid all travel to King Abdullah Financial District, in Riyadh",
+      "kind": "advisory_change",
+      "countries": [
+        "SA"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/saudi-arabia",
+        "descriptor": "Canada's own update note of 2026-12-01T11:51:31Z (read by Cordon)"
+      },
+      "ref": "SA",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-01"
+    },
+    {
       "id": "2026-12-04-fao-ffpi-release",
       "date": "2026-12-04",
       "title": "FAO Food Price Index monthly release (2026-11 data)",
