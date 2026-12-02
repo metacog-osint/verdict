@@ -1152,6 +1152,42 @@
       "added": "2026-11-18"
     },
     {
+      "id": "2026-12-01-canada-om-level",
+      "date": "2026-12-01",
+      "title": "Oman: Canada's travel advisory lowered from \"Avoid non-essential travel\" to \"Exercise a high degree of caution\" (Canada's note: Risk level section – Exercise a high degree of caution in Oman, avoid all travel to the border with Yemen)",
+      "kind": "advisory_change",
+      "countries": [
+        "OM"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/oman",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "OM",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-02"
+    },
+    {
+      "id": "2026-12-01-canada-om-regional",
+      "date": "2026-12-01",
+      "title": "Oman: Canada added regional advisories (Canada's note: Risk level section – Exercise a high degree of caution in Oman, avoid all travel to the border with Yemen)",
+      "kind": "advisory_change",
+      "countries": [
+        "OM"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/oman",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "OM",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-02"
+    },
+    {
       "id": "2026-12-01-canada-sa-update",
       "date": "2026-12-01",
       "title": "Saudi Arabia: Canada's travel advice: Risk level section – Avoid all travel to King Abdullah Financial District, in Riyadh",
