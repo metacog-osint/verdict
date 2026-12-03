@@ -11,7 +11,7 @@
   "missed": 0
  },
  "next_score": "2026-12-03",
- "source": "https://raw.githubusercontent.com/metacog-osint/cop/direction-log/direction-log.jsonl",
+ "source": "https://cop.theintelligence.company/data/direction-log.jsonl",
  "rules": [
   {
    "rule": "1",
