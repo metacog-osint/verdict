@@ -1206,6 +1206,24 @@
       "added": "2026-12-01"
     },
     {
+      "id": "2026-12-02-cdc-yellow-fever-venezuela-new",
+      "date": "2026-12-02",
+      "title": "Yellow Fever in Venezuela: CDC issued a level 2 travel health notice (Practice Enhanced Precautions)",
+      "kind": "advisory_change",
+      "countries": [
+        "VE"
+      ],
+      "source": {
+        "publisher": "US Centers for Disease Control and Prevention (CDC), Travelers' Health",
+        "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "yellow-fever-venezuela",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-03"
+    },
+    {
       "id": "2026-12-04-fao-ffpi-release",
       "date": "2026-12-04",
       "title": "FAO Food Price Index monthly release (2026-11 data)",
