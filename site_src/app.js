@@ -27,6 +27,23 @@
   function when(iso) { return iso ? T.format(iso) : "—"; }
   function pct(p) { return Math.round(p * 100) + "%"; }
   function link(url, text) { return url ? h("a", { href: url, rel: "noopener" }, [text || url]) : text; }
+  /* The site an evidence link is on ("federalregister.gov"), or null. */
+  function host(url) {
+    try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return null; }
+  }
+  /* How far a forecast is settled, in plain words, read only from its own fields: status (open, resolved,
+   * superseded, cancelled), outcome, and the evidence link its resolution cites. The ledger's own word goes in the
+   * hover text. */
+  function stateLabel(r) {
+    if (r.status === "resolved") {
+      var where = host(r.evidence);
+      return { text: "Settled: " + (r.outcome ? "it happened" : "it did not happen") + (where ? ", checked against " + where : ""),
+        title: "Status: resolved. Scored against the evidence its resolution cites." };
+    }
+    if (r.status === "superseded") return { text: "Replaced by a correction", title: "Status: superseded. A later ledger line replaces this one; both stay public." };
+    if (r.status === "cancelled") return { text: "Withdrawn", title: "Status: cancelled. Not scored." };
+    return { text: "Open forecast, not settled yet", title: "Status: open. A forecast, not a finding; it is scored once its rule can be checked." };
+  }
 
   var tip = h("div", { "class": "tip", role: "tooltip", hidden: "" });
   document.body.append(tip);
@@ -44,15 +61,19 @@
   function tiles(rows, scores) {
     var open = rows.filter(function (r) { return r.status === "open"; });
     var all = (scores.by_program || {}).all;
-    var next = open.map(function (r) { return r.event_date; }).filter(Boolean).sort()[0];
+    var today = new Date().toISOString().slice(0, 10);
+    var dates = open.map(function (r) { return r.event_date; }).filter(Boolean).sort();
+    var next = dates.filter(function (d) { return d >= today; })[0];
+    var waiting = dates.filter(function (d) { return d < today; }).length;
     var box = document.getElementById("tiles");
     box.replaceChildren(
       tile(rows.length, "forecasts registered"),
-      tile(open.length, "open"),
-      tile(scores.resolved || 0, "resolved"),
-      tile(all ? all.brier.toFixed(3) : "—", all ? "Brier score (0 is perfect)" : "Brier score: after the first resolutions"),
-      tile(next ? day(next) : "—", "next event decided"));
-    function tile(n, l) { return h("div", { "class": "tile" }, [h("div", { "class": "n" }, [n]), h("div", { "class": "l" }, [l])]); }
+      tile(open.length, waiting ? "open (" + waiting + " past their date, waiting to be checked)" : "open, not settled yet"),
+      tile(scores.resolved || 0, "settled and scored"),
+      tile(all ? all.brier.toFixed(3) : "—", all ? "Brier score: average miss, 0 is perfect" : "Brier score: after the first forecasts settle",
+        "Brier score: the mean squared gap between the chance given and what happened"),
+      tile(next ? day(next) : "—", "next event to be decided"));
+    function tile(n, l, title) { return h("div", { "class": "tile", title: title }, [h("div", { "class": "n" }, [n]), h("div", { "class": "l" }, [l])]); }
   }
 
   function board(rows) {
@@ -84,10 +105,11 @@
         stroke: "var(--mark)", "stroke-width": 2 }));
       track.append(dot);
       var lines = [h("b", null, [r.title]),
+        h("div", null, [stateLabel(r).text]),
         h("div", null, [pct(r.probability) + ": " + r.likelihood]),
         h("div", { "class": "muted" }, ["Confidence: " + (r.confidence || "—")]),
         h("div", null, ["Settles on: " + (r.rule || "—")]),
-        r.check_after ? h("div", null, ["Checked only after " + when(r.check_after)]) : null,
+        r.check_after ? h("div", null, ["Can be checked only after " + when(r.check_after)]) : null,
         r.cluster ? h("div", { "class": "muted" }, ["Scored as one with " + (r.cluster.size - 1) + " linked questions"]) : null,
         h("div", { "class": "muted" }, ["Registered " + when(r.published_at)])].filter(Boolean);
       row.addEventListener("mousemove", function (ev) { showTip(ev, lines); });
@@ -115,7 +137,7 @@
     });
     svg.append(s("line", { x1: X(0), y1: Y(0), x2: X(1), y2: Y(1), stroke: "var(--diag)", "stroke-dasharray": "4 4" }));
     var mid = Y(0.5);
-    svg.append(s("text", { x: X(0.5), y: W - 4, "text-anchor": "middle", "font-size": 11, fill: "var(--muted)" }, ["probability we gave"]));
+    svg.append(s("text", { x: X(0.5), y: W - 4, "text-anchor": "middle", "font-size": 11, fill: "var(--muted)" }, ["chance we gave"]));
     svg.append(s("text", { x: 10, y: mid, "text-anchor": "middle", "font-size": 11, fill: "var(--muted)",
       transform: "rotate(-90 10 " + mid + ")" }, ["how often it happened"]));
     if (done.length) {
@@ -126,11 +148,11 @@
         var mp = g.reduce(function (a, r) { return a + r.probability; }, 0) / g.length;
         var mo = g.reduce(function (a, r) { return a + r.outcome; }, 0) / g.length;
         svg.append(s("circle", { cx: X(mp), cy: Y(mo), r: 4 + Math.sqrt(g.length) * 2, fill: "var(--mark-soft)", stroke: "var(--mark)",
-          "stroke-width": 2 }, [s("title", null, [g.length + " forecasts near " + pct(mp) + "; " + pct(mo) + " happened"])]));
+          "stroke-width": 2 }, [s("title", null, [g.length + (g.length === 1 ? " forecast near " : " forecasts near ") + pct(mp) + "; " + pct(mo) + " happened"])]));
       });
     }
     box.replaceChildren(svg);
-    if (!done.length) box.append(h("p", { "class": "empty" }, ["Fills in as forecasts resolve (the first on 6 Nov 2026)."]));
+    if (!done.length) box.append(h("p", { "class": "empty" }, ["Fills in as forecasts settle (the first on 6 Nov 2026)."]));
     var sc = document.getElementById("scores");
     var progs = Object.keys(scores.by_program || {});
     if (!progs.length) { sc.replaceChildren(); return; }
@@ -140,7 +162,7 @@
     var why = [];
     function skillCell(v, held) {
       if (held && why.indexOf(held) < 0) why.push(held);
-      return held ? "held" : v == null ? "—" : v.toFixed(2);
+      return held ? h("span", { title: "Withheld: " + held }, ["not yet (too few)"]) : v == null ? "—" : v.toFixed(2);
     }
     progs.forEach(function (p) {
       var x = scores.by_program[p];
@@ -152,8 +174,10 @@
         h("td", null, [skillCell(x.skill_vs_reference, x.skill_vs_reference == null && x.reference_withheld)])]));
     });
     sc.replaceChildren.apply(sc, [h("table", { "class": "scores-table" }, [
-      h("thead", null, [h("tr", null, [h("th", null, ["Program"]), h("th", null, ["Resolved"]), h("th", null, ["Brier"]),
-        h("th", null, ["Skill vs base rate"]), h("th", null, ["Skill vs reference"])])]), tb])].concat(why.map(function (t) {
+      h("thead", null, [h("tr", null, [h("th", null, ["Program"]), h("th", null, ["Settled"]),
+        h("th", { title: "Brier score: 0 is perfect, 0.25 is a coin toss on every question" }, ["Brier"]),
+        h("th", { title: "Skill vs base rate: how much better than always forecasting how often such events happened (above 0 is better)" }, ["Better than the base rate"]),
+        h("th", { title: "Skill vs reference: how much better than a plain rule's number, such as a market or no change (above 0 is better)" }, ["Better than a plain rule"])])]), tb])].concat(why.map(function (t) {
       return h("p", { "class": "scores-note" }, [t]);
     })));
   }
@@ -173,7 +197,8 @@
           has ? h("span", { "class": "chip" }, [ev.forecast_ids.length === 1 ? "1 forecast" : ev.forecast_ids.length + " forecasts"]) : null,
           ev.occurred ? h("span", { "class": "chip" }, ["happened"]) : null,
           ev.origin === "cordon" ? h("a", { "class": "chip", href: "https://cordon.theintelligence.company/" }, ["from Cordon"]) : null,
-          ev.verified === false ? h("span", { "class": "chip conf" }, ["date unconfirmed"]) : null]),
+          ev.verified === false ? h("span", { "class": "chip conf", title: "verified: false. The date comes from secondary reporting." }, ["date unconfirmed"])
+            : ev.verified === true ? h("span", { "class": "chip", title: "verified: true. The date was read on the source this event cites." }, ["date checked at source"]) : null]),
         ]);
       ul.append(li);
       if (!next && String(ev.date || "").slice(0, 10) >= today) next = li;
@@ -193,6 +218,7 @@
     var box = document.getElementById("list");
     box.replaceChildren.apply(box, rows.map(function (r) {
       var status = r.status === "resolved" ? (r.outcome ? "✓ happened" : "✗ did not happen") : r.status;
+      var state = stateLabel(r);
       var dl = h("dl", null, [
         h("dt", null, ["Bottom line"]), h("dd", null, [r.summary || "—"]),
         h("dt", null, ["Settles on"]), h("dd", null, [r.rule || "—"]),
@@ -201,10 +227,10 @@
         r.cluster ? h("dt", null, ["Scored with"]) : null,
         r.cluster ? h("dd", null, ["One of " + r.cluster.size + " linked questions scored as one, each counting 1/" + r.cluster.size +
           " (declared " + when(r.cluster.declared_at) + ", before any could be known): " + (r.cluster.reason || "")]) : null,
-        r.reference ? h("dt", null, ["Reference"]) : null,
+        r.reference ? h("dt", { title: "Reference" }, ["Plain-rule comparison"]) : null,
         r.reference ? h("dd", null, [pct(r.reference.probability) + ", from " + (r.reference.basis || "—")]) : null,
-        h("dt", null, ["Settling source"]), h("dd", null, [r.resolution_source || "—"]),
-        h("dt", null, ["Void if"]), h("dd", null, [r.void_if || "—"]),
+        h("dt", { title: "Settling source" }, ["Source that settles it"]), h("dd", null, [r.resolution_source || "—"]),
+        h("dt", { title: "Void if" }, ["Does not count if"]), h("dd", null, [r.void_if || "—"]),
         h("dt", null, ["Alternatives considered"]), h("dd", null, [h("ul", null, r.alternatives.map(function (a) {
           return h("li", null, [a.hypothesis + " (tell apart by " + a.tell_apart + ")"]); }))]),
         h("dt", null, ["Sources"]), h("dd", null, [h("ul", null, r.sources.map(function (x) {
@@ -212,13 +238,14 @@
         h("dt", null, ["To raise confidence"]), h("dd", null, [r.raise_by.join("; ") || "—"]),
         h("dt", null, ["Registered"]), h("dd", null, [when(r.published_at) + (r.approved_by ? ", number set by " + r.approved_by : "")])]);
       if (r.status === "resolved") {
-        dl.append(h("dt", null, ["Resolved"]), h("dd", null, [when(r.resolved_at) + ": " + status + ", Brier " + r.brier.toFixed(3) + " ",
-          link(r.evidence, "evidence")]));
+        dl.append(h("dt", { title: "Resolved" }, ["Settled"]), h("dd", null, [when(r.resolved_at) + ": " + status + ", Brier " + r.brier.toFixed(3) + ". ",
+          link(r.evidence, "Evidence" + (host(r.evidence) ? " (" + host(r.evidence) + ")" : ""))]));
       }
       return h("details", { "class": "item" }, [
         h("summary", null, [h("span", { "class": "p" }, [pct(r.probability)]), h("span", null, [r.title]),
-          h("span", { "class": "chip" }, [r.likelihood]), h("span", { "class": "chip conf" }, [(r.confidence || "—") + " confidence"]),
-          h("span", { "class": "chip" }, [status])]),
+          h("span", { "class": "chip", title: "Likelihood word (ICD 203)" }, [r.likelihood]),
+          h("span", { "class": "chip conf", title: "Confidence: how solid the evidence behind the number is, rated apart from the chance" }, [(r.confidence || "—") + " confidence"]),
+          h("span", { "class": "chip state", title: state.title }, [state.text])]),
         h("div", { "class": "item-body" }, [dl])]);
     }));
   }
@@ -248,15 +275,17 @@
       tb.append(h("tr", null, [h("th", { scope: "row" }, [x.label]), h("td", null, [num(x.scored)]), h("td", null, [num(x.held)]),
         h("td", { title: r.basis }, [r.share == null ? "—" : pct(r.share) + " of " + r.n]),
         h("td", null, [num(x.faded)]), h("td", null, [num(x.reversed)]),
-        h("td", null, [x.skill != null ? x.skill.toFixed(2) : x.scored > 0 ? "held" : "—"])]));
+        h("td", null, [x.skill != null ? x.skill.toFixed(2) : x.scored > 0 ? h("span", { title: "Withheld: " + (x.skill_withheld || "too few calls") }, ["not yet (too few)"]) : "—"])]));
       if (x.scored > 0) {
         notes.push(x.label + ": press alone " + x.press_only.held + " of " + x.press_only.scored + " held; with another layer " +
           x.with_other_layers.held + " of " + x.with_other_layers.scored + ". Layers: " + Object.keys(x.layers).join(", ") +
           (x.void ? ". Void: " + x.void : "") + (x.pending ? ". Waiting: " + x.pending : "") + ".");
       }
     });
-    var table = h("table", { "class": "scores-table" }, [h("thead", null, [h("tr", null, ["Word", "Scored", "Held", "No word",
-      "Faded", "Reversed", "Skill"].map(function (t) { return h("th", { scope: "col" }, [t]); }))]), tb]);
+    var heads = [["Word"], ["Scored"], ["Held", "Still there a week later"], ["No word", "Where no word was given: how often the same layers moved"],
+      ["Faded"], ["Reversed"], ["Skill", "Against the no-word rate (above 0 is better)"]];
+    var table = h("table", { "class": "scores-table" }, [h("thead", null, [h("tr", null, heads.map(function (t) {
+      return h("th", { scope: "col", title: t[1] }, [t[0]]); }))]), tb]);
     box.replaceChildren.apply(box, [h("div", { "class": "table-scroll" }, [table])].concat(notes.concat(why).map(function (t) {
       return h("p", { "class": "scores-note" }, [t]);
     })));
@@ -282,10 +311,11 @@
         h("td", null, [f3(c.brier)]), h("td", null, [c.base_rate == null ? "—" : pct(c.base_rate)]), h("td", null, [skill(c)])]);
     }
     function table(head, rows) {
+      var tips = { Limit: "Threshold", "Base rate": "How often the event happened in this sample", Brier: "0 is perfect" };
       return h("div", { "class": "table-scroll" }, [h("table", { "class": "scores-table" }, [h("thead", null, [h("tr", null,
-        head.map(function (t) { return h("th", { scope: "col" }, [t]); }))]), h("tbody", null, rows)])]);
+        head.map(function (t) { return h("th", { scope: "col", title: tips[t] }, [t]); }))]), h("tbody", null, rows)])]);
     }
-    var head = ["Hazard", "Threshold", "Forecasts", "Events", "Brier", "Base rate", "Skill"];
+    var head = ["Hazard", "Limit", "Forecasts", "Events", "Brier", "Base rate", "Skill"];
     var all = x.cells.filter(function (c) { return c.lead_days === "all"; });
     var leadRows = x.cells.filter(function (c) { return c.lead_days !== "all"; }).map(function (c) {
       return row(c, name(c) + ", day " + c.lead_days); });
