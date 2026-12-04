@@ -1224,18 +1224,22 @@
       "added": "2026-12-03"
     },
     {
-      "id": "2026-12-04-fao-ffpi-release",
-      "date": "2026-12-04",
-      "title": "FAO Food Price Index monthly release (2026-11 data)",
-      "kind": "data_release",
-      "countries": [],
+      "id": "2026-12-03-canada-mx-update",
+      "date": "2026-12-03",
+      "title": "Mexico: Canada's travel advice, Regional advisory modified: Risk level section – exclusion to the regional advisory for Nuevo León broadened to the whole Monterrey Metropolitan Area",
+      "kind": "advisory_change",
+      "countries": [
+        "MX"
+      ],
       "source": {
-        "publisher": "FAO",
-        "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/mexico",
+        "descriptor": "Canada's own update note of 2026-12-03T19:18:00Z (read by Cordon)"
       },
-      "ref": "FFPI",
-      "origin": "headwind",
-      "added": "2026-11-15"
+      "ref": "MX",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-04"
     },
     {
       "id": "2026-12-04-fr-2026-23412",
@@ -1253,6 +1257,20 @@
       "ref": "2026-23412",
       "origin": "headwind",
       "added": "2026-11-18"
+    },
+    {
+      "id": "2026-12-04-fr-2026-24600",
+      "date": "2026-12-04",
+      "title": "USTR: Technical Corrections to the Harmonized Tariff Schedule of the United States (effective date)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24600/technical-corrections-to-the-harmonized-tariff-schedule-of-the-united-states"
+      },
+      "ref": "2026-24600",
+      "origin": "headwind",
+      "added": "2026-12-04"
     },
     {
       "id": "2026-12-09-fomc-decision",
@@ -1300,6 +1318,240 @@
       "ref": "ECB",
       "origin": "headwind",
       "added": "2026-11-15"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24542",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Malaysia Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "MY"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24542/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24542",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24543",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of the European Union Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24543/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24543",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24544",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Indonesia Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "ID"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24544/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24544",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24545",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Vietnam Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "VN"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24545",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24546",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Singapore Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "SG"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24546/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24546",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24547",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Switzerland Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "CH"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24547/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24547",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24548",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "BD"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24548",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24549",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "CN"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24549",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24550",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "IN"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24550",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24551",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Japan Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "JP"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24551/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24551",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24554",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Thailand Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "TH"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24554/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24554",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24555",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24555",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24558",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "TW"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24558",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-fr-2026-24559",
+      "date": "2027-01-05",
+      "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "KH"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+      },
+      "ref": "2026-24559",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2027-01-08-fao-ffpi-release",
+      "date": "2027-01-08",
+      "title": "FAO Food Price Index monthly release (2026-12 data)",
+      "kind": "data_release",
+      "countries": [],
+      "source": {
+        "publisher": "FAO",
+        "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+      },
+      "ref": "FFPI",
+      "origin": "headwind",
+      "added": "2026-12-04"
     },
     {
       "id": "2027-01-09-fr-2026-22867",
@@ -1652,6 +1904,20 @@
       "added": "2026-11-15"
     },
     {
+      "id": "2027-02-04-fao-ffpi-release",
+      "date": "2027-02-04",
+      "title": "FAO Food Price Index monthly release",
+      "kind": "data_release",
+      "countries": [],
+      "source": {
+        "publisher": "FAO",
+        "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+      },
+      "ref": "FFPI",
+      "origin": "headwind",
+      "added": "2026-12-04"
+    },
+    {
       "id": "2027-02-07-cm-legislative",
       "date": "2027-02-07",
       "title": "Cameroon: parliamentary election (National Assembly)",
@@ -1668,6 +1934,20 @@
       "verified": false,
       "note": "With municipal elections. Press reports a convening decree signed 9 Nov 2026; the decree text was not found on prc.cm.",
       "added": "2026-11-18"
+    },
+    {
+      "id": "2027-03-05-fao-ffpi-release",
+      "date": "2027-03-05",
+      "title": "FAO Food Price Index monthly release",
+      "kind": "data_release",
+      "countries": [],
+      "source": {
+        "publisher": "FAO",
+        "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+      },
+      "ref": "FFPI",
+      "origin": "headwind",
+      "added": "2026-12-04"
     },
     {
       "id": "2027-03-17-fomc-decision",
@@ -1698,6 +1978,20 @@
       "ref": "ECB",
       "origin": "headwind",
       "added": "2026-11-15"
+    },
+    {
+      "id": "2027-04-02-fao-ffpi-release",
+      "date": "2027-04-02",
+      "title": "FAO Food Price Index monthly release",
+      "kind": "data_release",
+      "countries": [],
+      "source": {
+        "publisher": "FAO",
+        "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+      },
+      "ref": "FFPI",
+      "origin": "headwind",
+      "added": "2026-12-04"
     },
     {
       "id": "2027-04-18-fr-presidential-first",
@@ -1860,6 +2154,20 @@
       "verified": false,
       "note": "Announced by the government (Council of Ministers, 1 Jul 2026); the decree convoking the electorate, which fixes the date in law, is not yet published (due by about early Feb 2027).",
       "added": "2026-11-18"
+    },
+    {
+      "id": "2027-05-07-fao-ffpi-release",
+      "date": "2027-05-07",
+      "title": "FAO Food Price Index monthly release",
+      "kind": "data_release",
+      "countries": [],
+      "source": {
+        "publisher": "FAO",
+        "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+      },
+      "ref": "FFPI",
+      "origin": "headwind",
+      "added": "2026-12-04"
     },
     {
       "id": "2027-09-11-ps-legislative",
