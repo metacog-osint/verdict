@@ -1242,6 +1242,24 @@
       "added": "2026-12-04"
     },
     {
+      "id": "2026-12-04-canada-id-update",
+      "date": "2026-12-04",
+      "title": "Indonesia: Canada's travel advice, Regional advisory modified: Risk level section – updated regional advisory for Indonesian Papua",
+      "kind": "advisory_change",
+      "countries": [
+        "ID"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/indonesia",
+        "descriptor": "Canada's own update note of 2026-12-04T21:33:27Z (read by Cordon)"
+      },
+      "ref": "ID",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-05"
+    },
+    {
       "id": "2026-12-04-fr-2026-23412",
       "date": "2026-12-04",
       "title": "USTR: Applications for Inclusion on the Binational Panels Roster Under the United States-Mexico-Canada Agreement (date named in the rule)",
@@ -1634,22 +1652,6 @@
       "verified": false,
       "note": "Announced by Treasury and China's commerce ministry; no single legal instrument sets the date.",
       "added": "2026-10-31"
-    },
-    {
-      "id": "2027-01-12-fr-2026-20341",
-      "date": "2027-01-12",
-      "title": "USTR: Request for Public Comments and Notice of Public Hearing Relating to the Operation of the Agreement Between the United States of America, the United Mexican States, and Canada (date named in the rule)",
-      "kind": "rule_date",
-      "countries": [
-        "CA"
-      ],
-      "source": {
-        "publisher": "US Federal Register (USTR)",
-        "url": "https://www.federalregister.gov/documents/2026/10/05/2026-20341/request-for-public-comments-and-notice-of-public-hearing-relating-to-the-operation-of-the-agreement"
-      },
-      "ref": "2026-20341",
-      "origin": "headwind",
-      "added": "2026-11-16"
     },
     {
       "id": "2027-01-19-fr-2026-23529",
