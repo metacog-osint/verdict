@@ -1338,6 +1338,40 @@
       "added": "2026-11-15"
     },
     {
+      "id": "2026-12-20-monusco-mandate-expires",
+      "date": "2026-12-20",
+      "title": "UN Security Council: MONUSCO mandate expires (resolution 2808)",
+      "kind": "mandate_deadline",
+      "countries": [
+        "CD"
+      ],
+      "source": {
+        "publisher": "UN Security Council (resolution 2808, adopted 19 Dec 2025)",
+        "url": "https://digitallibrary.un.org/record/4096723",
+        "descriptor": "Mandate runs to 20 Dec 2026; date read in search summaries of the adoption record on 6 Dec 2026, resolution text not yet read"
+      },
+      "verified": false,
+      "note": "Mandate end date as stated by the resolution's adoption record; read the resolution text before registering a forecast on a renewal.",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "2026-12-31-aussom-authorization-expires",
+      "date": "2026-12-31",
+      "title": "UN Security Council: AUSSOM authorization expires (resolution 2809)",
+      "kind": "mandate_deadline",
+      "countries": [
+        "SO"
+      ],
+      "source": {
+        "publisher": "UN Security Council (resolution 2809, adopted 23 Dec 2025)",
+        "url": "https://www.securitycouncilreport.org/un-documents/document/s-res-2809.php",
+        "descriptor": "Authorization runs to 31 Dec 2026; date read in search summaries of the adoption record on 6 Dec 2026, resolution text not yet read"
+      },
+      "verified": false,
+      "note": "Mandate end date as stated by the resolution's adoption record; read the resolution text before registering a forecast on a renewal.",
+      "added": "2026-12-06"
+    },
+    {
       "id": "2027-01-05-fr-2026-24542",
       "date": "2027-01-05",
       "title": "USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Malaysia Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
