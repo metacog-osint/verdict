@@ -2172,6 +2172,20 @@
       "added": "2026-12-04"
     },
     {
+      "id": "2027-06-04-fao-ffpi-release",
+      "date": "2027-06-04",
+      "title": "FAO Food Price Index monthly release",
+      "kind": "data_release",
+      "countries": [],
+      "source": {
+        "publisher": "FAO",
+        "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+      },
+      "ref": "FFPI",
+      "origin": "headwind",
+      "added": "2026-12-06"
+    },
+    {
       "id": "2027-09-11-ps-legislative",
       "date": "2027-09-11",
       "title": "Palestine: parliamentary election (Legislative Council)",
