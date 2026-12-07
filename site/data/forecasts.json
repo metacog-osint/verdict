@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07T00:00:00Z",
+ "as_of": "2026-12-07T16:05:36Z",
  "forecasts": [
   {
    "id": "verdict:2026-11-25:shenzhou-24-in-closure-window",
@@ -60,7 +60,646 @@
    "outcome": null,
    "resolved_at": null,
    "evidence": null,
+   "void_reason": null,
    "brier": null
+  },
+  {
+   "id": "verdict:2026-11-29:ukmto-hormuz-attacks-8-plus",
+   "title": "UKMTO publishes 8 or more Attack reports within 900 km of Bandar Abbas, 23-29 Nov 2026",
+   "summary": "55% chance UKMTO publishes 8 or more Attack reports for incidents within 900 km of Bandar Abbas between 00:00 UTC 23 Nov and 23:59 UTC 29 Nov 2026: weekly counts since 28 Sep ran 8, 10, 11, 3, 6, 8 and 4.",
+   "probability": 0.55,
+   "likelihood": "Roughly even chance (45-55%)",
+   "confidence": "low",
+   "raise_by": [
+    "a scored Verdict record for weekly-call questions of this kind"
+   ],
+   "published_at": "2026-11-19T03:12:47Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-11-30",
+   "known_at": "2026-11-30T00:00:00Z",
+   "check_after": "2026-11-30T00:00:00Z",
+   "resolve_by": "2026-12-07T23:59:00Z",
+   "cluster": null,
+   "reference": {
+    "probability": 0.41,
+    "basis": "Rolling 7-day counts of UKMTO Attack reports within 900 km of Bandar Abbas, one a day from 6 Oct to 18 Nov 2026, reached 8 or more on 18 of 44 (41%). UKMTO's list, read 18 Nov 2026 16:44 UTC; type, time and position only."
+   },
+   "rule": "Yes if UKMTO's incident list (ukmto.org, the list Wake reads) shows 8 or more reports of type \"Attack\" whose creation time (utcDateCreated) falls from 00:00 UTC 23 Nov 2026 to 23:59 UTC 29 Nov 2026 and whose position lies within 900 km of 27.218 N 56.378 E; counted on a check after 00:00 UTC on 30 Nov 2026, with the list saved at the check. No otherwise.",
+   "resolution_source": "UKMTO (UK Maritime Trade Operations, Royal Navy) incident list, via Wake's wake:ukmto items",
+   "void_if": null,
+   "alternatives": [
+    {
+     "hypothesis": "The tempo stays at November's lower rate (3 to 6 a week)",
+     "tell_apart": "a count of 3 to 6 Attack reports in the window"
+    },
+    {
+     "hypothesis": "A surge past October's peak",
+     "tell_apart": "a count above 11 in the window"
+    }
+   ],
+   "countries": [
+    "IR",
+    "OM",
+    "AE"
+   ],
+   "sources": [
+    {
+     "publisher": "UKMTO (Royal Navy)",
+     "url": "https://www.ukmto.org/",
+     "descriptor": "UKMTO's incident list: 54 reports in the circle from 30 Sep to 18 Nov 2026; Monday-to-Sunday weeks since 28 Sep: 8, 10, 11, 3, 6, 8, 4"
+    }
+   ],
+   "status": "open",
+   "outcome": null,
+   "resolved_at": null,
+   "evidence": null,
+   "void_reason": null,
+   "brier": null
+  },
+  {
+   "id": "verdict:2026-12-06:gulf-confirmed-internet-outage",
+   "title": "Blackout reports a confirmed internet outage in a Gulf state, Iran or Iraq beginning 23 Nov-6 Dec 2026",
+   "summary": "15% chance Blackout reports a confirmed internet outage in Iran, the UAE, Oman, Qatar, Bahrain, Kuwait, Saudi Arabia or Iraq that begins between 00:00 UTC 23 Nov and 23:59 UTC 6 Dec 2026: Access Now's STOP documents 6 shutdowns in Iran and 7 in Iraq in 2025 (Iraq's all between February and August), none in the other six.",
+   "probability": 0.15,
+   "likelihood": "Very unlikely (05-20%)",
+   "confidence": "low",
+   "raise_by": [
+    "a scored Verdict record for weekly-call questions of this kind"
+   ],
+   "published_at": "2026-11-19T03:12:47Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-12-07",
+   "known_at": "2026-12-07T00:00:00Z",
+   "check_after": "2026-12-07T00:00:00Z",
+   "resolve_by": "2026-12-14T23:59:00Z",
+   "cluster": null,
+   "reference": {
+    "probability": 0.15,
+    "basis": "Access Now #KeepItOn STOP, 2025: 6 documented shutdowns in Iran (5 in June, 1 in December, so about 2 episodes) and 7 in Iraq (all February to August, exam months), none in the other six. Counting records, a 14-day window holds one 21% of the time; counting Iran's episodes, about 7%; Iraq adds little in late Nov. A few points added for network faults Cloudflare verifies, which STOP doesn't count."
+   },
+   "rule": "Yes if Blackout's feed, or COP's suite ledger of it, carries a confirmed outage naming Iran, the UAE, Oman, Qatar, Bahrain, Kuwait, Saudi Arabia or Iraq that began from 00:00 UTC 23 Nov 2026 to 23:59 UTC 6 Dec 2026: an IODA country-level outage (BO-IND-1), a Cloudflare-verified traffic anomaly (BO-IND-10) or a Cloudflare Radar Outage Center entry (BO-IND-9); counted on a check after 00:00 UTC on 7 Dec 2026. A single-signal dip (BO-IND-4), a route leak or a hijack does not count. No otherwise.",
+   "resolution_source": "Blackout (IODA; Cloudflare Radar, CC BY-NC 4.0), through COP's suite ledger",
+   "void_if": null,
+   "alternatives": [
+    {
+     "hypothesis": "Connectivity holds, as on every day since Blackout joined COP on 12 Nov",
+     "tell_apart": "no BO-IND-1, -9 or -10 item naming one of the eight in the window"
+    },
+    {
+     "hypothesis": "A fault on one network only (still Yes if Cloudflare verified it)",
+     "tell_apart": "a BO-IND-10 item naming one network, with no country-level IODA outage"
+    }
+   ],
+   "countries": [
+    "IR",
+    "AE",
+    "OM",
+    "QA",
+    "BH",
+    "KW",
+    "SA",
+    "IQ"
+   ],
+   "sources": [
+    {
+     "publisher": "Access Now, #KeepItOn STOP",
+     "url": "https://www.accessnow.org/keepiton/",
+     "descriptor": "2025 shutdown counts by country"
+    }
+   ],
+   "status": "open",
+   "outcome": null,
+   "resolved_at": null,
+   "evidence": null,
+   "void_reason": null,
+   "brier": null
+  },
+  {
+   "id": "verdict:2026-11-29:hormuz-transits-above-90d-median",
+   "title": "IMF PortWatch's 7-day mean of Strait of Hormuz transits is 4.0 a day or more on 29 Nov 2026",
+   "summary": "40% chance IMF PortWatch's 7-day rolling mean of vessel transits through the Strait of Hormuz is 4.0 a day or more on 29 Nov 2026 (28 or more transits in the 7 days, above the 90-day median of 3.86): the week to 15 Nov was 2.29 a day, the lowest of those 90 days.",
+   "probability": 0.4,
+   "likelihood": "Unlikely (20-45%)",
+   "confidence": "low",
+   "raise_by": [
+    "a scored Verdict record for weekly-call questions of this kind"
+   ],
+   "published_at": "2026-11-19T03:12:47Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-12-10",
+   "known_at": "2026-12-10T00:00:00Z",
+   "check_after": null,
+   "resolve_by": "2026-12-20T23:59:00Z",
+   "cluster": null,
+   "reference": {
+    "probability": 0.6,
+    "basis": "Wake's PortWatch fixture (chokepoint6 daily n_total, 20 Sep 2025 to 8 Nov 2026, read 15 Nov): of the 33 days in 2026 with a 7-day mean below 3.0, 20 (61%) were followed 14 days later by a 7-day mean of 4.0 or more; over the 90 days to 8 Nov the mean was 4.0 or more on 44 (49%). Days are autocorrelated, so few independent spells stand behind the 61%."
+   },
+   "rule": "Yes if IMF PortWatch Daily_Chokepoints_Data (portid='chokepoint6') reports a 7-day rolling n_total >= 4.0 vessels/day (28 or more transits in the 7 days to 29 Nov, above the 90-day median of 3.86 vessels/day) on 2026-11-29 UTC.",
+   "resolution_source": "IMF PortWatch Daily_Chokepoints_Data (https://portwatch.imf.org/), via Wake; the IMF does not endorse the analysis",
+   "void_if": "PortWatch publishes no Strait of Hormuz counts for 23-29 Nov 2026 by 20 Dec 2026",
+   "alternatives": [
+    {
+     "hypothesis": "Traffic stays at its floor (about 2 a day)",
+     "tell_apart": "a 7-day mean near 2 on 29 Nov"
+    },
+    {
+     "hypothesis": "A partial reopening",
+     "tell_apart": "a 7-day mean well above 5 on 29 Nov"
+    }
+   ],
+   "countries": [
+    "IR",
+    "OM",
+    "AE"
+   ],
+   "sources": [
+    {
+     "publisher": "IMF PortWatch (via Wake)",
+     "url": "https://portwatch.imf.org/",
+     "descriptor": "Strait of Hormuz, 7-day mean 2.29 transits a day in the week to 15 Nov 2026, against a 90-day median of 3.86 (z -2.5)"
+    }
+   ],
+   "status": "open",
+   "outcome": null,
+   "resolved_at": null,
+   "evidence": null,
+   "void_reason": null,
+   "brier": null
+  },
+  {
+   "id": "verdict:2026-11-06:fao-ffpi-october-up",
+   "title": "FAO Food Price Index for October 2026 higher than September (6 Nov 2026 release)",
+   "summary": "5% chance FAO's 6 Nov release shows October's index above September's: October price data through 29 Oct put cereals, vegetable oils and meat lower and only sugar higher, about 2.4 points down.",
+   "probability": 0.05,
+   "likelihood": "Very unlikely (05-20%)",
+   "confidence": "moderate",
+   "raise_by": [
+    "resolve the contradicting line of evidence",
+    "a scored Verdict record for this method version"
+   ],
+   "published_at": "2026-10-31T20:27:38Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-11-06",
+   "known_at": "2026-11-06T08:00:00Z",
+   "check_after": null,
+   "resolve_by": "2026-11-07T23:59:00Z",
+   "cluster": null,
+   "reference": null,
+   "rule": "Yes if, in FAO's 6 Nov 2026 release, the October 2026 FAO Food Price Index is higher than the September 2026 value printed in that same release (equal to one decimal is No).",
+   "resolution_source": "FAO World Food Situation: FAO Food Price Index page and the FFPI data file",
+   "void_if": "FAO publishes the October value before this forecast's published_at",
+   "alternatives": [
+    {
+     "hypothesis": "The October index is lower than September's",
+     "tell_apart": "the October and September values in FAO's 6 Nov release"
+    },
+    {
+     "hypothesis": "Unchanged to one decimal (counts as No)",
+     "tell_apart": "the same release"
+    }
+   ],
+   "countries": [],
+   "sources": [
+    {
+     "publisher": "FAO",
+     "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+     "descriptor": "September 2026 index 136.0 (+1.5%), sub-indices and weights; release calendar (6 Nov)"
+    },
+    {
+     "publisher": "International Grains Council",
+     "url": "https://igc.int/en/public-site/markets/marketinfo-goi.aspx",
+     "descriptor": "Grains and Oilseeds Index daily data to 29 Oct 2026: wheat -5.4%, maize -6.9%"
+    },
+    {
+     "publisher": "Malaysian Palm Oil Board",
+     "url": "https://bepi.mpob.gov.my/",
+     "descriptor": "Local delivered crude palm oil prices, October average -4.0% (not export quotes)"
+    }
+   ],
+   "status": "resolved",
+   "outcome": 0,
+   "resolved_at": "2026-11-07T23:08:00Z",
+   "evidence": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+   "void_reason": null,
+   "brier": 0.0025
+  },
+  {
+   "id": "verdict:2026-11-10:bis-affiliates-rule-stay-extended",
+   "title": "BIS keeps the Affiliates (50 percent) rule suspended past 10 Nov 2026",
+   "summary": "85% chance BIS files a further stay before the rule returns automatically on 10 Nov: Treasury and China's commerce ministry say the trade truce runs to 10 Jan 2027, and USTR has proposed extending its matching suspension; BIS had filed nothing by 30 Oct.",
+   "probability": 0.85,
+   "likelihood": "Very likely (80-95%)",
+   "confidence": "moderate",
+   "raise_by": [
+    "a scored Verdict record for this method version"
+   ],
+   "published_at": "2026-10-31T20:27:38Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-11-10",
+   "known_at": "2026-11-10T05:00:00Z",
+   "check_after": null,
+   "resolve_by": "2026-11-18T04:59:00Z",
+   "cluster": null,
+   "reference": null,
+   "rule": "Yes if a BIS Federal Register document that stays or delays the 10 Nov 2026 reimposition of the Affiliates rule (90 FR 47201; stay 90 FR 50857), with an effective date on or before 10 Nov 2026, is on public inspection or published by 11:59 PM ET on 17 Nov 2026. No otherwise.",
+   "resolution_source": "federalregister.gov (RIN 0694-AK34 family) and the eCFR for 15 CFR 744",
+   "void_if": "a deciding BIS document was on public inspection before this forecast's published_at",
+   "alternatives": [
+    {
+     "hypothesis": "The rule returns to effect on 10 Nov 2026",
+     "tell_apart": "a BIS stay document on Federal Register public inspection by 10 Nov"
+    },
+    {
+     "hypothesis": "BIS replaces the rule with a modified version",
+     "tell_apart": "the text of any BIS document filed 2 to 10 Nov"
+    }
+   ],
+   "countries": [
+    "US",
+    "CN"
+   ],
+   "sources": [
+    {
+     "publisher": "Federal Register (BIS)",
+     "url": "https://www.federalregister.gov/documents/2025/11/12/2025-19846/one-year-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed-entities",
+     "descriptor": "The one-year stay: amendments return 'Effective November 10, 2026'"
+    },
+    {
+     "publisher": "Federal Register (USTR)",
+     "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21755/request-for-comments-on-further-suspension-of-section-301-action-chinas-targeting-of-the-maritime",
+     "descriptor": "USTR proposes extending its port-fee suspension to 9 Jan 2027 (26 Oct 2026)"
+    },
+    {
+     "publisher": "Export Compliance Daily",
+     "url": "https://exportcompliancedaily.com/article/2026/09/25/uschina-trade-truce-including-bis-affiliates-rule-extended-2-months-us-says-2609240049",
+     "descriptor": "Unnamed US official: the two-month truce extension includes the Affiliates rule"
+    }
+   ],
+   "status": "resolved",
+   "outcome": 1,
+   "resolved_at": "2026-11-12T23:46:14Z",
+   "evidence": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
+   "void_reason": null,
+   "brier": 0.0225
+  },
+  {
+   "id": "verdict:2026-11-16:easa-gulf-czib-renewed",
+   "title": "EASA renews its Persian Gulf and Gulf of Oman conflict-zone bulletin (CZIB-2026-07R3) past 16 Nov 2026",
+   "summary": "92% chance EASA extends CZIB-2026-07R3 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
+   "probability": 0.92,
+   "likelihood": "Very likely (80-95%)",
+   "confidence": "moderate",
+   "raise_by": [
+    "a further independent line of evidence (have 2, High needs 3)",
+    "a scored Verdict record for this method version"
+   ],
+   "published_at": "2026-10-31T20:27:38Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-11-16",
+   "known_at": "2026-11-16T00:00:00Z",
+   "check_after": "2026-11-17T00:00:00Z",
+   "resolve_by": "2026-11-30T23:59:00Z",
+   "cluster": {
+    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
+    "size": 6,
+    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
+    "declared_at": "2026-11-15T18:31:41Z"
+   },
+   "reference": null,
+   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-07 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
+   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
+   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
+   "alternatives": [
+    {
+     "hypothesis": "The bulletin lapses or is withdrawn",
+     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
+    },
+    {
+     "hypothesis": "It is converted to an Information Note",
+     "tell_apart": "the same table and EASA's Information Notes page"
+    }
+   ],
+   "countries": [
+    "BH",
+    "KW",
+    "QA",
+    "AE",
+    "OM"
+   ],
+   "sources": [
+    {
+     "publisher": "EASA",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "descriptor": "CZIB-2026-07R3: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
+    },
+    {
+     "publisher": "UKMTO",
+     "url": "https://www.ukmto.org/",
+     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
+    }
+   ],
+   "status": "resolved",
+   "outcome": 1,
+   "resolved_at": "2026-11-17T04:32:54Z",
+   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+   "void_reason": null,
+   "brier": 0.0064
+  },
+  {
+   "id": "verdict:2026-11-16:easa-iran-czib-renewed",
+   "title": "EASA renews its Iran (FIR Tehran) conflict-zone bulletin (CZIB-2026-04-R2) past 16 Nov 2026",
+   "summary": "95% chance EASA extends CZIB-2026-04-R2 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
+   "probability": 0.95,
+   "likelihood": "Very likely (80-95%)",
+   "confidence": "moderate",
+   "raise_by": [
+    "a further independent line of evidence (have 2, High needs 3)",
+    "a scored Verdict record for this method version"
+   ],
+   "published_at": "2026-10-31T20:27:38Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-11-16",
+   "known_at": "2026-11-16T00:00:00Z",
+   "check_after": "2026-11-17T00:00:00Z",
+   "resolve_by": "2026-11-30T23:59:00Z",
+   "cluster": {
+    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
+    "size": 6,
+    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
+    "declared_at": "2026-11-15T18:31:41Z"
+   },
+   "reference": null,
+   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-04 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
+   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
+   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
+   "alternatives": [
+    {
+     "hypothesis": "The bulletin lapses or is withdrawn",
+     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
+    },
+    {
+     "hypothesis": "It is converted to an Information Note",
+     "tell_apart": "the same table and EASA's Information Notes page"
+    }
+   ],
+   "countries": [
+    "IR"
+   ],
+   "sources": [
+    {
+     "publisher": "EASA",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "descriptor": "CZIB-2026-04-R2: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
+    },
+    {
+     "publisher": "UKMTO",
+     "url": "https://www.ukmto.org/",
+     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
+    }
+   ],
+   "status": "resolved",
+   "outcome": 1,
+   "resolved_at": "2026-11-17T04:32:54Z",
+   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+   "void_reason": null,
+   "brier": 0.0025
+  },
+  {
+   "id": "verdict:2026-11-16:easa-iraq-czib-renewed",
+   "title": "EASA renews its Iraq (FIR Baghdad) conflict-zone bulletin (CZIB-2026-05-R2) past 16 Nov 2026",
+   "summary": "96% chance EASA extends CZIB-2026-05-R2 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
+   "probability": 0.96,
+   "likelihood": "Almost certain (95-99%)",
+   "confidence": "moderate",
+   "raise_by": [
+    "a further independent line of evidence (have 2, High needs 3)",
+    "a scored Verdict record for this method version"
+   ],
+   "published_at": "2026-10-31T20:27:38Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-11-16",
+   "known_at": "2026-11-16T00:00:00Z",
+   "check_after": "2026-11-17T00:00:00Z",
+   "resolve_by": "2026-11-30T23:59:00Z",
+   "cluster": {
+    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
+    "size": 6,
+    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
+    "declared_at": "2026-11-15T18:31:41Z"
+   },
+   "reference": null,
+   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-05 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
+   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
+   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
+   "alternatives": [
+    {
+     "hypothesis": "The bulletin lapses or is withdrawn",
+     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
+    },
+    {
+     "hypothesis": "It is converted to an Information Note",
+     "tell_apart": "the same table and EASA's Information Notes page"
+    }
+   ],
+   "countries": [
+    "IQ"
+   ],
+   "sources": [
+    {
+     "publisher": "EASA",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "descriptor": "CZIB-2026-05-R2: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
+    },
+    {
+     "publisher": "UKMTO",
+     "url": "https://www.ukmto.org/",
+     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
+    }
+   ],
+   "status": "resolved",
+   "outcome": 1,
+   "resolved_at": "2026-11-17T04:32:54Z",
+   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+   "void_reason": null,
+   "brier": 0.0016
+  },
+  {
+   "id": "verdict:2026-11-16:easa-jordan-czib-renewed",
+   "title": "EASA renews its Jordan (FIR Amman) conflict-zone bulletin (CZIB-2026-08-R3) past 16 Nov 2026",
+   "summary": "70% chance EASA extends CZIB-2026-08-R3 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one. Jordan is caution-only since 14 Oct, so conversion to an Information Note is the main risk.",
+   "probability": 0.7,
+   "likelihood": "Likely (55-80%)",
+   "confidence": "moderate",
+   "raise_by": [
+    "resolve the contradicting line of evidence",
+    "a scored Verdict record for this method version"
+   ],
+   "published_at": "2026-10-31T20:27:38Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-11-16",
+   "known_at": "2026-11-16T00:00:00Z",
+   "check_after": "2026-11-17T00:00:00Z",
+   "resolve_by": "2026-11-30T23:59:00Z",
+   "cluster": {
+    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
+    "size": 6,
+    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
+    "declared_at": "2026-11-15T18:31:41Z"
+   },
+   "reference": null,
+   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-08 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
+   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
+   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
+   "alternatives": [
+    {
+     "hypothesis": "The bulletin lapses or is withdrawn",
+     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
+    },
+    {
+     "hypothesis": "It is converted to an Information Note",
+     "tell_apart": "the same table and EASA's Information Notes page"
+    }
+   ],
+   "countries": [
+    "JO"
+   ],
+   "sources": [
+    {
+     "publisher": "EASA",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "descriptor": "CZIB-2026-08-R3: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
+    },
+    {
+     "publisher": "UKMTO",
+     "url": "https://www.ukmto.org/",
+     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
+    }
+   ],
+   "status": "resolved",
+   "outcome": 1,
+   "resolved_at": "2026-11-17T04:32:54Z",
+   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+   "void_reason": null,
+   "brier": 0.09
+  },
+  {
+   "id": "verdict:2026-11-16:easa-lebanon-czib-renewed",
+   "title": "EASA renews its Lebanon (FIR Beirut) conflict-zone bulletin (CZIB-2026-06-R2) past 16 Nov 2026",
+   "summary": "95% chance EASA extends CZIB-2026-06-R2 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
+   "probability": 0.95,
+   "likelihood": "Very likely (80-95%)",
+   "confidence": "moderate",
+   "raise_by": [
+    "a further independent line of evidence (have 2, High needs 3)",
+    "a scored Verdict record for this method version"
+   ],
+   "published_at": "2026-10-31T20:27:38Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-11-16",
+   "known_at": "2026-11-16T00:00:00Z",
+   "check_after": "2026-11-17T00:00:00Z",
+   "resolve_by": "2026-11-30T23:59:00Z",
+   "cluster": {
+    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
+    "size": 6,
+    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
+    "declared_at": "2026-11-15T18:31:41Z"
+   },
+   "reference": null,
+   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-06 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
+   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
+   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
+   "alternatives": [
+    {
+     "hypothesis": "The bulletin lapses or is withdrawn",
+     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
+    },
+    {
+     "hypothesis": "It is converted to an Information Note",
+     "tell_apart": "the same table and EASA's Information Notes page"
+    }
+   ],
+   "countries": [
+    "LB"
+   ],
+   "sources": [
+    {
+     "publisher": "EASA",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "descriptor": "CZIB-2026-06-R2: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
+    },
+    {
+     "publisher": "UKMTO",
+     "url": "https://www.ukmto.org/",
+     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
+    }
+   ],
+   "status": "resolved",
+   "outcome": 1,
+   "resolved_at": "2026-11-17T04:32:54Z",
+   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+   "void_reason": null,
+   "brier": 0.0025
+  },
+  {
+   "id": "verdict:2026-11-16:easa-saudi-czib-renewed",
+   "title": "EASA renews its Saudi Arabia (FIR Jeddah) conflict-zone bulletin (CZIB-2026-09-R1) past 16 Nov 2026",
+   "summary": "95% chance EASA extends CZIB-2026-09-R1 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
+   "probability": 0.95,
+   "likelihood": "Very likely (80-95%)",
+   "confidence": "moderate",
+   "raise_by": [
+    "a further independent line of evidence (have 2, High needs 3)",
+    "a scored Verdict record for this method version"
+   ],
+   "published_at": "2026-10-31T20:27:38Z",
+   "approved_by": "Tom Brummer",
+   "event_date": "2026-11-16",
+   "known_at": "2026-11-16T00:00:00Z",
+   "check_after": "2026-11-17T00:00:00Z",
+   "resolve_by": "2026-11-30T23:59:00Z",
+   "cluster": {
+    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
+    "size": 6,
+    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
+    "declared_at": "2026-11-15T18:31:41Z"
+   },
+   "reference": null,
+   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-09 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
+   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
+   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
+   "alternatives": [
+    {
+     "hypothesis": "The bulletin lapses or is withdrawn",
+     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
+    },
+    {
+     "hypothesis": "It is converted to an Information Note",
+     "tell_apart": "the same table and EASA's Information Notes page"
+    }
+   ],
+   "countries": [
+    "SA"
+   ],
+   "sources": [
+    {
+     "publisher": "EASA",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+     "descriptor": "CZIB-2026-09-R1: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
+    },
+    {
+     "publisher": "UKMTO",
+     "url": "https://www.ukmto.org/",
+     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
+    }
+   ],
+   "status": "resolved",
+   "outcome": 1,
+   "resolved_at": "2026-11-17T04:32:54Z",
+   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+   "void_reason": null,
+   "brier": 0.0025
   },
   {
    "id": "verdict:2026-11-28:xichang-lm2d-payload-yaogan-or-shiyan",
@@ -129,63 +768,12 @@
      "descriptor": "Payloads, inclinations and owners of Long March 2C/2D launches from Xichang since 2017"
     }
    ],
-   "status": "open",
-   "outcome": null,
-   "resolved_at": null,
-   "evidence": null,
-   "brier": null
-  },
-  {
-   "id": "verdict:2026-11-29:ukmto-hormuz-attacks-8-plus",
-   "title": "UKMTO publishes 8 or more Attack reports within 900 km of Bandar Abbas, 23-29 Nov 2026",
-   "summary": "55% chance UKMTO publishes 8 or more Attack reports for incidents within 900 km of Bandar Abbas between 00:00 UTC 23 Nov and 23:59 UTC 29 Nov 2026: weekly counts since 28 Sep ran 8, 10, 11, 3, 6, 8 and 4.",
-   "probability": 0.55,
-   "likelihood": "Roughly even chance (45-55%)",
-   "confidence": "low",
-   "raise_by": [
-    "a scored Verdict record for weekly-call questions of this kind"
-   ],
-   "published_at": "2026-11-19T03:12:47Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-11-30",
-   "known_at": "2026-11-30T00:00:00Z",
-   "check_after": "2026-11-30T00:00:00Z",
-   "resolve_by": "2026-12-07T23:59:00Z",
-   "cluster": null,
-   "reference": {
-    "probability": 0.41,
-    "basis": "Rolling 7-day counts of UKMTO Attack reports within 900 km of Bandar Abbas, one a day from 6 Oct to 18 Nov 2026, reached 8 or more on 18 of 44 (41%). UKMTO's list, read 18 Nov 2026 16:44 UTC; type, time and position only."
-   },
-   "rule": "Yes if UKMTO's incident list (ukmto.org, the list Wake reads) shows 8 or more reports of type \"Attack\" whose creation time (utcDateCreated) falls from 00:00 UTC 23 Nov 2026 to 23:59 UTC 29 Nov 2026 and whose position lies within 900 km of 27.218 N 56.378 E; counted on a check after 00:00 UTC on 30 Nov 2026, with the list saved at the check. No otherwise.",
-   "resolution_source": "UKMTO (UK Maritime Trade Operations, Royal Navy) incident list, via Wake's wake:ukmto items",
-   "void_if": null,
-   "alternatives": [
-    {
-     "hypothesis": "The tempo stays at November's lower rate (3 to 6 a week)",
-     "tell_apart": "a count of 3 to 6 Attack reports in the window"
-    },
-    {
-     "hypothesis": "A surge past October's peak",
-     "tell_apart": "a count above 11 in the window"
-    }
-   ],
-   "countries": [
-    "IR",
-    "OM",
-    "AE"
-   ],
-   "sources": [
-    {
-     "publisher": "UKMTO (Royal Navy)",
-     "url": "https://www.ukmto.org/",
-     "descriptor": "UKMTO's incident list: 54 reports in the circle from 30 Sep to 18 Nov 2026; Monday-to-Sunday weeks since 28 Sep: 8, 10, 11, 3, 6, 8, 4"
-    }
-   ],
-   "status": "open",
-   "outcome": null,
-   "resolved_at": null,
-   "evidence": null,
-   "brier": null
+   "status": "resolved",
+   "outcome": 1,
+   "resolved_at": "2026-12-07T16:05:36Z",
+   "evidence": "http://finance.people.com.cn/n1/2026/1126/c1004-40841147.html",
+   "void_reason": null,
+   "brier": 0.01
   },
   {
    "id": "verdict:2026-12-02:bahrain-intercepts-iranian-attack",
@@ -240,586 +828,12 @@
      "descriptor": "The Bahrain Defence Force said its air defences intercepted and destroyed the attacks before they reached their targets (15 Nov 2026)"
     }
    ],
-   "status": "open",
+   "status": "void",
    "outcome": null,
-   "resolved_at": null,
-   "evidence": null,
+   "resolved_at": "2026-12-07T16:05:34Z",
+   "evidence": "https://gulfnews.com/world/gulf/bahrain/bahrain-shoots-down-fresh-iranian-drone-attacks-as-sirens-blare-1.500751453",
+   "void_reason": "Void condition met: Bahrain's Defence Force reported intercepting Iranian aerial attacks early on 18 Nov 2026 (Bahrain time), and this was reported before the forecast's published_at (2026-11-18T15:47:06Z): Gulf News, published 2026-11-18T07:22:07+04:00 (03:22Z); Anadolu via aNews, published 2026-11-18T06:42:04+03:00 (03:42Z).",
    "brier": null
-  },
-  {
-   "id": "verdict:2026-12-06:gulf-confirmed-internet-outage",
-   "title": "Blackout reports a confirmed internet outage in a Gulf state, Iran or Iraq beginning 23 Nov-6 Dec 2026",
-   "summary": "15% chance Blackout reports a confirmed internet outage in Iran, the UAE, Oman, Qatar, Bahrain, Kuwait, Saudi Arabia or Iraq that begins between 00:00 UTC 23 Nov and 23:59 UTC 6 Dec 2026: Access Now's STOP documents 6 shutdowns in Iran and 7 in Iraq in 2025 (Iraq's all between February and August), none in the other six.",
-   "probability": 0.15,
-   "likelihood": "Very unlikely (05-20%)",
-   "confidence": "low",
-   "raise_by": [
-    "a scored Verdict record for weekly-call questions of this kind"
-   ],
-   "published_at": "2026-11-19T03:12:47Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-12-07",
-   "known_at": "2026-12-07T00:00:00Z",
-   "check_after": "2026-12-07T00:00:00Z",
-   "resolve_by": "2026-12-14T23:59:00Z",
-   "cluster": null,
-   "reference": {
-    "probability": 0.15,
-    "basis": "Access Now #KeepItOn STOP, 2025: 6 documented shutdowns in Iran (5 in June, 1 in December, so about 2 episodes) and 7 in Iraq (all February to August, exam months), none in the other six. Counting records, a 14-day window holds one 21% of the time; counting Iran's episodes, about 7%; Iraq adds little in late Nov. A few points added for network faults Cloudflare verifies, which STOP doesn't count."
-   },
-   "rule": "Yes if Blackout's feed, or COP's suite ledger of it, carries a confirmed outage naming Iran, the UAE, Oman, Qatar, Bahrain, Kuwait, Saudi Arabia or Iraq that began from 00:00 UTC 23 Nov 2026 to 23:59 UTC 6 Dec 2026: an IODA country-level outage (BO-IND-1), a Cloudflare-verified traffic anomaly (BO-IND-10) or a Cloudflare Radar Outage Center entry (BO-IND-9); counted on a check after 00:00 UTC on 7 Dec 2026. A single-signal dip (BO-IND-4), a route leak or a hijack does not count. No otherwise.",
-   "resolution_source": "Blackout (IODA; Cloudflare Radar, CC BY-NC 4.0), through COP's suite ledger",
-   "void_if": null,
-   "alternatives": [
-    {
-     "hypothesis": "Connectivity holds, as on every day since Blackout joined COP on 12 Nov",
-     "tell_apart": "no BO-IND-1, -9 or -10 item naming one of the eight in the window"
-    },
-    {
-     "hypothesis": "A fault on one network only (still Yes if Cloudflare verified it)",
-     "tell_apart": "a BO-IND-10 item naming one network, with no country-level IODA outage"
-    }
-   ],
-   "countries": [
-    "IR",
-    "AE",
-    "OM",
-    "QA",
-    "BH",
-    "KW",
-    "SA",
-    "IQ"
-   ],
-   "sources": [
-    {
-     "publisher": "Access Now, #KeepItOn STOP",
-     "url": "https://www.accessnow.org/keepiton/",
-     "descriptor": "2025 shutdown counts by country"
-    }
-   ],
-   "status": "open",
-   "outcome": null,
-   "resolved_at": null,
-   "evidence": null,
-   "brier": null
-  },
-  {
-   "id": "verdict:2026-11-29:hormuz-transits-above-90d-median",
-   "title": "IMF PortWatch's 7-day mean of Strait of Hormuz transits is 4.0 a day or more on 29 Nov 2026",
-   "summary": "40% chance IMF PortWatch's 7-day rolling mean of vessel transits through the Strait of Hormuz is 4.0 a day or more on 29 Nov 2026 (28 or more transits in the 7 days, above the 90-day median of 3.86): the week to 15 Nov was 2.29 a day, the lowest of those 90 days.",
-   "probability": 0.4,
-   "likelihood": "Unlikely (20-45%)",
-   "confidence": "low",
-   "raise_by": [
-    "a scored Verdict record for weekly-call questions of this kind"
-   ],
-   "published_at": "2026-11-19T03:12:47Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-12-10",
-   "known_at": "2026-12-10T00:00:00Z",
-   "check_after": null,
-   "resolve_by": "2026-12-20T23:59:00Z",
-   "cluster": null,
-   "reference": {
-    "probability": 0.6,
-    "basis": "Wake's PortWatch fixture (chokepoint6 daily n_total, 20 Sep 2025 to 8 Nov 2026, read 15 Nov): of the 33 days in 2026 with a 7-day mean below 3.0, 20 (61%) were followed 14 days later by a 7-day mean of 4.0 or more; over the 90 days to 8 Nov the mean was 4.0 or more on 44 (49%). Days are autocorrelated, so few independent spells stand behind the 61%."
-   },
-   "rule": "Yes if IMF PortWatch Daily_Chokepoints_Data (portid='chokepoint6') reports a 7-day rolling n_total >= 4.0 vessels/day (28 or more transits in the 7 days to 29 Nov, above the 90-day median of 3.86 vessels/day) on 2026-11-29 UTC.",
-   "resolution_source": "IMF PortWatch Daily_Chokepoints_Data (https://portwatch.imf.org/), via Wake; the IMF does not endorse the analysis",
-   "void_if": "PortWatch publishes no Strait of Hormuz counts for 23-29 Nov 2026 by 20 Dec 2026",
-   "alternatives": [
-    {
-     "hypothesis": "Traffic stays at its floor (about 2 a day)",
-     "tell_apart": "a 7-day mean near 2 on 29 Nov"
-    },
-    {
-     "hypothesis": "A partial reopening",
-     "tell_apart": "a 7-day mean well above 5 on 29 Nov"
-    }
-   ],
-   "countries": [
-    "IR",
-    "OM",
-    "AE"
-   ],
-   "sources": [
-    {
-     "publisher": "IMF PortWatch (via Wake)",
-     "url": "https://portwatch.imf.org/",
-     "descriptor": "Strait of Hormuz, 7-day mean 2.29 transits a day in the week to 15 Nov 2026, against a 90-day median of 3.86 (z -2.5)"
-    }
-   ],
-   "status": "open",
-   "outcome": null,
-   "resolved_at": null,
-   "evidence": null,
-   "brier": null
-  },
-  {
-   "id": "verdict:2026-11-06:fao-ffpi-october-up",
-   "title": "FAO Food Price Index for October 2026 higher than September (6 Nov 2026 release)",
-   "summary": "5% chance FAO's 6 Nov release shows October's index above September's: October price data through 29 Oct put cereals, vegetable oils and meat lower and only sugar higher, about 2.4 points down.",
-   "probability": 0.05,
-   "likelihood": "Very unlikely (05-20%)",
-   "confidence": "moderate",
-   "raise_by": [
-    "resolve the contradicting line of evidence",
-    "a scored Verdict record for this method version"
-   ],
-   "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-11-06",
-   "known_at": "2026-11-06T08:00:00Z",
-   "check_after": null,
-   "resolve_by": "2026-11-07T23:59:00Z",
-   "cluster": null,
-   "reference": null,
-   "rule": "Yes if, in FAO's 6 Nov 2026 release, the October 2026 FAO Food Price Index is higher than the September 2026 value printed in that same release (equal to one decimal is No).",
-   "resolution_source": "FAO World Food Situation: FAO Food Price Index page and the FFPI data file",
-   "void_if": "FAO publishes the October value before this forecast's published_at",
-   "alternatives": [
-    {
-     "hypothesis": "The October index is lower than September's",
-     "tell_apart": "the October and September values in FAO's 6 Nov release"
-    },
-    {
-     "hypothesis": "Unchanged to one decimal (counts as No)",
-     "tell_apart": "the same release"
-    }
-   ],
-   "countries": [],
-   "sources": [
-    {
-     "publisher": "FAO",
-     "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
-     "descriptor": "September 2026 index 136.0 (+1.5%), sub-indices and weights; release calendar (6 Nov)"
-    },
-    {
-     "publisher": "International Grains Council",
-     "url": "https://igc.int/en/public-site/markets/marketinfo-goi.aspx",
-     "descriptor": "Grains and Oilseeds Index daily data to 29 Oct 2026: wheat -5.4%, maize -6.9%"
-    },
-    {
-     "publisher": "Malaysian Palm Oil Board",
-     "url": "https://bepi.mpob.gov.my/",
-     "descriptor": "Local delivered crude palm oil prices, October average -4.0% (not export quotes)"
-    }
-   ],
-   "status": "resolved",
-   "outcome": 0,
-   "resolved_at": "2026-11-07T23:08:00Z",
-   "evidence": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
-   "brier": 0.0025
-  },
-  {
-   "id": "verdict:2026-11-10:bis-affiliates-rule-stay-extended",
-   "title": "BIS keeps the Affiliates (50 percent) rule suspended past 10 Nov 2026",
-   "summary": "85% chance BIS files a further stay before the rule returns automatically on 10 Nov: Treasury and China's commerce ministry say the trade truce runs to 10 Jan 2027, and USTR has proposed extending its matching suspension; BIS had filed nothing by 30 Oct.",
-   "probability": 0.85,
-   "likelihood": "Very likely (80-95%)",
-   "confidence": "moderate",
-   "raise_by": [
-    "a scored Verdict record for this method version"
-   ],
-   "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-11-10",
-   "known_at": "2026-11-10T05:00:00Z",
-   "check_after": null,
-   "resolve_by": "2026-11-18T04:59:00Z",
-   "cluster": null,
-   "reference": null,
-   "rule": "Yes if a BIS Federal Register document that stays or delays the 10 Nov 2026 reimposition of the Affiliates rule (90 FR 47201; stay 90 FR 50857), with an effective date on or before 10 Nov 2026, is on public inspection or published by 11:59 PM ET on 17 Nov 2026. No otherwise.",
-   "resolution_source": "federalregister.gov (RIN 0694-AK34 family) and the eCFR for 15 CFR 744",
-   "void_if": "a deciding BIS document was on public inspection before this forecast's published_at",
-   "alternatives": [
-    {
-     "hypothesis": "The rule returns to effect on 10 Nov 2026",
-     "tell_apart": "a BIS stay document on Federal Register public inspection by 10 Nov"
-    },
-    {
-     "hypothesis": "BIS replaces the rule with a modified version",
-     "tell_apart": "the text of any BIS document filed 2 to 10 Nov"
-    }
-   ],
-   "countries": [
-    "US",
-    "CN"
-   ],
-   "sources": [
-    {
-     "publisher": "Federal Register (BIS)",
-     "url": "https://www.federalregister.gov/documents/2025/11/12/2025-19846/one-year-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed-entities",
-     "descriptor": "The one-year stay: amendments return 'Effective November 10, 2026'"
-    },
-    {
-     "publisher": "Federal Register (USTR)",
-     "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21755/request-for-comments-on-further-suspension-of-section-301-action-chinas-targeting-of-the-maritime",
-     "descriptor": "USTR proposes extending its port-fee suspension to 9 Jan 2027 (26 Oct 2026)"
-    },
-    {
-     "publisher": "Export Compliance Daily",
-     "url": "https://exportcompliancedaily.com/article/2026/09/25/uschina-trade-truce-including-bis-affiliates-rule-extended-2-months-us-says-2609240049",
-     "descriptor": "Unnamed US official: the two-month truce extension includes the Affiliates rule"
-    }
-   ],
-   "status": "resolved",
-   "outcome": 1,
-   "resolved_at": "2026-11-12T23:46:14Z",
-   "evidence": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
-   "brier": 0.0225
-  },
-  {
-   "id": "verdict:2026-11-16:easa-gulf-czib-renewed",
-   "title": "EASA renews its Persian Gulf and Gulf of Oman conflict-zone bulletin (CZIB-2026-07R3) past 16 Nov 2026",
-   "summary": "92% chance EASA extends CZIB-2026-07R3 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
-   "probability": 0.92,
-   "likelihood": "Very likely (80-95%)",
-   "confidence": "moderate",
-   "raise_by": [
-    "a further independent line of evidence (have 2, High needs 3)",
-    "a scored Verdict record for this method version"
-   ],
-   "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-11-16",
-   "known_at": "2026-11-16T00:00:00Z",
-   "check_after": "2026-11-17T00:00:00Z",
-   "resolve_by": "2026-11-30T23:59:00Z",
-   "cluster": {
-    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
-    "size": 6,
-    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
-    "declared_at": "2026-11-15T18:31:41Z"
-   },
-   "reference": null,
-   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-07 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
-   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
-   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
-   "alternatives": [
-    {
-     "hypothesis": "The bulletin lapses or is withdrawn",
-     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
-    },
-    {
-     "hypothesis": "It is converted to an Information Note",
-     "tell_apart": "the same table and EASA's Information Notes page"
-    }
-   ],
-   "countries": [
-    "BH",
-    "KW",
-    "QA",
-    "AE",
-    "OM"
-   ],
-   "sources": [
-    {
-     "publisher": "EASA",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-     "descriptor": "CZIB-2026-07R3: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
-    },
-    {
-     "publisher": "UKMTO",
-     "url": "https://www.ukmto.org/",
-     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
-    }
-   ],
-   "status": "resolved",
-   "outcome": 1,
-   "resolved_at": "2026-11-17T04:32:54Z",
-   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-   "brier": 0.0064
-  },
-  {
-   "id": "verdict:2026-11-16:easa-iran-czib-renewed",
-   "title": "EASA renews its Iran (FIR Tehran) conflict-zone bulletin (CZIB-2026-04-R2) past 16 Nov 2026",
-   "summary": "95% chance EASA extends CZIB-2026-04-R2 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
-   "probability": 0.95,
-   "likelihood": "Very likely (80-95%)",
-   "confidence": "moderate",
-   "raise_by": [
-    "a further independent line of evidence (have 2, High needs 3)",
-    "a scored Verdict record for this method version"
-   ],
-   "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-11-16",
-   "known_at": "2026-11-16T00:00:00Z",
-   "check_after": "2026-11-17T00:00:00Z",
-   "resolve_by": "2026-11-30T23:59:00Z",
-   "cluster": {
-    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
-    "size": 6,
-    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
-    "declared_at": "2026-11-15T18:31:41Z"
-   },
-   "reference": null,
-   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-04 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
-   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
-   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
-   "alternatives": [
-    {
-     "hypothesis": "The bulletin lapses or is withdrawn",
-     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
-    },
-    {
-     "hypothesis": "It is converted to an Information Note",
-     "tell_apart": "the same table and EASA's Information Notes page"
-    }
-   ],
-   "countries": [
-    "IR"
-   ],
-   "sources": [
-    {
-     "publisher": "EASA",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-     "descriptor": "CZIB-2026-04-R2: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
-    },
-    {
-     "publisher": "UKMTO",
-     "url": "https://www.ukmto.org/",
-     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
-    }
-   ],
-   "status": "resolved",
-   "outcome": 1,
-   "resolved_at": "2026-11-17T04:32:54Z",
-   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-   "brier": 0.0025
-  },
-  {
-   "id": "verdict:2026-11-16:easa-iraq-czib-renewed",
-   "title": "EASA renews its Iraq (FIR Baghdad) conflict-zone bulletin (CZIB-2026-05-R2) past 16 Nov 2026",
-   "summary": "96% chance EASA extends CZIB-2026-05-R2 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
-   "probability": 0.96,
-   "likelihood": "Almost certain (95-99%)",
-   "confidence": "moderate",
-   "raise_by": [
-    "a further independent line of evidence (have 2, High needs 3)",
-    "a scored Verdict record for this method version"
-   ],
-   "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-11-16",
-   "known_at": "2026-11-16T00:00:00Z",
-   "check_after": "2026-11-17T00:00:00Z",
-   "resolve_by": "2026-11-30T23:59:00Z",
-   "cluster": {
-    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
-    "size": 6,
-    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
-    "declared_at": "2026-11-15T18:31:41Z"
-   },
-   "reference": null,
-   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-05 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
-   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
-   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
-   "alternatives": [
-    {
-     "hypothesis": "The bulletin lapses or is withdrawn",
-     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
-    },
-    {
-     "hypothesis": "It is converted to an Information Note",
-     "tell_apart": "the same table and EASA's Information Notes page"
-    }
-   ],
-   "countries": [
-    "IQ"
-   ],
-   "sources": [
-    {
-     "publisher": "EASA",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-     "descriptor": "CZIB-2026-05-R2: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
-    },
-    {
-     "publisher": "UKMTO",
-     "url": "https://www.ukmto.org/",
-     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
-    }
-   ],
-   "status": "resolved",
-   "outcome": 1,
-   "resolved_at": "2026-11-17T04:32:54Z",
-   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-   "brier": 0.0016
-  },
-  {
-   "id": "verdict:2026-11-16:easa-jordan-czib-renewed",
-   "title": "EASA renews its Jordan (FIR Amman) conflict-zone bulletin (CZIB-2026-08-R3) past 16 Nov 2026",
-   "summary": "70% chance EASA extends CZIB-2026-08-R3 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one. Jordan is caution-only since 14 Oct, so conversion to an Information Note is the main risk.",
-   "probability": 0.7,
-   "likelihood": "Likely (55-80%)",
-   "confidence": "moderate",
-   "raise_by": [
-    "resolve the contradicting line of evidence",
-    "a scored Verdict record for this method version"
-   ],
-   "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-11-16",
-   "known_at": "2026-11-16T00:00:00Z",
-   "check_after": "2026-11-17T00:00:00Z",
-   "resolve_by": "2026-11-30T23:59:00Z",
-   "cluster": {
-    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
-    "size": 6,
-    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
-    "declared_at": "2026-11-15T18:31:41Z"
-   },
-   "reference": null,
-   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-08 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
-   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
-   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
-   "alternatives": [
-    {
-     "hypothesis": "The bulletin lapses or is withdrawn",
-     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
-    },
-    {
-     "hypothesis": "It is converted to an Information Note",
-     "tell_apart": "the same table and EASA's Information Notes page"
-    }
-   ],
-   "countries": [
-    "JO"
-   ],
-   "sources": [
-    {
-     "publisher": "EASA",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-     "descriptor": "CZIB-2026-08-R3: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
-    },
-    {
-     "publisher": "UKMTO",
-     "url": "https://www.ukmto.org/",
-     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
-    }
-   ],
-   "status": "resolved",
-   "outcome": 1,
-   "resolved_at": "2026-11-17T04:32:54Z",
-   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-   "brier": 0.09
-  },
-  {
-   "id": "verdict:2026-11-16:easa-lebanon-czib-renewed",
-   "title": "EASA renews its Lebanon (FIR Beirut) conflict-zone bulletin (CZIB-2026-06-R2) past 16 Nov 2026",
-   "summary": "95% chance EASA extends CZIB-2026-06-R2 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
-   "probability": 0.95,
-   "likelihood": "Very likely (80-95%)",
-   "confidence": "moderate",
-   "raise_by": [
-    "a further independent line of evidence (have 2, High needs 3)",
-    "a scored Verdict record for this method version"
-   ],
-   "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-11-16",
-   "known_at": "2026-11-16T00:00:00Z",
-   "check_after": "2026-11-17T00:00:00Z",
-   "resolve_by": "2026-11-30T23:59:00Z",
-   "cluster": {
-    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
-    "size": 6,
-    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
-    "declared_at": "2026-11-15T18:31:41Z"
-   },
-   "reference": null,
-   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-06 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
-   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
-   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
-   "alternatives": [
-    {
-     "hypothesis": "The bulletin lapses or is withdrawn",
-     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
-    },
-    {
-     "hypothesis": "It is converted to an Information Note",
-     "tell_apart": "the same table and EASA's Information Notes page"
-    }
-   ],
-   "countries": [
-    "LB"
-   ],
-   "sources": [
-    {
-     "publisher": "EASA",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-     "descriptor": "CZIB-2026-06-R2: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
-    },
-    {
-     "publisher": "UKMTO",
-     "url": "https://www.ukmto.org/",
-     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
-    }
-   ],
-   "status": "resolved",
-   "outcome": 1,
-   "resolved_at": "2026-11-17T04:32:54Z",
-   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-   "brier": 0.0025
-  },
-  {
-   "id": "verdict:2026-11-16:easa-saudi-czib-renewed",
-   "title": "EASA renews its Saudi Arabia (FIR Jeddah) conflict-zone bulletin (CZIB-2026-09-R1) past 16 Nov 2026",
-   "summary": "95% chance EASA extends CZIB-2026-09-R1 beyond its 16 Nov 2026 expiry: none of the six Middle East bulletins has missed a renewal, there is no ceasefire, and past lapses each followed one.",
-   "probability": 0.95,
-   "likelihood": "Very likely (80-95%)",
-   "confidence": "moderate",
-   "raise_by": [
-    "a further independent line of evidence (have 2, High needs 3)",
-    "a scored Verdict record for this method version"
-   ],
-   "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
-   "event_date": "2026-11-16",
-   "known_at": "2026-11-16T00:00:00Z",
-   "check_after": "2026-11-17T00:00:00Z",
-   "resolve_by": "2026-11-30T23:59:00Z",
-   "cluster": {
-    "id": "verdict:cluster:easa-middle-east-czib-2026-11-16",
-    "size": 6,
-    "reason": "EASA issues and revises its Middle East conflict-zone bulletins (CZIB-2026-04 to -09) together, and all six run to 16 Nov 2026, so one EASA decision is likely to settle all six: they count as one call.",
-    "declared_at": "2026-11-15T18:31:41Z"
-   },
-   "reference": null,
-   "rule": "Yes if, on a check after 00:00 UTC on 17 Nov 2026 (repeated by 30 Nov), EASA's CZIB page, CSV or RSS, or an Internet Archive copy, shows CZIB-2026-09 active, revised on or before 16 Nov 2026 and valid beyond 16 Nov 2026. A successor CZIB for the same airspace counts only if active on 17 Nov and not weaker. No if it is withdrawn, suspended, converted to an Information Note, or revised only after 16 Nov.",
-   "resolution_source": "EASA Conflict Zone Information Bulletins (page, CSV export, RSS)",
-   "void_if": "EASA published a renewal or withdrawal of this bulletin before this forecast's published_at",
-   "alternatives": [
-    {
-     "hypothesis": "The bulletin lapses or is withdrawn",
-     "tell_apart": "EASA's CZIB table on 17 Nov: status and valid-until date"
-    },
-    {
-     "hypothesis": "It is converted to an Information Note",
-     "tell_apart": "the same table and EASA's Information Notes page"
-    }
-   ],
-   "countries": [
-    "SA"
-   ],
-   "sources": [
-    {
-     "publisher": "EASA",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-     "descriptor": "CZIB-2026-09-R1: valid until 16/11/2026; renewal history rebuilt from 47 Internet Archive copies"
-    },
-    {
-     "publisher": "UKMTO",
-     "url": "https://www.ukmto.org/",
-     "descriptor": "October 2026: most Hormuz shipping incidents of the war"
-    }
-   ],
-   "status": "resolved",
-   "outcome": 1,
-   "resolved_at": "2026-11-17T04:32:54Z",
-   "evidence": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-   "brier": 0.0025
   }
  ]
 }

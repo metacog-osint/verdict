@@ -19,7 +19,7 @@ import verdict  # noqa: E402
 
 DATA = ROOT / "site" / "data"
 DATA_FILES = ("forecasts.json", "scores.json", "direction.json", "vis.json", "calendar.geojson", "feed.geojson")
-STATUSES = {"open", "resolved", "superseded", "cancelled"}
+STATUSES = {"open", "resolved", "void", "superseded", "cancelled"}
 
 
 def strict(text: str):

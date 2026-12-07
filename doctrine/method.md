@@ -10,7 +10,9 @@ append-only JSON lines in git, so the commit history locks the timestamp: CI hol
 within an hour of the commit that adds it, and that commit must be earlier than `known_at`. Where a rule names an
 earliest check time (`resolution.check_after`, or the rule's own words), the forecast is not due and cannot be
 resolved before it. A correction is a new line (msg_type update or cancel, with supersedes); nothing registered is
-edited or deleted.
+edited or deleted. A forecast whose own `void_if` condition, written at registration, is met is voided rather than
+resolved: a line in `ledger/resolutions.jsonl` with no outcome, the reason and the evidence. A void is shown on the
+scorecard and never scored.
 
 ## Who sets the number
 Event forecasts are drafted with sourced reasoning and alternatives; Tom sets the final probability and is recorded in
