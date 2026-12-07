@@ -1,4 +1,4 @@
-/*! tic-nav.js v2.3.1 · The Intelligence Company house bar: a link home and a Programs menu · canonical copy:
+/*! tic-nav.js v2.5.1 · The Intelligence Company house bar: a link home and a Programs menu · canonical copy:
  *  the hub's site/shared/tic-nav.js (copy into each site with tic-nav.css; keep the version line).
  *  SPDX-License-Identifier: MIT. Copyright (c) 2026 The Intelligence Company. MIT in every repository it is
  *  copied into, whatever that repository's own licence.
@@ -7,9 +7,10 @@
  *  labelled with its primary layer or topic, with a fuller description on mouse-over.
  *
  *  Classic script, no dependencies, CSP-safe (DOM calls only: no inline styles, no HTML strings). Load it at the end
- *  of <body> or with `defer`. It puts the bar first in <body>, or inside <div id="tic-nav"></div> if the page has one
- *  (use that when a fixed header would cover the bar). The current program is found from the host name, or from
- *  <script src="tic-nav.js" data-current="vigil">, and is marked "You are here". Program links open in the same tab:
+ *  of <body> or with `defer`. It puts the bar first in <body> (after the page's skip link, if <body> opens with one),
+ *  or inside <div id="tic-nav"></div> if the page has one (use that when a fixed header would cover the bar). The
+ *  current program is found from the host name, or from <script src="tic-nav.js" data-current="vigil">, and is
+ *  marked "You are here". Program links open in the same tab:
  *  this is site navigation. Keep PROGRAMS in step with the hub's oe/oe.js and product list.
  *    TicNav.mount(el?)   mounts the bar (done automatically once)
  *    TicNav.programs     the list below
@@ -28,6 +29,20 @@
  *    TicNav.minimized()      true when the bar is minimized
  *    TicNav.minimize(bool)   minimizes (true) or restores (false) it, and remembers the choice
  *  v1.13 (15 Nov 2026): Wake (shipping through maritime chokepoints, beta) in the Programs menu.
+ *
+ *  v2.5.1 (29 Nov 2026): Orbit's entry reads what is in orbit and what changed, Launch's leads with
+ *    scheduled launches, and each names the links between the two sites.
+ *
+ *  v2.5 (27 Nov 2026): a page's skip link stays the first thing a keyboard reaches. When <body> opens with skip
+ *  links (an <a> to a spot on the same page whose class begins "skip", as in <a class="skip" href="#main">), the bar
+ *  mounts after them instead of ahead of them. Accessibility checkers count a skip link only when no other link
+ *  comes before it, so the bar's home link had made them report the skip link as content outside any landmark.
+ *
+ *  v2.4 (26 Nov 2026): Dead Drop, the analyst toolbox, joins the Programs menu under a Tools heading at the end.
+ *  Programs outside the drawing's layers (group "tools") show their topic under that heading, like the layers.
+ *
+ *  v2.3.2 (26 Nov 2026): Orbit's entry no longer lists scheduled launches, which moved to Launch at orbit-2.32;
+ *  Launch's entry names them.
  *
  *  v2.3.1 (25 Nov 2026): Verdict's menu entry links to its own address, verdict.theintelligence.company (the old
  *  github.io address redirects there).
@@ -106,12 +121,12 @@
       long: "Where GPS and other satellite navigation is jammed or spoofed, mapped every day from aircraft and ship position reports, with satellite and space-weather context." },
     { id: "orbit", name: "Orbit", href: "https://orbit.theintelligence.company", status: "beta", group: "layers", layer: "space",
       label: "Space · orbital activity",
-      short: "What changed in Earth orbit: launches, scheduled launches, reentries and satellite catalog changes.",
-      long: "What changed in Earth orbit, from public catalogs: orbital launches of the last 7 and 30 days, launches scheduled for the next 14 days, reentries, and changes to the satellite catalog between Orbit's own readings, with objects in orbit counted by owner. From Jonathan McDowell's GCAT (CC BY 4.0) and The Space Devs' Launch Library 2. Measurements and reports only; Orbit adds no judgment. Updated every six hours." },
+      short: "What is in Earth orbit and what changed: objects new to orbit, reentries, satellite catalog changes and the GEO belt.",
+      long: "What is in Earth orbit and what changed, from public catalogs: objects new to orbit in the last 7 and 30 days with each launch's payloads, reentries, changes to the satellite catalog between Orbit's own readings, orbit changes in a watch list of satellites, and the GEO belt, with objects in orbit counted by owner. Each launch links to its record on Launch, which holds the schedule. From Jonathan McDowell's GCAT (CC BY 4.0) and Space-Track. Measurements and reports only; Orbit adds no judgment. Updated every six hours." },
     { id: "launch", name: "Launch", href: "https://launch.theintelligence.company", status: "beta", group: "layers", layer: "space",
-      label: "Space · launch closures",
-      short: "Launch and reentry closure areas: what is announced now, which scheduled launches coincide, and each pad's history.",
-      long: "Launch and reentry closure areas from official notices: the FAA's space-operations flight restrictions in force, scheduled launches that coincide with an announced closure area in time, in time and place, or as a launch since dated, a searchable history of closures since 2023 with each notice's own text, and where each pad's closures fall. Worldwide NOTAMs wait on FAA access." },
+      label: "Space · launches and closures",
+      short: "Scheduled launches and their closure areas: what is announced now, which launches coincide, and each pad's history.",
+      long: "Launches and the closure areas around them: launches scheduled from The Space Devs' Launch Library 2, the FAA's space-operations flight restrictions in force, scheduled launches that coincide with an announced closure area in time, in time and place, or as a launch since dated, a searchable history of launches since 2012 and closures since 2023 with each notice's own text, and where each pad's closures fall. Each orbital launch links to its objects on Orbit. Observations only; Launch makes no forecasts. Worldwide NOTAMs wait on FAA access." },
     { id: "cordon", name: "Cordon", href: "https://cordon.theintelligence.company", status: "beta", group: "layers", layer: "air",
       label: "Air · hazard notices",
       short: "Where authorities warn people away.",
@@ -127,12 +142,16 @@
     { id: "wake", name: "Wake", href: "https://wake.theintelligence.company", status: "beta", group: "layers", layer: "land",
       label: "Land and maritime · shipping chokepoints",
       short: "Ships crossing the world's maritime chokepoints, week by week, against their own normal.",
-      long: "Vessel transits through 28 maritime chokepoints, from Hormuz and Bab el-Mandeb to Malacca and Panama: IMF PortWatch's daily counts by ship type, as weekly means compared with the 90 days before and the same weeks a year earlier. Updated by hand once a week. Measurements only." }
+      long: "Vessel transits through 28 maritime chokepoints, from Hormuz and Bab el-Mandeb to Malacca and Panama: IMF PortWatch's daily counts by ship type, as weekly means compared with the 90 days before and the same weeks a year earlier. Updated by hand once a week. Measurements only." },
+    { id: "deaddrop", name: "Dead Drop", href: "https://deaddrop.theintelligence.company", status: "beta", group: "tools",
+      label: "Tools · analyst toolbox",
+      short: "Standalone analyst tools that run in the browser, each showing its method and reference.",
+      long: "A toolbox of 44 standalone analyst tools that run in the browser: orbits and space, launch, RF and comms, geography and maps, images and files, time, and reference. Each tool shows its method and its reference, and each is backed by an offline test." }
   ];
   var STATUS = { live: "Live", beta: "Beta", invite: "Invite only" };
   // v2.0: one heading per layer, in the hub drawing's order (oe/oe.js LAYERS), then the tools outside the drawing.
   var GROUPS = [["all", "Every layer"], ["systems", "Systems"], ["human", "Human"], ["cyber", "Cyberspace"],
-    ["ems", "Spectrum"], ["space", "Space"], ["air", "Air"], ["land", "Land and maritime"]];
+    ["ems", "Spectrum"], ["space", "Space"], ["air", "Air"], ["land", "Land and maritime"], ["tools", "Tools"]];
   // COP's health states, in words (COP's own legend calls a stale program "no current data").
   var FRESH = { fresh: "On time", late: "Running late", stale: "No current data" };
 
@@ -153,7 +172,6 @@
   function groupOf(p) { return p.group === "tools" ? "tools" : p.layer; }
   // Under a layer's heading the layer's name would repeat, so the item shows only the topic.
   function topicOf(p) {
-    if (p.group === "tools") return p.label;
     var i = p.label.indexOf(" · ");
     var t = i < 0 ? p.label : p.label.slice(i + 3);
     return t.charAt(0).toUpperCase() + t.slice(1);
@@ -206,6 +224,21 @@
         .then(function (h) { return h && h.programs ? h : null; }, function () { return null; });
     }
     return health;
+  }
+
+  // v2.5: where the bar goes at the start of <body>: after any skip links it opens with. Scripts, styles and the like
+  // before or between them are passed over; the first other element ends the search.
+  function isSkipLink(n) {
+    return n.tagName === "A" && /^#./.test(n.getAttribute("href") || "") &&
+      Array.prototype.some.call(n.classList, function (c) { return /^skip/i.test(c); });
+  }
+  function afterSkipLinks(body) {
+    var at = body.firstChild;
+    for (var n = body.firstElementChild; n; n = n.nextElementSibling) {
+      if (isSkipLink(n)) at = n.nextSibling;
+      else if (!/^(SCRIPT|NOSCRIPT|TEMPLATE|STYLE|LINK|META)$/.test(n.tagName)) break;
+    }
+    return at;
   }
 
   var mounted = false, setMini = null;
@@ -390,12 +423,12 @@
 
     var slot = target || document.getElementById("tic-nav");
     if (slot) slot.append(nav, room);
-    else { document.body.insertBefore(room, document.body.firstChild); document.body.insertBefore(nav, room); }
+    else { var at = afterSkipLinks(document.body); document.body.insertBefore(room, at); document.body.insertBefore(nav, room); }
     root.classList.add("tic-house-on");
   }
 
   window.TicNav = {
-    version: "2.3.1", programs: PROGRAMS.slice(), mount: mount,
+    version: "2.5.1", programs: PROGRAMS.slice(), mount: mount,
     minimized: function () { return document.documentElement.classList.contains("tic-house-minimized"); },
     minimize: function (min) { if (setMini) setMini(min !== false, true); }
   };
