@@ -1291,6 +1291,24 @@
       "added": "2026-12-04"
     },
     {
+      "id": "2026-12-07-canada-om-update",
+      "date": "2026-12-07",
+      "title": "Oman: Canada's travel advice, National advisory removed: Risk level section – Exercise a high degree of caution in Oman, avoid all travel to the border with Yemen",
+      "kind": "advisory_change",
+      "countries": [
+        "OM"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/oman",
+        "descriptor": "Canada's own update note of 2026-12-07T11:22:54Z (read by Cordon)"
+      },
+      "ref": "OM",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-07"
+    },
+    {
       "id": "2026-12-09-fomc-decision",
       "date": "2026-12-09",
       "title": "Federal Reserve FOMC rate decision",
