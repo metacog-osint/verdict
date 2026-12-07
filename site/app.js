@@ -64,7 +64,7 @@
     var list = h("div", { role: "list", id: "board-list", "data-tic-fold": "" });  // tic-fold.js: a window about ten rows tall
     rows.forEach(function (r) {
       var svg = s("svg", { viewBox: "0 0 100 26", preserveAspectRatio: "none", role: "img",
-        "aria-label": r.title + ": " + pct(r.probability) + (r.status === "resolved" ? (r.outcome ? ", happened" : ", did not happen") : ", open") });
+        "aria-label": r.title + ": " + pct(r.probability) + (r.status === "resolved" ? (r.outcome ? ", happened" : ", did not happen") : r.status === "void" ? ", void, not scored" : ", open") });
       [0, 25, 50, 75, 100].forEach(function (x) {
         svg.append(s("line", { x1: x, x2: x, y1: 6, y2: 20, stroke: "var(--line)", "stroke-width": x === 50 ? 0.6 : 0.4,
           "vector-effect": "non-scaling-stroke" }));
@@ -75,7 +75,7 @@
       var row = h("div", { "class": "board-row", role: "listitem", tabindex: "0" }, [
         h("div", { "class": "board-q" }, [r.title]),
         h("div", { "class": "track" }, [svg]),
-        h("div", { "class": "board-when" }, [r.status === "resolved" ? (r.outcome ? "✓ happened" : "✗ did not") : day(r.event_date)])]);
+        h("div", { "class": "board-when" }, [r.status === "resolved" ? (r.outcome ? "✓ happened" : "✗ did not") : r.status === "void" ? "void" : day(r.event_date)])]);
       // the dot is drawn in an overlay so it stays round however wide the track is
       var track = row.querySelector(".track");
       var dot = s("svg", { "class": "dot", width: 14, height: 26, "aria-hidden": "true",
@@ -192,7 +192,7 @@
   function list(rows) {
     var box = document.getElementById("list");
     box.replaceChildren.apply(box, rows.map(function (r) {
-      var status = r.status === "resolved" ? (r.outcome ? "✓ happened" : "✗ did not happen") : r.status;
+      var status = r.status === "resolved" ? (r.outcome ? "✓ happened" : "✗ did not happen") : r.status === "void" ? "void, not scored" : r.status;
       var dl = h("dl", null, [
         h("dt", null, ["Bottom line"]), h("dd", null, [r.summary || "—"]),
         h("dt", null, ["Settles on"]), h("dd", null, [r.rule || "—"]),
@@ -214,6 +214,10 @@
       if (r.status === "resolved") {
         dl.append(h("dt", null, ["Resolved"]), h("dd", null, [when(r.resolved_at) + ": " + status + ", Brier " + r.brier.toFixed(3) + " ",
           link(r.evidence, "evidence")]));
+      }
+      if (r.status === "void") {
+        dl.append(h("dt", null, ["Voided"]), h("dd", null, [when(r.resolved_at) + ": its void condition was met, so it is not scored. " +
+          (r.void_reason || "") + " ", link(r.evidence, "evidence")]));
       }
       return h("details", { "class": "item" }, [
         h("summary", null, [h("span", { "class": "p" }, [pct(r.probability)]), h("span", null, [r.title]),

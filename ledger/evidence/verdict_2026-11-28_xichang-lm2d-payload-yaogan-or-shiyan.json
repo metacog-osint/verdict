@@ -1,0 +1,11 @@
+{
+ "id": "verdict:2026-11-28:xichang-lm2d-payload-yaogan-or-shiyan",
+ "outcome": 1,
+ "resolved_at": "2026-12-07T16:05:36Z",
+ "source_url": "http://finance.people.com.cn/n1/2026/1126/c1004-40841147.html",
+ "fetched_at": "2026-12-07T16:05:36Z",
+ "body_sha256": "2968c5c1402520c9200ee0c222cdba595954a99f40f84929c80db96f4e30cf08",
+ "body_bytes": 41917,
+ "rows": [],
+ "body_stored": false
+}

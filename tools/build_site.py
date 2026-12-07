@@ -56,8 +56,9 @@ def build() -> dict[str, str]:
     for f in fc:
         r = res.get(f["id"])
         resolution = f.get("resolution") or {}
+        voided = bool(r and r.get("void") is True)
         status = ("cancelled" if f.get("msg_type") == "cancel" else "superseded" if f["id"] in superseded
-                  else "resolved" if r else "open")
+                  else "void" if voided else "resolved" if r else "open")
         c = cluster_of.get(f["id"])
         ref = f.get("reference") if isinstance(f.get("reference"), dict) else None
         rows.append({
@@ -76,9 +77,11 @@ def build() -> dict[str, str]:
             "countries": f.get("countries", []),
             "sources": [{"publisher": s.get("publisher"), "url": s.get("url"), "descriptor": s.get("descriptor")}
                         for s in f.get("sources", [])],
-            "status": status, "outcome": r["outcome"] if r else None, "resolved_at": r["resolved_at"] if r else None,
+            "status": status, "outcome": r["outcome"] if r and not voided else None,
+            "resolved_at": r["resolved_at"] if r else None,
             "evidence": (r.get("evidence") or {}).get("url") if r else None,
-            "brier": round((f["probability"] - r["outcome"]) ** 2, 4) if r else None,
+            "void_reason": r.get("void_reason") if voided else None,
+            "brier": round((f["probability"] - r["outcome"]) ** 2, 4) if r and not voided else None,
         })
     rows.sort(key=lambda x: (x["status"] != "open", x["known_at"] or "", x["id"]))
 

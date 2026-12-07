@@ -90,6 +90,33 @@ class Ledger(unittest.TestCase):
         with self.assertRaises(SystemExit):
             verdict.resolve("verdict:test:nope", 0, "https://example.org", root=self.tmp)
 
+    def test_void_records_no_outcome_and_is_not_scored(self):
+        two = copy.deepcopy(ITEM)
+        two.update({"id": "verdict:test:two", "probability": 0.15, "likelihood_term": "very_unlikely"})
+        two["resolution"] = {**ITEM["resolution"], "void_if": "the test source is withdrawn"}
+        self.write_drafts(ITEM, two)
+        verdict.register(self.drafts, self.tmp, when="2026-11-01T12:00:00Z")
+        with self.assertRaises(SystemExit) as cm:
+            verdict.void("verdict:test:one", "withdrawn", "https://example.org/v", root=self.tmp)
+        self.assertIn("no void_if", str(cm.exception))
+        with self.assertRaises(SystemExit):
+            verdict.void("verdict:test:two", "  ", "https://example.org/v", root=self.tmp)
+        rec = verdict.void("verdict:test:two", "the source was withdrawn on 5 Nov", "https://example.org/v",
+                           root=self.tmp, when="2026-11-06T12:00:00Z")
+        self.assertEqual((rec["outcome"], rec["void"]), (None, True))
+        with self.assertRaises(SystemExit):
+            verdict.resolve("verdict:test:two", 0, "https://example.org", root=self.tmp)
+        verdict.resolve("verdict:test:one", 1, "https://example.org/r", root=self.tmp, when="2026-11-06T12:00:00Z")
+        self.assertEqual(verdict.check(self.tmp), [])
+        s = verdict.score(self.tmp)
+        self.assertEqual((s["resolved"], s["by_program"]["all"]["n"]), (1, 1), "a void is never scored")
+        self.assertEqual(verdict.due(self.tmp, now="2026-11-07T00:00:00Z")["due"], [], "a void is not due")
+        path = self.tmp / verdict.RESOLUTIONS
+        lines = path.read_text(encoding="utf-8").splitlines()
+        bad = {**json.loads(lines[0]), "void_reason": ""}
+        path.write_text("\n".join([json.dumps(bad)] + lines[1:]) + "\n", encoding="utf-8")
+        self.assertTrue(any("void_reason missing" in e for e in verdict.check(self.tmp)))
+
     def test_append_only_against_git(self):
         if not shutil.which("git"):
             self.skipTest("git not available")

@@ -12,7 +12,7 @@ public before its outcome could be known, and nothing registered is ever edited 
 | File | What it holds |
 |---|---|
 | `ledger/forecasts.jsonl` | One forecast per line, in feed contract v2 (`tic-feed/2`): the question, the probability and its ICD 203 term, confidence kept separate, the alternatives, the resolution rule and source, when the outcome becomes knowable (`resolution.known_at`), the earliest time the rule allows a check where it sets one (`resolution.check_after`), and who set the number (`approved_by`). From 15 Nov 2026 a forecast may also carry a `reference`: the probability a plain rule (a base rate, a market, no change) gave the question at registration, and where it came from. |
-| `ledger/resolutions.jsonl` | One line per resolved forecast: the outcome (1 or 0), when, and the evidence link. |
+| `ledger/resolutions.jsonl` | One line per resolved forecast: the outcome (1 or 0), when, and the evidence link. A forecast whose registered `void_if` condition was met gets a void line instead (`"void": true`, no outcome, the reason and the evidence link); it is shown as void and never scored. |
 | `ledger/evidence/<id>.json` | Written with each resolution (`resolve`, `auto-resolve --apply`): the evidence rows read, the source URL, the fetch time (UTC) and the SHA-256 of the fetched body. The body itself is kept only when `resolve --fetch --store-body` is used on a body of 64 KB or less. Create-only, never rewritten. `resolve` picks up what `auto-resolve` left in the git-ignored `drafts/resolutions_proposed.json`, so that file needs no committing. |
 | `ledger/clusters.jsonl` | Forecasts that one decision settles together (EASA renewing its Middle East bulletins at once, say), declared before any of them could be known. A cluster counts once in the scores. Append-only, held to its commit like a forecast line. |
 | `ledger/direction-log.jsonl` | COP's locked Monday direction words and the numbers for the week after, copied from COP's `direction-log` branch. Hash-chained and append-only. Scored apart from the forecasts (`tools/direction_record.py`); a direction word is not a forecast and carries no probability. |
@@ -31,6 +31,8 @@ python tools/verdict.py check                       # every line valid and linte
                                                     # and each new line published within an hour of its commit
 python tools/verdict.py register drafts/2026-11.json  # approved drafts into the ledger, timestamped now (UTC)
 python tools/verdict.py resolve <id> 1 --url <evidence>   # refused before the rule's check time
+python tools/verdict.py void <id> --reason "..." --url <evidence>  # the rule's own void_if was met: no outcome,
+                                                    # never scored; only for a forecast registered with a void_if
 python tools/verdict.py score                       # Brier score, Murphy decomposition, by program
 python tools/verdict.py cluster <id> --members <id> <id> --reason "..."  # before any member can be known
 python tools/verdict.py due --markdown              # what to resolve now, and what is coming up

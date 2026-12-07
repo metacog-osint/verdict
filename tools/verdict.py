@@ -5,6 +5,9 @@
     python tools/verdict.py register drafts/<file>.json  move approved drafts into the ledger, timestamped now
     python tools/verdict.py resolve <id> <0|1> --url <evidence> [--note "..."] [--by "..."]
                                                          refused before the rule's check time (resolution.check_after)
+    python tools/verdict.py void <id> --reason "..." --url <evidence> [--note "..."] [--by "..."]
+                                                         the forecast's own void_if condition was met: recorded in
+                                                         ledger/resolutions.jsonl with no outcome, and not scored
     python tools/verdict.py score [--out scores.json]    Brier score, Murphy decomposition, by program, a declared
                                                          cluster counted once; skill against the base rate and against
                                                          each forecast's own reference from MIN_SKILL_N resolved
@@ -279,7 +282,14 @@ def check(root: Path = ROOT, base: str | None = None, now: str | None = None) ->
         if rid in resolved:
             errs.append(f"resolutions line {i}: {rid} resolved twice")
         resolved.add(rid)
-        if r.get("outcome") not in (0, 1):
+        if r.get("void") is True:
+            if r.get("outcome") is not None:
+                errs.append(f"resolutions line {i}: a void line carries no outcome")
+            if not str(r.get("void_reason") or "").strip():
+                errs.append(f"resolutions line {i}: void_reason missing (how the forecast's void_if was met)")
+            if not ((by_id[rid].get("resolution") or {}).get("void_if")):
+                errs.append(f"resolutions line {i}: {rid} has no void_if, so it cannot be voided")
+        elif r.get("outcome") not in (0, 1):
             errs.append(f"resolutions line {i}: outcome must be 0 or 1")
         if not (r.get("evidence") or {}).get("url"):
             errs.append(f"resolutions line {i}: evidence.url missing")
@@ -761,6 +771,31 @@ def resolve(fid: str, outcome: int, url: str, note: str = "", by: str = "", root
     return rec
 
 
+def void(fid: str, reason: str, url: str, note: str = "", by: str = "", root: Path = ROOT,
+         when: str | None = None) -> dict:
+    """Record that a forecast's own void_if condition was met: a resolutions line with no outcome, never scored.
+
+    Only a forecast whose rule set a void_if at registration can be voided, and only once its outcome is knowable
+    (known_at) or its rule's check time has passed, the same as a resolution."""
+    fc = {f.get("id"): f for f in read_lines(root / FORECASTS)}
+    if fid not in fc:
+        raise SystemExit(f"{fid}: not in the ledger")
+    if fid in {r.get("id") for r in read_lines(root / RESOLUTIONS)}:
+        raise SystemExit(f"{fid}: already resolved")
+    if not ((fc[fid].get("resolution") or {}).get("void_if")):
+        raise SystemExit(f"{fid}: its rule sets no void_if, so it cannot be voided")
+    if not reason.strip():
+        raise SystemExit(f"{fid}: a void needs --reason (how the void_if condition was met)")
+    when = when or now_utc()
+    ca = check_after(fc[fid])
+    if ca and _t(when) < _t(ca):
+        raise SystemExit(f"{fid}: not voided. Its rule allows a check only after {ca}; it is {when}.")
+    rec = {"id": fid, "outcome": None, "void": True, "void_reason": reason, "resolved_at": when,
+           "evidence": {"url": url, "accessed_at": when}, "note": note, "resolved_by": by}
+    append_lines(root / RESOLUTIONS, [rec])
+    return rec
+
+
 def _brier(rows):
     """Brier score with Murphy's decomposition (reliability - resolution + uncertainty) over BINS bins.
 
@@ -815,7 +850,7 @@ def score(root: Path = ROOT) -> dict:
     pairs = {}
     for r in read_lines(root / RESOLUTIONS):
         f = fc.get(r["id"])
-        if not f or r["id"] not in live or r["id"] in superseded:
+        if not f or r["id"] not in live or r["id"] in superseded or r.get("void") is True:
             continue
         row = (float(f["probability"]), int(r["outcome"]), weights.get(r["id"], (None, 1.0))[1],
                reference_probability(f))
@@ -852,6 +887,12 @@ def main(argv=None) -> int:
     s.add_argument("--store-body", action="store_true",
                    help="with --fetch: also keep the body when it is 64 KB or less (only where the source's licence "
                         "allows redistribution)")
+    vo = sub.add_parser("void", help="the forecast's own void_if was met: recorded, not scored")
+    vo.add_argument("id")
+    vo.add_argument("--reason", required=True, help="how the void_if condition was met")
+    vo.add_argument("--url", required=True)
+    vo.add_argument("--note", default="")
+    vo.add_argument("--by", default="")
     sc = sub.add_parser("score")
     sc.add_argument("--out")
     cl = sub.add_parser("cluster")
@@ -937,6 +978,9 @@ def main(argv=None) -> int:
         if a.fetch and not ev:
             ev = fetch_body(a.url)
         print(json.dumps(resolve(a.id, a.outcome, a.url, a.note, a.by, evidence=ev, store_body=a.store_body)))
+        return 0
+    if a.cmd == "void":
+        print(json.dumps(void(a.id, a.reason, a.url, a.note, a.by), ensure_ascii=False))
         return 0
     if a.cmd == "cluster":
         print(json.dumps(declare_cluster(a.id, a.members, a.reason)))
