@@ -27,7 +27,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import verdict  # noqa: E402
 
 LOG = Path("ledger") / "direction-log.jsonl"
-SOURCE_URL = "https://raw.githubusercontent.com/metacog-osint/cop/direction-log/direction-log.jsonl"
+SOURCE_URL = "https://cop.theintelligence.company/data/direction-log.jsonl"
 SCHEMA = "tic-direction-log/1"
 FIRST_WEEK = "2026-11-23"
 SCORE_AFTER_DAYS = 10
