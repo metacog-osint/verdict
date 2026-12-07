@@ -1,16 +1,16 @@
 {
  "schema": "tic-direction-record/1",
- "as_of": "2026-11-30T00:21:13Z",
+ "as_of": "2026-12-07T00:21:23Z",
  "what": "Each Monday COP locks one direction word per place. A word held if the layers that moved still passed COP's move test the following week, against the same baseline that earned the word.",
  "not_a_forecast": "A direction word says which measurements moved against their own recent normal. It is not a warning or a forecast and carries no probability, so this record is kept apart from the Brier score.",
  "first_week": "2026-11-23",
  "skill_min_n": 30,
  "weeks": {
-  "locked": 2,
-  "scored": 0,
+  "locked": 3,
+  "scored": 1,
   "missed": 0
  },
- "next_score": "2026-12-03",
+ "next_score": "2026-12-10",
  "source": "https://cop.theintelligence.company/data/direction-log.jsonl",
  "rules": [
   {
@@ -20,8 +20,8 @@
      "label": "Rising",
      "new_calls": 1,
      "continued": 0,
-     "pending": 1,
-     "void": 0,
+     "pending": 0,
+     "void": 1,
      "scored": 0.0,
      "held": 0.0,
      "faded": 0.0,
@@ -36,8 +36,8 @@
      },
      "layers": {},
      "reference": {
-      "share": null,
-      "n": 0,
+      "share": 0.0,
+      "n": 13,
       "basis": "Steady places where two or more layers moved this way the following week"
      },
      "held_share": null,
@@ -46,36 +46,38 @@
     },
     "edging_up": {
      "label": "Edging up",
-     "new_calls": 6,
+     "new_calls": 7,
      "continued": 2,
-     "pending": 6,
-     "void": 0,
-     "scored": 0.0,
-     "held": 0.0,
+     "pending": 4,
+     "void": 1,
+     "scored": 2.0,
+     "held": 2.0,
      "faded": 0.0,
      "reversed": 0.0,
      "press_only": {
-      "scored": 0.0,
-      "held": 0.0
+      "scored": 2.0,
+      "held": 2.0
      },
      "with_other_layers": {
       "scored": 0.0,
       "held": 0.0
      },
-     "layers": {},
+     "layers": {
+      "press": 2.0
+     },
      "reference": {
-      "share": null,
-      "n": 0,
+      "share": 0.2308,
+      "n": 13,
       "basis": "The same layers, in place-weeks where they had not moved"
      },
-     "held_share": null,
+     "held_share": 1.0,
      "skill": null,
      "skill_withheld": "Skill is held until a word has 30 independently scored calls, a shared press series counting once."
     },
     "easing": {
      "label": "Easing",
      "new_calls": 0,
-     "continued": 0,
+     "continued": 1,
      "pending": 0,
      "void": 0,
      "scored": 0.0,
@@ -92,8 +94,8 @@
      },
      "layers": {},
      "reference": {
-      "share": null,
-      "n": 0,
+      "share": 0.0,
+      "n": 13,
       "basis": "Steady places where two or more layers moved this way the following week"
      },
      "held_share": null,
@@ -102,9 +104,9 @@
     },
     "edging_down": {
      "label": "Edging down",
-     "new_calls": 2,
+     "new_calls": 5,
      "continued": 0,
-     "pending": 2,
+     "pending": 5,
      "void": 0,
      "scored": 0.0,
      "held": 0.0,
@@ -131,11 +133,11 @@
    },
    "not_scored": {
     "mixed": 0,
-    "steady": 23,
+    "steady": 35,
     "building": 0
    },
-   "weeks_locked": 2,
-   "weeks_followed_up": 0
+   "weeks_locked": 3,
+   "weeks_followed_up": 1
   }
  ]
 }

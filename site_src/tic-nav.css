@@ -1,4 +1,4 @@
-/*! tic-nav.css v2.1 · pairs with tic-nav.js (canonical copy in the hub's site/shared/).
+/*! tic-nav.css v2.5.1 · pairs with tic-nav.js (canonical copy in the hub's site/shared/).
     SPDX-License-Identifier: MIT. Copyright (c) 2026 The Intelligence Company. MIT in every repository it is
     copied into, whatever that repository's own licence.
     House navy bar on every program site; the panel follows the viewer's light or dark setting. Everything is scoped
@@ -6,6 +6,8 @@
     v1.3 (with tic-nav.js v1.12): the bar is fixed to the top of the window and .tic-house-room holds its place; it
     minimizes to a tab. --tic-house-h on <html> is the room it takes (34px, or 0px minimized or printed): a site's own
     sticky or fixed header uses `top: var(--tic-house-h, 0px)` to sit below it.
+    v2.5.1 (with tic-nav.js v2.5): a focused skip link that opens <body> (tic-nav.js mounts the bar after it) shows
+    below the bar and above it, whatever the site's own top and z-index for it, so the whole link is visible.
     v2.1 (with tic-nav.js v2.1): no style change; Relief joins the menu.
     v2.0 (with tic-nav.js v2.0): the menu's layer groups sit in two columns, each program can carry a freshness dot
     from COP's health check (always with words: a screen-reader note, and "running late" or "no current data" shown
@@ -15,6 +17,10 @@ html.tic-house-on.tic-house-minimized { --tic-house-h: 0px; }
 /* Anchors and focused elements scroll clear of the bar. :where() keeps this weaker than any site's own rule, so a
    site with its own sticky header sets scroll-padding-top itself (adding var(--tic-house-h, 0px)). */
 :where(html.tic-house-on) { scroll-padding-top: var(--tic-house-h); }
+/* v2.5.1: sites show their skip link at top 0-8px with a z-index of 50-2000, under the fixed bar (10000), so only
+   a few pixels of it showed. Same skip-link test as tic-nav.js (an <a> with a class starting "skip"). */
+html.tic-house-on body > a[class^="skip"]:focus, html.tic-house-on body > a[class*=" skip"]:focus {
+  top: calc(var(--tic-house-h, 34px) + 8px); z-index: 10001; }
 .tic-house-room { display: block; height: var(--tic-house-h, 34px); margin: 0; padding: 0; border: 0; }
 .tic-house {
   --tn-bg: #14202E; --tn-ink: #EEF1F6; --tn-line: rgba(238, 241, 246, .35); --tn-acc: #E3A83B;
