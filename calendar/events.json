@@ -1291,6 +1291,42 @@
       "added": "2026-12-04"
     },
     {
+      "id": "2026-12-07-canada-cn-regional",
+      "date": "2026-12-07",
+      "title": "China: Canada removed its regional advisories (Canada's note: Risk level section – removal of regional advisory for parts of Gyirong County)",
+      "kind": "advisory_change",
+      "countries": [
+        "CN"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/china",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CN",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-canada-np-regional",
+      "date": "2026-12-07",
+      "title": "Nepal: Canada removed its regional advisories (Canada's note: Risk level section – removal of regional advisory for Trishuli River corridor in Rasuwa and Nuwakot districts)",
+      "kind": "advisory_change",
+      "countries": [
+        "NP"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/nepal",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "NP",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-08"
+    },
+    {
       "id": "2026-12-07-canada-om-update",
       "date": "2026-12-07",
       "title": "Oman: Canada's travel advice, National advisory removed: Risk level section – Exercise a high degree of caution in Oman, avoid all travel to the border with Yemen",
