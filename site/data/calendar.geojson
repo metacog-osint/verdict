@@ -4132,6 +4132,58 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-08-fr-2026-24863",
+    "program": "verdict",
+    "title": "Scheduled 2026-12-08: BIS: Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052 (comments close)",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-08T00:00:00Z",
+    "published_at": "2026-12-08T00:00:00Z",
+    "valid_until": "2026-12-08T00:00:00Z",
+    "countries": [],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for"
+    },
+    "sources": [
+     {
+      "id": "2026-12-08-fr-2026-24863",
+      "publisher": "US Federal Register (BIS)",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+      "licence": "public",
+      "descriptor": "BIS: Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052 (comments close)",
+      "accessed_at": "2026-12-08T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "rule_date",
+     "date": "2026-12-08",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": false,
+     "origin": "headwind",
+     "ref": "2026-24863"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2026-12-09-fomc-decision",
     "program": "verdict",
     "title": "Scheduled 2026-12-09: Federal Reserve FOMC rate decision",
@@ -5572,6 +5624,58 @@
      "occurred": false,
      "origin": "headwind",
      "ref": "FOMC"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-27-fr-2026-24821",
+    "program": "verdict",
+    "title": "Scheduled 2027-01-27: USTR: Request for Comments and Notice of a Public Hearing Regarding the 2027 Special 301 Review (date named in the rule)",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-08T00:00:00Z",
+    "published_at": "2026-12-08T00:00:00Z",
+    "valid_until": "2027-01-27T00:00:00Z",
+    "countries": [],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24821/request-for-comments-and-notice-of-a-public-hearing-regarding-the-2027-special-301-review"
+    },
+    "sources": [
+     {
+      "id": "2027-01-27-fr-2026-24821",
+      "publisher": "US Federal Register (USTR)",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24821/request-for-comments-and-notice-of-a-public-hearing-regarding-the-2027-special-301-review",
+      "licence": "public",
+      "descriptor": "USTR: Request for Comments and Notice of a Public Hearing Regarding the 2027 Special 301 Review (date named in the rule)",
+      "accessed_at": "2026-12-08T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "rule_date",
+     "date": "2027-01-27",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": false,
+     "origin": "headwind",
+     "ref": "2026-24821"
     }
    }
   },
