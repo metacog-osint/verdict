@@ -1384,11 +1384,11 @@
       ],
       "source": {
         "publisher": "UN Security Council (resolution 2819)",
-        "url": "https://press.un.org/en/content/security-council",
-        "descriptor": "Due date as summarised in search results; not yet read in the resolution text"
+        "url": "https://unscr.com/en/resolutions/doc/2819/",
+        "descriptor": "Operative paragraph 25 of the resolution text (copy at unscr.com), read 7 Dec 2026"
       },
-      "verified": false,
-      "note": "Read UNSCR 2819 before registering a forecast on it.",
+      "verified": true,
+      "note": "The Panel's interim report is due no later than this date.",
       "added": "2026-10-31"
     },
     {
@@ -2300,6 +2300,22 @@
       "ref": "FFPI",
       "origin": "headwind",
       "added": "2026-12-06"
+    },
+    {
+      "id": "2027-08-15-libya-panel-mandate-expires",
+      "date": "2027-08-15",
+      "title": "UN Security Council: Libya Panel of Experts mandate expires (resolution 2819)",
+      "kind": "mandate_deadline",
+      "countries": [
+        "LY"
+      ],
+      "source": {
+        "publisher": "UN Security Council (resolution 2819, adopted 14 Apr 2026)",
+        "url": "https://unscr.com/en/resolutions/doc/2819/",
+        "descriptor": "Operative paragraph 24 of the resolution text (copy at unscr.com), read 7 Dec 2026"
+      },
+      "verified": true,
+      "added": "2026-12-07"
     },
     {
       "id": "2027-09-11-ps-legislative",

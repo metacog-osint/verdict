@@ -4247,7 +4247,7 @@
     "msg_type": "new",
     "human_review": "full",
     "us_person_data": "none",
-    "status_class": "claimed",
+    "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
     "published_at": "2026-12-08T00:00:00Z",
@@ -4262,15 +4262,15 @@
     "precision_class": "none",
     "visual": {
      "type": "page",
-     "url": "https://press.un.org/en/content/security-council"
+     "url": "https://unscr.com/en/resolutions/doc/2819/"
     },
     "sources": [
      {
       "id": "2026-12-15-libya-panel-interim-report",
       "publisher": "UN Security Council (resolution 2819)",
-      "url": "https://press.un.org/en/content/security-council",
+      "url": "https://unscr.com/en/resolutions/doc/2819/",
       "licence": "public",
-      "descriptor": "Due date as summarised in search results; not yet read in the resolution text",
+      "descriptor": "Operative paragraph 25 of the resolution text (copy at unscr.com), read 7 Dec 2026",
       "accessed_at": "2026-10-31T00:00:00Z"
      }
     ],
@@ -4278,9 +4278,9 @@
      "kind": "mandate_deadline",
      "date": "2026-12-15",
      "at": null,
-     "verified": false,
+     "verified": true,
      "forecast_ids": [],
-     "note": "Read UNSCR 2819 before registering a forecast on it.",
+     "note": "The Panel's interim report is due no later than this date.",
      "occurred": false,
      "origin": "verdict",
      "ref": null
@@ -7334,6 +7334,60 @@
      "occurred": false,
      "origin": "headwind",
      "ref": "FFPI"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-08-15-libya-panel-mandate-expires",
+    "program": "verdict",
+    "title": "Scheduled 2027-08-15: UN Security Council: Libya Panel of Experts mandate expires (resolution 2819)",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-07T00:00:00Z",
+    "published_at": "2026-12-07T16:05:36Z",
+    "valid_until": "2027-08-15T00:00:00Z",
+    "countries": [
+     "LY"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://unscr.com/en/resolutions/doc/2819/"
+    },
+    "sources": [
+     {
+      "id": "2027-08-15-libya-panel-mandate-expires",
+      "publisher": "UN Security Council (resolution 2819, adopted 14 Apr 2026)",
+      "url": "https://unscr.com/en/resolutions/doc/2819/",
+      "licence": "public",
+      "descriptor": "Operative paragraph 24 of the resolution text (copy at unscr.com), read 7 Dec 2026",
+      "accessed_at": "2026-12-07T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "mandate_deadline",
+     "date": "2027-08-15",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": false,
+     "origin": "verdict",
+     "ref": null
     }
    }
   },
