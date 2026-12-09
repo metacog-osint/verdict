@@ -1345,6 +1345,42 @@
       "added": "2026-12-07"
     },
     {
+      "id": "2026-12-08-canada-mx-update",
+      "date": "2026-12-08",
+      "title": "Mexico: Canada's travel advice, Regional advisory modified: Risk level section – exclusion to the regional advisory for Nuevo León broadened to the whole Monterrey Metropolitan Area",
+      "kind": "advisory_change",
+      "countries": [
+        "MX"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/mexico",
+        "descriptor": "Canada's own update note of 2026-12-08T18:09:30Z (read by Cordon)"
+      },
+      "ref": "MX",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-09"
+    },
+    {
+      "id": "2026-12-08-cdc-chikungunya-cuba-new",
+      "date": "2026-12-08",
+      "title": "Chikungunya in Cuba: CDC issued a level 2 travel health notice (Practice Enhanced Precautions)",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Centers for Disease Control and Prevention (CDC), Travelers' Health",
+        "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "chikungunya-cuba",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-09"
+    },
+    {
       "id": "2026-12-08-fr-2026-24863",
       "date": "2026-12-08",
       "title": "BIS: Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052 (comments close)",
