@@ -4461,7 +4461,7 @@
     "msg_type": "new",
     "human_review": "full",
     "us_person_data": "none",
-    "status_class": "claimed",
+    "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-06T00:00:00Z",
     "published_at": "2026-12-09T00:00:00Z",
@@ -4484,7 +4484,7 @@
       "publisher": "UN Security Council (resolution 2808, adopted 19 Dec 2025)",
       "url": "https://digitallibrary.un.org/record/4096723",
       "licence": "public",
-      "descriptor": "Mandate runs to 20 Dec 2026; date read in search summaries of the adoption record on 6 Dec 2026, resolution text not yet read",
+      "descriptor": "UN Digital Library catalogue record, whose title reads 'extension of the mandate of ... MONUSCO until 20 Dec. 2026'; read 9 Dec 2026. The resolution text itself was not read",
       "accessed_at": "2026-12-06T00:00:00Z"
      }
     ],
@@ -4492,9 +4492,9 @@
      "kind": "mandate_deadline",
      "date": "2026-12-20",
      "at": null,
-     "verified": false,
+     "verified": true,
      "forecast_ids": [],
-     "note": "Mandate end date as stated by the resolution's adoption record; read the resolution text before registering a forecast on a renewal.",
+     "note": "Mandate end date as stated by the UN Digital Library's title for the resolution; read the resolution text before registering a forecast on a renewal.",
      "occurred": false,
      "origin": "verdict",
      "ref": null
@@ -4515,7 +4515,7 @@
     "msg_type": "new",
     "human_review": "full",
     "us_person_data": "none",
-    "status_class": "claimed",
+    "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-06T00:00:00Z",
     "published_at": "2026-12-09T00:00:00Z",
@@ -4530,15 +4530,15 @@
     "precision_class": "none",
     "visual": {
      "type": "page",
-     "url": "https://www.securitycouncilreport.org/un-documents/document/s-res-2809.php"
+     "url": "https://digitallibrary.un.org/record/4096834"
     },
     "sources": [
      {
       "id": "2026-12-31-aussom-authorization-expires",
       "publisher": "UN Security Council (resolution 2809, adopted 23 Dec 2025)",
-      "url": "https://www.securitycouncilreport.org/un-documents/document/s-res-2809.php",
+      "url": "https://digitallibrary.un.org/record/4096834",
       "licence": "public",
-      "descriptor": "Authorization runs to 31 Dec 2026; date read in search summaries of the adoption record on 6 Dec 2026, resolution text not yet read",
+      "descriptor": "UN Digital Library catalogue record, whose title reads 'extension of the authorization of ... AUSSOM until 31 Dec. 2026'; read 9 Dec 2026. The resolution text itself was not read",
       "accessed_at": "2026-12-06T00:00:00Z"
      }
     ],
@@ -4546,9 +4546,9 @@
      "kind": "mandate_deadline",
      "date": "2026-12-31",
      "at": null,
-     "verified": false,
+     "verified": true,
      "forecast_ids": [],
-     "note": "Mandate end date as stated by the resolution's adoption record; read the resolution text before registering a forecast on a renewal.",
+     "note": "Authorization end date as stated by the UN Digital Library's title for the resolution; read the resolution text before registering a forecast on a renewal.",
      "occurred": false,
      "origin": "verdict",
      "ref": null
