@@ -1395,6 +1395,42 @@
       "added": "2026-12-08"
     },
     {
+      "id": "2026-12-09-canada-co-update",
+      "date": "2026-12-09",
+      "title": "Colombia: Canada's travel advice, Regional advisory increased: Risk level section – avoid non-essential travel to the city of Villavicencio",
+      "kind": "advisory_change",
+      "countries": [
+        "CO"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/colombia",
+        "descriptor": "Canada's own update note of 2026-12-09T13:37:16Z (read by Cordon)"
+      },
+      "ref": "CO",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-09-canada-mx-update",
+      "date": "2026-12-09",
+      "title": "Mexico: Canada's travel advice, Regional advisory modified: Risk level section – exclusion to the regional advisory for Nuevo León broadened to the whole Monterrey Metropolitan Area",
+      "kind": "advisory_change",
+      "countries": [
+        "MX"
+      ],
+      "source": {
+        "publisher": "Global Affairs Canada (Government of Canada)",
+        "url": "https://travel.gc.ca/destinations/mexico",
+        "descriptor": "Canada's own update note of 2026-12-09T16:06:09Z (read by Cordon)"
+      },
+      "ref": "MX",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-10"
+    },
+    {
       "id": "2026-12-09-fomc-decision",
       "date": "2026-12-09",
       "title": "Federal Reserve FOMC rate decision",
