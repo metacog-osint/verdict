@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .claude/
 drafts/resolutions_proposed.json
+# local agent notes, kept outside the repo
+/CLAUDE.md
+/HANDOFF.md
+/GEMINI.md
