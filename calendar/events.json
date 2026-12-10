@@ -1488,10 +1488,10 @@
       "source": {
         "publisher": "UN Security Council (resolution 2808, adopted 19 Dec 2025)",
         "url": "https://digitallibrary.un.org/record/4096723",
-        "descriptor": "Mandate runs to 20 Dec 2026; date read in search summaries of the adoption record on 6 Dec 2026, resolution text not yet read"
+        "descriptor": "UN Digital Library catalogue record, whose title reads 'extension of the mandate of ... MONUSCO until 20 Dec. 2026'; read 9 Dec 2026. The resolution text itself was not read"
       },
-      "verified": false,
-      "note": "Mandate end date as stated by the resolution's adoption record; read the resolution text before registering a forecast on a renewal.",
+      "verified": true,
+      "note": "Mandate end date as stated by the UN Digital Library's title for the resolution; read the resolution text before registering a forecast on a renewal.",
       "added": "2026-12-06"
     },
     {
@@ -1504,11 +1504,11 @@
       ],
       "source": {
         "publisher": "UN Security Council (resolution 2809, adopted 23 Dec 2025)",
-        "url": "https://www.securitycouncilreport.org/un-documents/document/s-res-2809.php",
-        "descriptor": "Authorization runs to 31 Dec 2026; date read in search summaries of the adoption record on 6 Dec 2026, resolution text not yet read"
+        "url": "https://digitallibrary.un.org/record/4096834",
+        "descriptor": "UN Digital Library catalogue record, whose title reads 'extension of the authorization of ... AUSSOM until 31 Dec. 2026'; read 9 Dec 2026. The resolution text itself was not read"
       },
-      "verified": false,
-      "note": "Mandate end date as stated by the resolution's adoption record; read the resolution text before registering a forecast on a renewal.",
+      "verified": true,
+      "note": "Authorization end date as stated by the UN Digital Library's title for the resolution; read the resolution text before registering a forecast on a renewal.",
       "added": "2026-12-06"
     },
     {
