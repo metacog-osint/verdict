@@ -1447,6 +1447,24 @@
       "added": "2026-11-15"
     },
     {
+      "id": "2026-12-11-state-bb-level",
+      "date": "2026-12-11",
+      "title": "Barbados: US travel advisory raised from level 1 to 2",
+      "kind": "advisory_change",
+      "countries": [
+        "BB"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "BB",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-11"
+    },
+    {
       "id": "2026-12-15-libya-panel-interim-report",
       "date": "2026-12-15",
       "title": "UN Libya sanctions panel of experts interim report due",

@@ -4454,6 +4454,60 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-11-state-bb-level",
+    "program": "verdict",
+    "title": "On 2026-12-11: Barbados: US travel advisory raised from level 1 to 2",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-11T00:00:00Z",
+    "published_at": "2026-12-11T00:00:00Z",
+    "valid_until": "2026-12-11T00:00:00Z",
+    "countries": [
+     "BB"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html"
+    },
+    "sources": [
+     {
+      "id": "2026-12-11-state-bb-level",
+      "publisher": "US Department of State",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
+      "licence": "public",
+      "descriptor": "Travel advisory change detected by Cordon",
+      "accessed_at": "2026-12-11T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-11",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "BB"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2026-12-15-libya-panel-interim-report",
     "program": "verdict",
     "title": "Scheduled 2026-12-15: UN Libya sanctions panel of experts interim report due",
