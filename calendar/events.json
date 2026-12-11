@@ -2374,6 +2374,22 @@
       "added": "2026-12-06"
     },
     {
+      "id": "2027-06-09-fomc-decision",
+      "date": "2027-06-09",
+      "title": "Federal Reserve FOMC rate decision",
+      "kind": "rule_date",
+      "countries": [
+        "US"
+      ],
+      "source": {
+        "publisher": "Board of Governors of the Federal Reserve System",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      "ref": "FOMC",
+      "origin": "headwind",
+      "added": "2026-12-11"
+    },
+    {
       "id": "2027-08-15-libya-panel-mandate-expires",
       "date": "2027-08-15",
       "title": "UN Security Council: Libya Panel of Experts mandate expires (resolution 2819)",
