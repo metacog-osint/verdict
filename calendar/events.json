@@ -2408,6 +2408,20 @@
       "added": "2026-12-11"
     },
     {
+      "id": "2027-06-10-ecb-decision",
+      "date": "2027-06-10",
+      "title": "ECB Governing Council monetary policy decision",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+      },
+      "ref": "ECB",
+      "origin": "headwind",
+      "added": "2026-12-12"
+    },
+    {
       "id": "2027-08-15-libya-panel-mandate-expires",
       "date": "2027-08-15",
       "title": "UN Security Council: Libya Panel of Experts mandate expires (resolution 2819)",
