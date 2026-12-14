@@ -1,0 +1,287 @@
+{
+ "schema": "tic-lane-record/1",
+ "as_of": "2026-12-14T20:23:55Z",
+ "what": "A lane is one kind of item from one program. Its record counts what it flagged and, once a second source has been checked, how many were confirmed, withdrawn by their source, or left unconfirmed when the lane's horizon ended.",
+ "not_a_forecast": "A lane record describes how a measurement has behaved. It is not a warning or a forecast, gives no likelihood to any item, and is kept apart from the Brier score.",
+ "counts_only": "Counts only: no rate or skill figure for a lane until it has 30 independently scored items.",
+ "independent_rule": "Flags on one place no more than 3 days apart count as one independent item.",
+ "min_scored_for_rate": 30,
+ "scored_apart": [
+  "vis"
+ ],
+ "source": "https://cop.theintelligence.company/data/lane-log.jsonl",
+ "lanes": [
+  {
+   "id": "blackout-outage-triage",
+   "name": "Blackout's internet outages and single-source dips, read through COP's triage",
+   "program": "blackout",
+   "horizon_days": 14,
+   "second_source": "The provider's own stated cause, Access Now's #KeepItOn records, or two wire services reporting the same outage",
+   "replay": {
+    "source": "Access Now's #KeepItOn STOP dataset, 2025",
+    "attribution": "Access Now, #KeepItOn STOP",
+    "run": "stop-2025-three-layer-2026-11-16",
+    "matched_shutdowns": 157,
+    "text": "Replay, not live: in Access Now's documented 2025 shutdowns (157 compared, each against its own country's ordinary days), triage read natural on 15.9% of shutdowns and 5.8% of ordinary days; tension context on 13.4% of shutdowns and 8.8% of ordinary days; open on 58.6% of shutdowns and 80.9% of ordinary days."
+   },
+   "background": {
+    "country_days": 8540,
+    "days": 35,
+    "countries": 244,
+    "would_read": {
+     "natural": 0.0098,
+     "tension context": 0.0439,
+     "open": 0.9463
+    },
+    "as_of": "2026-12-14T20:21:25Z"
+   },
+   "outside_check": true,
+   "note": null,
+   "segments": [
+    {
+     "method_version": "outage-triage 0.9",
+     "since": "2026-11-25",
+     "last": "2026-12-14",
+     "flagged": 75,
+     "flagged_independent": 52,
+     "confirmed": 0,
+     "withdrawn": 0,
+     "unconfirmed": 0,
+     "waiting": 51,
+     "not_checked": 24,
+     "scored": 0,
+     "scored_independent": 0,
+     "enough_for_a_rate": false
+    }
+   ]
+  },
+  {
+   "id": "cop-direction",
+   "name": "COP's direction words, per place",
+   "program": "cop",
+   "horizon_days": 10,
+   "second_source": "The same layers' own numbers for the week after each Monday's call (Verdict reads the follow-up lines)",
+   "replay": null,
+   "background": null,
+   "outside_check": true,
+   "note": null,
+   "segments": [
+    {
+     "method_version": "direction rule 1",
+     "since": "2026-11-23",
+     "last": null,
+     "flagged": 18,
+     "flagged_independent": null,
+     "confirmed": 3.0,
+     "withdrawn": null,
+     "unconfirmed": 4.0,
+     "waiting": 9,
+     "not_checked": null,
+     "void": 2,
+     "scored": 7.0,
+     "scored_independent": 7.0,
+     "enough_for_a_rate": false
+    }
+   ]
+  },
+  {
+   "id": "cop-three-signal",
+   "name": "COP's three-signal join, the Strait of Hormuz and the Gulf",
+   "program": "cop",
+   "horizon_days": 7,
+   "second_source": "UKMTO's incident reports in the same circle (planned label set; terms to be quoted before any replay is published)",
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": [
+    {
+     "method_version": "three-signal 0.4",
+     "since": "2026-11-25",
+     "last": "2026-12-10",
+     "flagged": 16,
+     "flagged_independent": 1,
+     "confirmed": 0,
+     "withdrawn": 0,
+     "unconfirmed": 0,
+     "waiting": 3,
+     "not_checked": 13,
+     "scored": 0,
+     "scored_independent": 0,
+     "enough_for_a_rate": false
+    },
+    {
+     "method_version": "three-signal 0.5",
+     "since": "2026-12-10",
+     "last": "2026-12-13",
+     "flagged": 4,
+     "flagged_independent": 1,
+     "confirmed": 0,
+     "withdrawn": 0,
+     "unconfirmed": 0,
+     "waiting": 4,
+     "not_checked": 0,
+     "scored": 0,
+     "scored_independent": 0,
+     "enough_for_a_rate": false
+    }
+   ]
+  },
+  {
+   "id": "elements",
+   "name": "Elements' natural hazards",
+   "program": "elements",
+   "horizon_days": null,
+   "second_source": "Planned: GDACS and USGS revise and end their own events (withdrawn and ended counts)",
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "noisefloor",
+   "name": "Noisefloor's GPS interference",
+   "program": "noisefloor",
+   "horizon_days": null,
+   "second_source": "Planned: GPSJam and the HÆRTS cross-check (terms to be quoted first)",
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "blackout-other",
+   "name": "Blackout's other items (OONI, providers' status, public-report counts)",
+   "program": "blackout",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "watchfloor",
+   "name": "Watchfloor's conflict attention",
+   "program": "watchfloor",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "context",
+   "name": "Context's press framing",
+   "program": "context",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "vigil",
+   "name": "Vigil's ransomware claims and exploited vulnerabilities",
+   "program": "vigil",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "cordon",
+   "name": "Cordon's official notices and travel advisories",
+   "program": "cordon",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "headwind",
+   "name": "Headwind's prices and list changes",
+   "program": "headwind",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "orbit",
+   "name": "Orbit's launches, reentries and GEO belt",
+   "program": "orbit",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "launch",
+   "name": "Launch's space-operations flight restrictions",
+   "program": "launch",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "undertow",
+   "name": "Undertow's influence operations",
+   "program": "undertow",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "wake",
+   "name": "Wake's chokepoints, ports and AIS records",
+   "program": "wake",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  },
+  {
+   "id": "relief",
+   "name": "Relief's appeals and outbreak notices",
+   "program": "relief",
+   "horizon_days": null,
+   "second_source": null,
+   "replay": null,
+   "background": null,
+   "outside_check": false,
+   "note": "No outside check yet",
+   "segments": []
+  }
+ ]
+}

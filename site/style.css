@@ -68,6 +68,9 @@ a { color: var(--mark); }
 }
 .scores-note { color: var(--muted); margin: 8px 0 0; }
 .table-scroll { overflow-x: auto; }
+#lane-table { min-width: 760px; }
+#lane-table th[scope="row"] { font-weight: 600; width: 34%; }
+.lane-sub { display: block; font-weight: 400; color: var(--muted); font-size: 12px; }
 details.item { border-top: 1px solid var(--soft); padding: 8px 2px; }
 details.item:first-child { border-top: 0; }
 details.item summary { cursor: pointer; display: flex; gap: 10px; flex-wrap: wrap; align-items: baseline; }

@@ -64,18 +64,20 @@ jobs:
           python tools/verdict.py calendar --sync cordon
           python tools/verdict.py calendar --sync headwind || echo "::warning::Headwind's events were not synced"
           python tools/direction_record.py sync || echo "::error::COP's direction log was not taken"
+          python tools/lane_record.py sync || echo "::error::COP's lane log was not taken"
           python tools/vis_record.py sync || echo "::error::Vis's forecasts were not scored"
           python tools/verdict.py check
           python tools/direction_record.py check
+          python tools/lane_record.py check
           python tools/vis_record.py check
           python tools/build_site.py
           python tools/build_site.py --check
       - name: Commit when the calendar changed
         run: |
-          if [ -n "$(git status --porcelain -- calendar site ledger/direction-log.jsonl ledger/vis-skill.jsonl)" ]; then
+          if [ -n "$(git status --porcelain -- calendar site ledger/direction-log.jsonl ledger/lane-log.jsonl lanes ledger/vis-skill.jsonl)" ]; then
             git config user.name "verdict-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add calendar site ledger/direction-log.jsonl ledger/vis-skill.jsonl
+            git add calendar site ledger/direction-log.jsonl ledger/lane-log.jsonl lanes ledger/vis-skill.jsonl
             git commit -q -m "calendar: sync from Cordon and Headwind $(date -u +%Y-%m-%d)"
             git push -q origin HEAD:main
           else

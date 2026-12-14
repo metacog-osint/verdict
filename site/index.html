@@ -81,6 +81,20 @@
       locked log</a>.</p>
   </section>
 
+  <section class="card" aria-labelledby="lane-h">
+    <div class="card-head">
+      <h2 id="lane-h">Every lane's record</h2>
+      <p class="muted small">A lane is one kind of item from one program on
+        <a href="https://cop.theintelligence.company/">COP</a>. COP logs what a lane flags before the outcome can be
+        known. A second source then confirms it or does not. Every lane is listed, checked or not, in COP's order.</p>
+    </div>
+    <div id="lane-record" class="small"></div>
+    <p class="scores-note small">A lane record describes how a measurement has behaved. It is not a warning or a
+      forecast, gives no likelihood to any item, and is kept apart from the Brier score above. Vis's weather forecasts
+      are true forecasts, so they are scored on their own <a href="#vis-h">below</a>.
+      <a href="https://github.com/metacog-osint/verdict/blob/main/ledger/lane-log.jsonl">The locked log</a>.</p>
+  </section>
+
   <section class="card" aria-labelledby="vis-h">
     <div class="card-head">
       <h2 id="vis-h">Vis's weather forecasts, scored</h2>
@@ -132,6 +146,7 @@
     <a href="data/scores.json">Scores (JSON)</a>
     <a href="data/calendar.geojson">Calendar (GeoJSON)</a>
     <a href="data/vis.json">Vis scores (JSON)</a>
+    <a href="data/lanes.json">Lane records (JSON)</a>
     <a href="https://github.com/metacog-osint/verdict">Source code and ledger</a></nav>
 </footer>
 <script src="app.js"></script>

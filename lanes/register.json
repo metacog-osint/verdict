@@ -1,0 +1,210 @@
+{
+ "schema": "tic-lane-register/1",
+ "source": "https://cop.theintelligence.company/data/lanes.json",
+ "as_of": "2026-12-14T20:23:55Z",
+ "lanes": [
+  {
+   "id": "blackout-outage-triage",
+   "name": "Blackout's internet outages and single-source dips, read through COP's triage",
+   "program": "blackout",
+   "horizon_days": 14,
+   "second_source": "The provider's own stated cause, Access Now's #KeepItOn records, or two wire services reporting the same outage",
+   "logged": true,
+   "scored_elsewhere": false,
+   "replay": {
+    "source": "Access Now's #KeepItOn STOP dataset, 2025",
+    "attribution": "Access Now, #KeepItOn STOP",
+    "run": "stop-2025-three-layer-2026-11-16",
+    "matched_shutdowns": 157,
+    "text": "Replay, not live: in Access Now's documented 2025 shutdowns (157 compared, each against its own country's ordinary days), triage read natural on 15.9% of shutdowns and 5.8% of ordinary days; tension context on 13.4% of shutdowns and 8.8% of ordinary days; open on 58.6% of shutdowns and 80.9% of ordinary days."
+   },
+   "background": {
+    "country_days": 8540,
+    "days": 35,
+    "countries": 244,
+    "would_read": {
+     "natural": 0.0098,
+     "tension context": 0.0439,
+     "open": 0.9463
+    },
+    "as_of": "2026-12-14T20:21:25Z"
+   }
+  },
+  {
+   "id": "cop-direction",
+   "name": "COP's direction words, per place",
+   "program": "cop",
+   "horizon_days": 10,
+   "second_source": "The same layers' own numbers for the week after each Monday's call (Verdict reads the follow-up lines)",
+   "logged": true,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "cop-three-signal",
+   "name": "COP's three-signal join, the Strait of Hormuz and the Gulf",
+   "program": "cop",
+   "horizon_days": 7,
+   "second_source": "UKMTO's incident reports in the same circle (planned label set; terms to be quoted before any replay is published)",
+   "logged": true,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "elements",
+   "name": "Elements' natural hazards",
+   "program": "elements",
+   "horizon_days": null,
+   "second_source": "Planned: GDACS and USGS revise and end their own events (withdrawn and ended counts)",
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "noisefloor",
+   "name": "Noisefloor's GPS interference",
+   "program": "noisefloor",
+   "horizon_days": null,
+   "second_source": "Planned: GPSJam and the HÆRTS cross-check (terms to be quoted first)",
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "blackout-other",
+   "name": "Blackout's other items (OONI, providers' status, public-report counts)",
+   "program": "blackout",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "vis",
+   "name": "Vis's weather forecasts",
+   "program": "vis",
+   "horizon_days": null,
+   "second_source": "METAR observations (verified on their own, kept apart from lane records because these are true forecasts)",
+   "logged": false,
+   "scored_elsewhere": true,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "watchfloor",
+   "name": "Watchfloor's conflict attention",
+   "program": "watchfloor",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "context",
+   "name": "Context's press framing",
+   "program": "context",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "vigil",
+   "name": "Vigil's ransomware claims and exploited vulnerabilities",
+   "program": "vigil",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "cordon",
+   "name": "Cordon's official notices and travel advisories",
+   "program": "cordon",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "headwind",
+   "name": "Headwind's prices and list changes",
+   "program": "headwind",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "orbit",
+   "name": "Orbit's launches, reentries and GEO belt",
+   "program": "orbit",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "launch",
+   "name": "Launch's space-operations flight restrictions",
+   "program": "launch",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "undertow",
+   "name": "Undertow's influence operations",
+   "program": "undertow",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "wake",
+   "name": "Wake's chokepoints, ports and AIS records",
+   "program": "wake",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  },
+  {
+   "id": "relief",
+   "name": "Relief's appeals and outbreak notices",
+   "program": "relief",
+   "horizon_days": null,
+   "second_source": null,
+   "logged": false,
+   "scored_elsewhere": false,
+   "replay": null,
+   "background": null
+  }
+ ]
+}
