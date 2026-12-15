@@ -1,6 +1,6 @@
 {
  "schema": "tic-lane-record/1",
- "as_of": "2026-12-15T10:23:34Z",
+ "as_of": "2026-12-15T12:23:24Z",
  "what": "A lane is one kind of item from one program. Its record counts what it flagged and, once a second source has been checked, how many were confirmed, withdrawn by their source, or left unconfirmed when the lane's horizon ended.",
  "not_a_forecast": "A lane record describes how a measurement has behaved. It is not a warning or a forecast, gives no likelihood to any item, and is kept apart from the Brier score.",
  "counts_only": "Counts only: no rate or skill figure for a lane until it has 30 independently scored items.",
@@ -33,7 +33,7 @@
      "tension context": 0.0433,
      "open": 0.9469
     },
-    "as_of": "2026-12-15T10:21:16Z"
+    "as_of": "2026-12-15T12:21:09Z"
    },
    "outside_check": true,
    "note": null,
@@ -113,13 +113,13 @@
     {
      "method_version": "three-signal 0.5",
      "since": "2026-12-10",
-     "last": "2026-12-13",
-     "flagged": 4,
+     "last": "2026-12-15",
+     "flagged": 5,
      "flagged_independent": 1,
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 4,
+     "waiting": 5,
      "not_checked": 0,
      "scored": 0,
      "scored_independent": 0,
