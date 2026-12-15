@@ -4,8 +4,11 @@ The page reads these files directly, so each must be strict JSON (no NaN or Infi
 keep probabilities, outcomes and Brier figures in range, and carry times that parse. The build must not depend on
 the clock, and must still produce every file from an empty ledger. Run as a plain script or with unittest.
 """
+import base64
+import hashlib
 import json
 import math
+import re
 import shutil
 import sys
 import tempfile
@@ -152,6 +155,26 @@ class CommittedData(unittest.TestCase):
                 doc = self.docs[name]
                 self.assertEqual(doc["schema"], schema)
                 self.assertTrue(doc["as_of"] is None or is_aware_time(doc["as_of"]))
+
+
+class ContentSecurityPolicy(unittest.TestCase):
+    def test_every_page_carries_a_policy_that_fits_what_it_loads(self):
+        pages = sorted((ROOT / "site").rglob("*.html"))
+        self.assertTrue(pages)
+        for page in pages:
+            with self.subTest(page=page.name):
+                text = page.read_text(encoding="utf-8")
+                found = re.search(r'<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="([^"]+)">', text)
+                self.assertIsNotNone(found)
+                policy = dict(d.strip().split(" ", 1) for d in found[1].split(";"))
+                inline = re.findall(r"<script>(.*?)</script>", text, re.S)
+                hashes = "".join(f" 'sha256-{base64.b64encode(hashlib.sha256(s.encode()).digest()).decode()}'"
+                                 for s in inline)
+                self.assertEqual(policy["default-src"], "'none'")
+                self.assertEqual(policy["script-src"], "'self'" + hashes)
+                self.assertEqual(policy["connect-src"], "'self' https://cop.theintelligence.company")
+                self.assertEqual(policy["base-uri"], "'self'" if "createElement(\"base\")" in text else "'none'")
+                self.assertEqual(policy["form-action"], "'none'")
 
 
 class Build(unittest.TestCase):
