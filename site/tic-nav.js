@@ -1,4 +1,4 @@
-/*! tic-nav.js v2.5.1 · The Intelligence Company house bar: a link home and a Programs menu · canonical copy:
+/*! tic-nav.js v2.5.2 · The Intelligence Company house bar: a link home and a Programs menu · canonical copy:
  *  the hub's site/shared/tic-nav.js (copy into each site with tic-nav.css; keep the version line).
  *  SPDX-License-Identifier: MIT. Copyright (c) 2026 The Intelligence Company. MIT in every repository it is
  *  copied into, whatever that repository's own licence.
@@ -30,6 +30,8 @@
  *    TicNav.minimize(bool)   minimizes (true) or restores (false) it, and remembers the choice
  *  v1.13 (15 Nov 2026): Wake (shipping through maritime chokepoints, beta) in the Programs menu.
  *
+ *  v2.5.2 (7 Dec 2026): a health state is read only if FRESH has it as its own key ("constructor" no longer passes),
+ *  and a health file whose programs is not a list is ignored.
  *  v2.5.1 (29 Nov 2026): Orbit's entry reads what is in orbit and what changed, Launch's leads with
  *    scheduled launches, and each names the links between the two sites.
  *
@@ -114,7 +116,7 @@
     { id: "blackout", name: "Blackout", href: "https://blackout.theintelligence.company", status: "beta", group: "layers", layer: "cyber",
       label: "Cyberspace · internet and power outages",
       short: "Where the lights go out and the internet goes dark, worldwide.",
-      long: "Where the lights go out and the internet goes dark: country outages from Georgia Tech IODA and Cloudflare Radar, censorship measurements from OONI, BGP hijacks and route leaks from Cloudflare Radar, the Zaporizhzhya nuclear plant's off-site power as the IAEA reports it, US power outages by county and US grid operators' demand against their own forecasts, a watch on the Starlink, Amazon, Microsoft and Google networks and on eleven providers' own status pages, and a hand-compiled register of submarine cable corridors. A drop is called a likely shutdown only when OONI shows blocking in the same country. Updated every four hours." },
+      long: "Where the lights go out and the internet goes dark: country outages from Georgia Tech IODA and Cloudflare Radar, censorship measurements from OONI, BGP hijacks and route leaks from Cloudflare Radar, the Zaporizhzhya nuclear plant's off-site power as the IAEA reports it, US power outages by county and US grid operators' demand against their own forecasts, a watch on the Starlink, Amazon, Microsoft and Google networks and on eleven providers' own status pages, and a hand-compiled register of submarine cable corridors. A drop is never called a shutdown: OONI measuring blocking rise in the outage's own hours supports one, and a drop alone may be a power or physical fault. Updated every four hours." },
     { id: "noisefloor", name: "Noisefloor", href: "https://noisefloor.theintelligence.company", status: "live", group: "layers", layer: "ems",
       label: "Spectrum · GPS interference",
       short: "Where GPS is being jammed or spoofed, mapped every day.",
@@ -345,12 +347,12 @@
     menu.append(btn, panel);
 
     function applyHealth(h) {
-      if (!h) return;
+      if (!h || !Array.isArray(h.programs)) return;
       var state = {};
       h.programs.forEach(function (x) { if (x && x.id) state[x.id] = x.state; });
       items.forEach(function (a) {
         var p = a._p, s = state[p.id];
-        if (!FRESH[s]) return;
+        if (typeof s !== "string" || !Object.prototype.hasOwnProperty.call(FRESH, s)) return;
         fresh[p.id] = s;
         var dot = el("span", "tic-house-dot f-" + s);
         dot.title = FRESH[s] + ", in COP's health check";
@@ -428,7 +430,7 @@
   }
 
   window.TicNav = {
-    version: "2.5.1", programs: PROGRAMS.slice(), mount: mount,
+    version: "2.5.2", programs: PROGRAMS.slice(), mount: mount,
     minimized: function () { return document.documentElement.classList.contains("tic-house-minimized"); },
     minimize: function (min) { if (setMini) setMini(min !== false, true); }
   };
