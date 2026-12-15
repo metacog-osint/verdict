@@ -1,6 +1,6 @@
 {
  "schema": "tic-lane-record/1",
- "as_of": "2026-12-14T20:23:55Z",
+ "as_of": "2026-12-15T10:23:34Z",
  "what": "A lane is one kind of item from one program. Its record counts what it flagged and, once a second source has been checked, how many were confirmed, withdrawn by their source, or left unconfirmed when the lane's horizon ended.",
  "not_a_forecast": "A lane record describes how a measurement has behaved. It is not a warning or a forecast, gives no likelihood to any item, and is kept apart from the Brier score.",
  "counts_only": "Counts only: no rate or skill figure for a lane until it has 30 independently scored items.",
@@ -25,15 +25,15 @@
     "text": "Replay, not live: in Access Now's documented 2025 shutdowns (157 compared, each against its own country's ordinary days), triage read natural on 15.9% of shutdowns and 5.8% of ordinary days; tension context on 13.4% of shutdowns and 8.8% of ordinary days; open on 58.6% of shutdowns and 80.9% of ordinary days."
    },
    "background": {
-    "country_days": 8540,
-    "days": 35,
+    "country_days": 8784,
+    "days": 36,
     "countries": 244,
     "would_read": {
      "natural": 0.0098,
-     "tension context": 0.0439,
-     "open": 0.9463
+     "tension context": 0.0433,
+     "open": 0.9469
     },
-    "as_of": "2026-12-14T20:21:25Z"
+    "as_of": "2026-12-15T10:21:16Z"
    },
    "outside_check": true,
    "note": null,
@@ -41,14 +41,14 @@
     {
      "method_version": "outage-triage 0.9",
      "since": "2026-11-25",
-     "last": "2026-12-14",
-     "flagged": 75,
-     "flagged_independent": 52,
+     "last": "2026-12-15",
+     "flagged": 80,
+     "flagged_independent": 55,
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 51,
-     "not_checked": 24,
+     "waiting": 54,
+     "not_checked": 26,
      "scored": 0,
      "scored_independent": 0,
      "enough_for_a_rate": false
@@ -104,8 +104,8 @@
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 3,
-     "not_checked": 13,
+     "waiting": 2,
+     "not_checked": 14,
      "scored": 0,
      "scored_independent": 0,
      "enough_for_a_rate": false

@@ -1465,6 +1465,70 @@
       "added": "2026-12-11"
     },
     {
+      "id": "2026-12-14-fcdo-chad-alert",
+      "date": "2026-12-14",
+      "title": "Chad: UK FCDO advice changed from \"advises against all travel to parts\" to \"advises against all travel to parts and all but essential travel to parts\"",
+      "kind": "advisory_change",
+      "countries": [
+        "TD"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/chad",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "chad",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-15"
+    },
+    {
+      "id": "2026-12-14-japan-nc-level",
+      "date": "2026-12-14",
+      "title": "New Caledonia: Japan's danger level lowered from \"Level 2: Avoid non-essential travel\" to \"Level 1: Exercise caution\"",
+      "kind": "advisory_change",
+      "countries": [
+        "NC"
+      ],
+      "source": {
+        "publisher": "Ministry of Foreign Affairs of Japan (外務省)",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T101.html",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "NC",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-fr-2026-25447",
+      "date": "2026-12-15",
+      "title": "BIS: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies (effective date)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (BIS)",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+      },
+      "ref": "2026-25447",
+      "origin": "headwind",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-fr-2026-25491",
+      "date": "2026-12-15",
+      "title": "BIS: Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055 (comments close)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (BIS)",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas"
+      },
+      "ref": "2026-25491",
+      "origin": "headwind",
+      "added": "2026-12-15"
+    },
+    {
       "id": "2026-12-15-libya-panel-interim-report",
       "date": "2026-12-15",
       "title": "UN Libya sanctions panel of experts interim report due",
@@ -1480,6 +1544,24 @@
       "verified": true,
       "note": "The Panel's interim report is due no later than this date.",
       "added": "2026-10-31"
+    },
+    {
+      "id": "2026-12-15-safetravel-mu-level",
+      "date": "2026-12-15",
+      "title": "Mauritius: New Zealand SafeTravel advice raised from \"No advice level at this time\" to \"Exercise normal safety and security precautions\"",
+      "kind": "advisory_change",
+      "countries": [
+        "MU"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/mauritius",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "MU",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-15"
     },
     {
       "id": "2026-12-17-ecb-decision",
@@ -1528,6 +1610,32 @@
       "verified": true,
       "note": "Authorization end date as stated by the UN Digital Library's title for the resolution; read the resolution text before registering a forecast on a renewal.",
       "added": "2026-12-06"
+    },
+    {
+      "id": "2027-01-01-fr-2026-25497",
+      "date": "2027-01-01",
+      "title": "USTR: Determination of Trade Surplus in Certain Sugar and Syrup Goods and Sugar-Containing Products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [
+        "CL",
+        "CO",
+        "CR",
+        "DO",
+        "GT",
+        "HN",
+        "MA",
+        "NI",
+        "PA",
+        "PE",
+        "SV"
+      ],
+      "source": {
+        "publisher": "US Federal Register (USTR)",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25497/determination-of-trade-surplus-in-certain-sugar-and-syrup-goods-and-sugar-containing-products-of"
+      },
+      "ref": "2026-25497",
+      "origin": "headwind",
+      "added": "2026-12-15"
     },
     {
       "id": "2027-01-05-fr-2026-24542",
@@ -2142,6 +2250,20 @@
       "verified": false,
       "note": "With municipal elections. Press reports a convening decree signed 9 Nov 2026; the decree text was not found on prc.cm.",
       "added": "2026-11-18"
+    },
+    {
+      "id": "2027-02-16-fr-2026-25447",
+      "date": "2027-02-16",
+      "title": "BIS: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (BIS)",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+      },
+      "ref": "2026-25447",
+      "origin": "headwind",
+      "added": "2026-12-15"
     },
     {
       "id": "2027-03-05-fao-ffpi-release",
