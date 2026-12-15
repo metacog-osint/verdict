@@ -266,6 +266,50 @@
     })));
   }
 
+  /* Each lane's counts (tools/lane_record.py), one row per method version, in COP's order. Counts only. */
+  function laneRecord(d) {
+    var box = document.getElementById("lane-record");
+    if (!d || !d.lanes || !d.lanes.length) {
+      box.replaceChildren(h("p", { "class": "empty" }, [d ? "No lane has been logged yet." : "The lane records could not be loaded."]));
+      return;
+    }
+    function share(x) { return (x * 100).toFixed(1) + "%"; }
+    function cell(x) { return h("td", null, [x == null ? "—" : String(x)]); }
+    var notes = [], tb = h("tbody");
+    d.lanes.forEach(function (l) {
+      var segs = l.segments.length ? l.segments : [null];
+      segs.forEach(function (g) {
+        var x = g || {}, scored = l.outside_check && g;
+        tb.append(h("tr", null, [
+          h("th", { scope: "row" }, [l.name, g ? h("span", { "class": "lane-sub" }, [g.method_version + ", since " + day(g.since)]) : null]),
+          cell(x.flagged), cell(scored ? x.confirmed : null), cell(scored ? x.withdrawn : null), cell(scored ? x.unconfirmed : null),
+          cell(x.waiting), cell(x.not_checked),
+          h("td", null, [l.note || (x.enough_for_a_rate ? "30 or more scored" : x.scored_independent + " of " + d.min_scored_for_rate)])]));
+      });
+      if (l.id === "cop-direction" && l.segments.length) {
+        var v = l.segments.reduce(function (a, g) { return a + (g.void || 0); }, 0);
+        notes.push("Direction words: confirmed means the word held the next week, unconfirmed means it faded or reversed" +
+          (v ? ", and " + v + " void because too few days were read" : "") + ". They are checked against the same layers' " +
+          "later numbers, not an outside source. Places sharing one press series count once when scored.");
+      }
+      if (l.replay) notes.push(l.name + ". " + l.replay.text);
+      if (l.background) {
+        notes.push("Background, every country-day whether or not it had an outage: on " + l.background.country_days.toLocaleString("en-GB") +
+          " country-days in COP's archive (" + l.background.days + " days, " + l.background.countries + " countries), triage would have read " +
+          Object.keys(l.background.would_read).map(function (k) { return k + " on " + share(l.background.would_read[k]); }).join(", ") + ".");
+      }
+    });
+    var table = h("table", { "class": "scores-table", id: "lane-table", "data-tic-fold": "" }, [h("thead", null, [h("tr", null,
+      ["Lane", "Flagged", "Confirmed", "Withdrawn", "Unconfirmed", "Waiting", "Not checked yet", "Scored, independent"].map(function (t) {
+        return h("th", { scope: "col" }, [t]); }))]), tb]);
+    notes = ["Waiting: the lane's time for a second source to report has not ended. Not checked yet: it has ended and nobody " +
+      "has looked, so the item is not counted as unconfirmed. A method change starts a new row, and rows are never added together.",
+      d.counts_only + " " + d.independent_rule].concat(notes);
+    box.replaceChildren.apply(box, [h("div", { "class": "table-scroll" }, [table])].concat(notes.map(function (t) {
+      return h("p", { "class": "scores-note" }, [t]);
+    })));
+  }
+
   /* Vis's forecasts against METARs (tools/vis_record.py): Brier, base rate and skill by hazard and level, with lead
    * days and reliability folded below. Skill shows only where a row meets Vis's readable rule. */
   var VIS_UNITS = { wind: " km/h", vis: " m", heat: " °C", cold: " °C" };
@@ -322,6 +366,7 @@
 
   function render(data) {
     directionRecord(data.d);
+    laneRecord(data.l);
     visRecord(data.v);
     tiles(data.f.forecasts, data.s);
     board(data.f.forecasts);
@@ -339,11 +384,12 @@
   function optional(u) {
     return fetch(u, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
-  var directionData = optional("data/direction.json"), visData = optional("data/vis.json");
+  var directionData = optional("data/direction.json"), visData = optional("data/vis.json"),
+    laneData = optional("data/lanes.json");
   Promise.all(["data/forecasts.json", "data/scores.json", "data/calendar.geojson"].map(function (u) {
     return fetch(u, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); });
-  }).concat([directionData, visData])).then(function (d) {
-    var data = { f: d[0], s: d[1], c: d[2], d: d[3], v: d[4] };
+  }).concat([directionData, visData, laneData])).then(function (d) {
+    var data = { f: d[0], s: d[1], c: d[2], d: d[3], v: d[4], l: d[5] };
     render(data);
     T.onChange(function () { render(data); });
   }).catch(function (e) {

@@ -18,7 +18,7 @@ import build_site  # noqa: E402
 import verdict  # noqa: E402
 
 DATA = ROOT / "site" / "data"
-DATA_FILES = ("forecasts.json", "scores.json", "direction.json", "vis.json", "calendar.geojson", "feed.geojson")
+DATA_FILES = ("forecasts.json", "scores.json", "direction.json", "lanes.json", "vis.json", "calendar.geojson", "feed.geojson")
 STATUSES = {"open", "resolved", "void", "superseded", "cancelled"}
 
 
@@ -147,7 +147,7 @@ class CommittedData(unittest.TestCase):
             self.assertTrue(is_time(f["properties"]["valid_until"]), f["properties"]["id"])
 
     def test_the_side_records_carry_their_schema_and_times(self):
-        for name, schema in (("direction.json", "tic-direction-record/1"), ("vis.json", "tic-vis-record/1")):
+        for name, schema in (("direction.json", "tic-direction-record/1"), ("lanes.json", "tic-lane-record/1"), ("vis.json", "tic-vis-record/1")):
             with self.subTest(name):
                 doc = self.docs[name]
                 self.assertEqual(doc["schema"], schema)
