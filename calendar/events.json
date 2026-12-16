@@ -1858,6 +1858,20 @@
       "added": "2026-12-04"
     },
     {
+      "id": "2027-01-06-fr-2026-25552",
+      "date": "2027-01-06",
+      "title": "BIS: Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (BIS)",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
+      },
+      "ref": "2026-25552",
+      "origin": "headwind",
+      "added": "2026-12-16"
+    },
+    {
       "id": "2027-01-08-fao-ffpi-release",
       "date": "2027-01-08",
       "title": "FAO Food Price Index monthly release (2026-12 data)",
