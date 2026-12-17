@@ -1,7 +1,7 @@
 {
  "schema": "tic-lane-register/1",
  "source": "https://cop.theintelligence.company/data/lanes.json",
- "as_of": "2026-12-16T12:24:07Z",
+ "as_of": "2026-12-17T13:14:26Z",
  "lanes": [
   {
    "id": "blackout-outage-triage",
@@ -19,15 +19,15 @@
     "text": "Replay, not live: in Access Now's documented 2025 shutdowns (157 compared, each against its own country's ordinary days), triage read natural on 15.9% of shutdowns and 5.8% of ordinary days; tension context on 13.4% of shutdowns and 8.8% of ordinary days; open on 58.6% of shutdowns and 80.9% of ordinary days."
    },
    "background": {
-    "country_days": 9028,
-    "days": 37,
+    "country_days": 9272,
+    "days": 38,
     "countries": 244,
     "would_read": {
-     "natural": 0.0097,
-     "tension context": 0.0424,
-     "open": 0.9478
+     "natural": 0.0096,
+     "tension context": 0.0418,
+     "open": 0.9486
     },
-    "as_of": "2026-12-16T12:21:32Z"
+    "as_of": "2026-12-17T13:12:02Z"
    }
   },
   {

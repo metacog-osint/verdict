@@ -1564,6 +1564,42 @@
       "added": "2026-12-15"
     },
     {
+      "id": "2026-12-16-cdc-nipah-india-new",
+      "date": "2026-12-16",
+      "title": "Nipah Virus in India: CDC issued a level 1 travel health notice (Practice Usual Precautions)",
+      "kind": "advisory_change",
+      "countries": [
+        "IN"
+      ],
+      "source": {
+        "publisher": "US Centers for Disease Control and Prevention (CDC), Travelers' Health",
+        "url": "https://wwwnc.cdc.gov/travel/notices/level1/nipah-india",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "nipah-india",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2026-12-16-safetravel-jo-level",
+      "date": "2026-12-16",
+      "title": "Jordan: New Zealand SafeTravel advice lowered from \"Avoid non-essential travel\" to \"Exercise increased caution\"",
+      "kind": "advisory_change",
+      "countries": [
+        "JO"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/jordan",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "JO",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-17"
+    },
+    {
       "id": "2026-12-17-ecb-decision",
       "date": "2026-12-17",
       "title": "ECB Governing Council monetary policy decision",

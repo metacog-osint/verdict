@@ -1,16 +1,16 @@
 {
  "schema": "tic-direction-record/1",
- "as_of": "2026-12-14T00:21:14Z",
+ "as_of": "2026-12-17T00:13:52Z",
  "what": "Each Monday COP locks one direction word per place. A word held if the layers that moved still passed COP's move test the following week, against the same baseline that earned the word.",
  "not_a_forecast": "A direction word says which measurements moved against their own recent normal. It is not a warning or a forecast and carries no probability, so this record is kept apart from the Brier score.",
  "first_week": "2026-11-23",
  "skill_min_n": 30,
  "weeks": {
   "locked": 4,
-  "scored": 2,
+  "scored": 3,
   "missed": 0
  },
- "next_score": "2026-12-17",
+ "next_score": "2026-12-24",
  "source": "https://cop.theintelligence.company/data/direction-log.jsonl",
  "rules": [
   {
@@ -37,7 +37,7 @@
      "layers": {},
      "reference": {
       "share": 0.0,
-      "n": 23,
+      "n": 35,
       "basis": "Steady places where two or more layers moved this way the following week"
      },
      "held_share": null,
@@ -48,29 +48,29 @@
      "label": "Edging up",
      "new_calls": 10,
      "continued": 2,
-     "pending": 4,
+     "pending": 3,
      "void": 1,
-     "scored": 5.0,
-     "held": 3.0,
+     "scored": 6.0,
+     "held": 4.0,
      "faded": 1.0,
      "reversed": 1.0,
      "press_only": {
-      "scored": 5.0,
-      "held": 3.0
+      "scored": 6.0,
+      "held": 4.0
      },
      "with_other_layers": {
       "scored": 0.0,
       "held": 0.0
      },
      "layers": {
-      "press": 5.0
+      "press": 6.0
      },
      "reference": {
-      "share": 0.2609,
-      "n": 23,
+      "share": 0.2286,
+      "n": 35,
       "basis": "The same layers, in place-weeks where they had not moved"
      },
-     "held_share": 0.6,
+     "held_share": 0.6667,
      "skill": null,
      "skill_withheld": "Skill is held until a word has 30 independently scored calls, a shared press series counting once."
     },
@@ -94,8 +94,8 @@
      },
      "layers": {},
      "reference": {
-      "share": 0.0,
-      "n": 23,
+      "share": 0.0286,
+      "n": 35,
       "basis": "Steady places where two or more layers moved this way the following week"
      },
      "held_share": null,
@@ -106,15 +106,15 @@
      "label": "Edging down",
      "new_calls": 7,
      "continued": 2,
-     "pending": 5,
+     "pending": 2,
      "void": 0,
-     "scored": 2.0,
-     "held": 0.0,
+     "scored": 5.0,
+     "held": 2.0,
      "faded": 2.0,
-     "reversed": 0.0,
+     "reversed": 1.0,
      "press_only": {
-      "scored": 1.0,
-      "held": 0.0
+      "scored": 4.0,
+      "held": 2.0
      },
      "with_other_layers": {
       "scored": 1.0,
@@ -122,14 +122,14 @@
      },
      "layers": {
       "attacks": 1,
-      "press": 1.0
+      "press": 4.0
      },
      "reference": {
-      "share": 0.0652,
-      "n": 24,
+      "share": 0.1143,
+      "n": 37,
       "basis": "The same layers, in place-weeks where they had not moved"
      },
-     "held_share": 0.0,
+     "held_share": 0.4,
      "skill": null,
      "skill_withheld": "Skill is held until a word has 30 independently scored calls, a shared press series counting once."
     }
@@ -140,7 +140,7 @@
     "building": 0
    },
    "weeks_locked": 4,
-   "weeks_followed_up": 2
+   "weeks_followed_up": 3
   }
  ]
 }
