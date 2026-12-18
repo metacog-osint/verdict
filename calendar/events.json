@@ -1614,6 +1614,42 @@
       "added": "2026-11-15"
     },
     {
+      "id": "2026-12-18-japan-dz-level",
+      "date": "2026-12-18",
+      "title": "Algeria: Japan's danger level lowered from \"Level 4: Evacuate, do not travel (evacuation advisory)\" to \"Level 3: Do not travel (travel warning)\"",
+      "kind": "advisory_change",
+      "countries": [
+        "DZ"
+      ],
+      "source": {
+        "publisher": "Ministry of Foreign Affairs of Japan (外務省)",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T102.html",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "DZ",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-state-tt-level",
+      "date": "2026-12-18",
+      "title": "Trinidad and Tobago: US travel advisory lowered from level 3 to 2",
+      "kind": "advisory_change",
+      "countries": [
+        "TT"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "TT",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-18"
+    },
+    {
       "id": "2026-12-20-monusco-mandate-expires",
       "date": "2026-12-20",
       "title": "UN Security Council: MONUSCO mandate expires (resolution 2808)",
