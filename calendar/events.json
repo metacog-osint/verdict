@@ -1614,6 +1614,24 @@
       "added": "2026-11-15"
     },
     {
+      "id": "2026-12-18-fcdo-colombia-alert",
+      "date": "2026-12-18",
+      "title": "Colombia: UK FCDO advice changed from \"advises against all but essential travel to parts\" to \"advises against all travel to parts and all but essential travel to parts\"",
+      "kind": "advisory_change",
+      "countries": [
+        "CO"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/colombia",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "colombia",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-19"
+    },
+    {
       "id": "2026-12-18-japan-dz-level",
       "date": "2026-12-18",
       "title": "Algeria: Japan's danger level lowered from \"Level 4: Evacuate, do not travel (evacuation advisory)\" to \"Level 3: Do not travel (travel warning)\"",
