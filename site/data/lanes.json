@@ -1,6 +1,6 @@
 {
  "schema": "tic-lane-record/1",
- "as_of": "2026-12-19T12:23:56Z",
+ "as_of": "2026-12-20T12:24:17Z",
  "what": "A lane is one kind of item from one program. Its record counts what it flagged and, once a second source has been checked, how many were confirmed, withdrawn by their source, or left unconfirmed when the lane's horizon ended.",
  "not_a_forecast": "A lane record describes how a measurement has behaved. It is not a warning or a forecast, gives no likelihood to any item, and is kept apart from the Brier score.",
  "counts_only": "Counts only: no rate or skill figure for a lane until it has 30 independently scored items.",
@@ -25,15 +25,15 @@
     "text": "Replay, not live: in Access Now's documented 2025 shutdowns (157 compared, each against its own country's ordinary days), triage read natural on 15.9% of shutdowns and 5.8% of ordinary days; tension context on 13.4% of shutdowns and 8.8% of ordinary days; open on 58.6% of shutdowns and 80.9% of ordinary days."
    },
    "background": {
-    "country_days": 9760,
-    "days": 40,
+    "country_days": 10004,
+    "days": 41,
     "countries": 244,
     "would_read": {
-     "natural": 0.0095,
-     "tension context": 0.0413,
-     "open": 0.9492
+     "natural": 0.0098,
+     "tension context": 0.0408,
+     "open": 0.9494
     },
-    "as_of": "2026-12-19T12:21:34Z"
+    "as_of": "2026-12-20T12:21:34Z"
    },
    "outside_check": true,
    "note": null,
@@ -42,12 +42,12 @@
      "method_version": "outage-triage 0.9",
      "since": "2026-11-25",
      "last": "2026-12-19",
-     "flagged": 86,
+     "flagged": 87,
      "flagged_independent": 60,
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 46,
+     "waiting": 47,
      "not_checked": 40,
      "scored": 0,
      "scored_independent": 0,
@@ -119,8 +119,8 @@
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 3,
-     "not_checked": 3,
+     "waiting": 2,
+     "not_checked": 4,
      "scored": 0,
      "scored_independent": 0,
      "enough_for_a_rate": false
