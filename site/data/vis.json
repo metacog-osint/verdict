@@ -1,6 +1,6 @@
 {
  "schema": "tic-vis-record/1",
- "as_of": "2026-12-20T13:20:53Z",
+ "as_of": "2026-12-21T13:20:40Z",
  "what": "Vis gives each point a daily probability of crossing an Amber and a Red threshold. Verdict joins each forecast to what the point's METARs showed that UTC day and scores it.",
  "caveat": "Thresholds are indicative (JP 3-59 gives no numeric limits). Vis's forecasts are not official forecasts and are not for flight planning. They are model probabilities, not questions registered in this ledger, so this record is kept apart from the ledger's Brier score.",
  "not_scored": "Rain, snow, low cloud cover and icing are not scored: METARs do not measure them as Vis forecasts them. Vis's low ceiling trial (from 27 Nov 2026) is scored by Vis against METAR ceilings, not by this record.",
@@ -15,7 +15,7 @@
  },
  "source": "https://raw.githubusercontent.com/metacog-osint/vis/main/history/verify/",
  "published": "https://vis.theintelligence.company/data/verification.json",
- "syncs": 24,
+ "syncs": 25,
  "trend": [
   {
    "scored_at": "2026-11-26T21:12:49Z",
@@ -136,24 +136,29 @@
    "scored_at": "2026-12-20T13:20:53Z",
    "last_day": "2026-12-19",
    "resolved": 75277
+  },
+  {
+   "scored_at": "2026-12-21T13:20:40Z",
+   "last_day": "2026-12-20",
+   "resolved": 78117
   }
  ],
  "latest": {
   "first_day": "2026-11-19",
-  "last_day": "2026-12-19",
-  "counted": 142352,
-  "resolved": 75277,
-  "unresolved": 67075,
+  "last_day": "2026-12-20",
+  "counted": 147560,
+  "resolved": 78117,
+  "unresolved": 69443,
   "unresolved_by_reason": [
    {
     "hazard": "cold",
     "why": "no reports from the station",
-    "n": 11812
+    "n": 12232
    },
    {
     "hazard": "cold",
     "why": "too few reports in the window",
-    "n": 3696
+    "n": 3868
    },
    {
     "hazard": "cold",
@@ -163,12 +168,12 @@
    {
     "hazard": "heat",
     "why": "no reports from the station",
-    "n": 11812
+    "n": 12232
    },
    {
     "hazard": "heat",
     "why": "too few reports in the window",
-    "n": 3696
+    "n": 3868
    },
    {
     "hazard": "heat",
@@ -178,12 +183,12 @@
    {
     "hazard": "vis",
     "why": "no reports from the station",
-    "n": 11812
+    "n": 12232
    },
    {
     "hazard": "vis",
     "why": "too few reports in the window",
-    "n": 3529
+    "n": 3701
    },
    {
     "hazard": "vis",
@@ -193,12 +198,12 @@
    {
     "hazard": "wind",
     "why": "no reports from the station",
-    "n": 11812
+    "n": 12232
    },
    {
     "hazard": "wind",
     "why": "too few reports in the window",
-    "n": 3698
+    "n": 3870
    },
    {
     "hazard": "wind",
@@ -225,7 +230,7 @@
     "level": "amber",
     "lead_days": "all",
     "threshold": 65.0,
-    "n": 9388,
+    "n": 9743,
     "events": 0,
     "points": 19,
     "points_with_events": 0,
@@ -236,7 +241,7 @@
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 9371,
+      "n": 9726,
       "mean_p": 0.001,
       "observed": 0.0
      },
@@ -253,7 +258,7 @@
     "level": "amber",
     "lead_days": 0,
     "threshold": 65.0,
-    "n": 1220,
+    "n": 1269,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -267,7 +272,7 @@
     "level": "amber",
     "lead_days": 1,
     "threshold": 65.0,
-    "n": 1492,
+    "n": 1543,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -281,7 +286,7 @@
     "level": "amber",
     "lead_days": 2,
     "threshold": 65.0,
-    "n": 1437,
+    "n": 1488,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -295,7 +300,7 @@
     "level": "amber",
     "lead_days": 3,
     "threshold": 65.0,
-    "n": 1387,
+    "n": 1438,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -309,7 +314,7 @@
     "level": "amber",
     "lead_days": 4,
     "threshold": 65.0,
-    "n": 1324,
+    "n": 1392,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -323,7 +328,7 @@
     "level": "amber",
     "lead_days": 5,
     "threshold": 65.0,
-    "n": 1289,
+    "n": 1323,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -337,7 +342,7 @@
     "level": "amber",
     "lead_days": 6,
     "threshold": 65.0,
-    "n": 1239,
+    "n": 1290,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -351,7 +356,7 @@
     "level": "red",
     "lead_days": "all",
     "threshold": 90.0,
-    "n": 9388,
+    "n": 9743,
     "events": 0,
     "points": 19,
     "points_with_events": 0,
@@ -362,7 +367,7 @@
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 9388,
+      "n": 9743,
       "mean_p": 0.0,
       "observed": 0.0
      }
@@ -373,7 +378,7 @@
     "level": "red",
     "lead_days": 0,
     "threshold": 90.0,
-    "n": 1220,
+    "n": 1269,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -387,7 +392,7 @@
     "level": "red",
     "lead_days": 1,
     "threshold": 90.0,
-    "n": 1492,
+    "n": 1543,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -401,7 +406,7 @@
     "level": "red",
     "lead_days": 2,
     "threshold": 90.0,
-    "n": 1437,
+    "n": 1488,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -415,7 +420,7 @@
     "level": "red",
     "lead_days": 3,
     "threshold": 90.0,
-    "n": 1387,
+    "n": 1438,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -429,7 +434,7 @@
     "level": "red",
     "lead_days": 4,
     "threshold": 90.0,
-    "n": 1324,
+    "n": 1392,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -443,7 +448,7 @@
     "level": "red",
     "lead_days": 5,
     "threshold": 90.0,
-    "n": 1289,
+    "n": 1323,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -457,7 +462,7 @@
     "level": "red",
     "lead_days": 6,
     "threshold": 90.0,
-    "n": 1239,
+    "n": 1290,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -471,44 +476,44 @@
     "level": "amber",
     "lead_days": "all",
     "threshold": 3000.0,
-    "n": 9522,
-    "events": 972,
+    "n": 9877,
+    "events": 993,
     "points": 20,
     "points_with_events": 10,
-    "brier": 0.1002,
-    "base_rate": 0.1021,
-    "skill": -0.094,
+    "brier": 0.0979,
+    "base_rate": 0.1005,
+    "skill": -0.083,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 8667,
+      "n": 8975,
       "mean_p": 0.001,
-      "observed": 0.087
+      "observed": 0.085
      },
      {
       "band": "Very unlikely",
-      "n": 275,
+      "n": 298,
       "mean_p": 0.11,
-      "observed": 0.091
+      "observed": 0.104
      },
      {
       "band": "Unlikely",
-      "n": 172,
-      "mean_p": 0.314,
-      "observed": 0.18
+      "n": 188,
+      "mean_p": 0.315,
+      "observed": 0.218
      },
      {
       "band": "Roughly even chance",
-      "n": 95,
-      "mean_p": 0.497,
-      "observed": 0.358
+      "n": 101,
+      "mean_p": 0.498,
+      "observed": 0.366
      },
      {
       "band": "Likely",
-      "n": 123,
-      "mean_p": 0.678,
-      "observed": 0.195
+      "n": 125,
+      "mean_p": 0.677,
+      "observed": 0.2
      },
      {
       "band": "Very likely",
@@ -529,20 +534,20 @@
     "level": "amber",
     "lead_days": 0,
     "threshold": 3000.0,
-    "n": 1224,
-    "events": 73,
+    "n": 1273,
+    "events": 76,
     "points": 19,
     "points_with_events": 8,
-    "brier": 0.0605,
-    "base_rate": 0.0596,
-    "skill": -0.078,
+    "brier": 0.0586,
+    "base_rate": 0.0597,
+    "skill": -0.043,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1158,
+      "n": 1204,
       "mean_p": 0.0,
-      "observed": 0.048
+      "observed": 0.047
      },
      {
       "band": "Very unlikely",
@@ -558,15 +563,15 @@
      },
      {
       "band": "Roughly even chance",
-      "n": 4,
-      "mean_p": 0.492,
-      "observed": 0.0
+      "n": 6,
+      "mean_p": 0.511,
+      "observed": 0.333
      },
      {
       "band": "Likely",
-      "n": 5,
-      "mean_p": 0.703,
-      "observed": 0.0
+      "n": 6,
+      "mean_p": 0.688,
+      "observed": 0.167
      },
      {
       "band": "Very likely",
@@ -587,32 +592,32 @@
     "level": "amber",
     "lead_days": 1,
     "threshold": 3000.0,
-    "n": 1516,
-    "events": 156,
+    "n": 1567,
+    "events": 159,
     "points": 19,
     "points_with_events": 10,
-    "brier": 0.1056,
-    "base_rate": 0.1029,
-    "skill": -0.144,
+    "brier": 0.1031,
+    "base_rate": 0.1015,
+    "skill": -0.131,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1404,
+      "n": 1449,
       "mean_p": 0.001,
-      "observed": 0.09
+      "observed": 0.087
      },
      {
       "band": "Very unlikely",
-      "n": 27,
-      "mean_p": 0.098,
-      "observed": 0.037
+      "n": 30,
+      "mean_p": 0.099,
+      "observed": 0.033
      },
      {
       "band": "Unlikely",
-      "n": 16,
-      "mean_p": 0.32,
-      "observed": 0.25
+      "n": 19,
+      "mean_p": 0.319,
+      "observed": 0.368
      },
      {
       "band": "Roughly even chance",
@@ -645,38 +650,38 @@
     "level": "amber",
     "lead_days": 2,
     "threshold": 3000.0,
-    "n": 1459,
-    "events": 150,
+    "n": 1510,
+    "events": 153,
     "points": 19,
     "points_with_events": 10,
-    "brier": 0.1003,
-    "base_rate": 0.1028,
-    "skill": -0.087,
+    "brier": 0.0977,
+    "base_rate": 0.1013,
+    "skill": -0.073,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1344,
+      "n": 1390,
       "mean_p": 0.001,
-      "observed": 0.088
+      "observed": 0.085
      },
      {
       "band": "Very unlikely",
-      "n": 26,
-      "mean_p": 0.113,
+      "n": 28,
+      "mean_p": 0.111,
       "observed": 0.0
      },
      {
       "band": "Unlikely",
-      "n": 21,
-      "mean_p": 0.298,
-      "observed": 0.19
+      "n": 23,
+      "mean_p": 0.303,
+      "observed": 0.261
      },
      {
       "band": "Roughly even chance",
-      "n": 12,
-      "mean_p": 0.505,
-      "observed": 0.5
+      "n": 13,
+      "mean_p": 0.504,
+      "observed": 0.538
      },
      {
       "band": "Likely",
@@ -703,32 +708,32 @@
     "level": "amber",
     "lead_days": 3,
     "threshold": 3000.0,
-    "n": 1410,
-    "events": 147,
+    "n": 1461,
+    "events": 150,
     "points": 19,
     "points_with_events": 10,
-    "brier": 0.1042,
-    "base_rate": 0.1043,
-    "skill": -0.116,
+    "brier": 0.1024,
+    "base_rate": 0.1027,
+    "skill": -0.112,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1275,
+      "n": 1321,
       "mean_p": 0.001,
-      "observed": 0.091
+      "observed": 0.089
      },
      {
       "band": "Very unlikely",
-      "n": 40,
-      "mean_p": 0.114,
-      "observed": 0.075
+      "n": 41,
+      "mean_p": 0.115,
+      "observed": 0.098
      },
      {
       "band": "Unlikely",
-      "n": 27,
-      "mean_p": 0.308,
-      "observed": 0.148
+      "n": 30,
+      "mean_p": 0.314,
+      "observed": 0.167
      },
      {
       "band": "Roughly even chance",
@@ -738,9 +743,9 @@
      },
      {
       "band": "Likely",
-      "n": 25,
-      "mean_p": 0.686,
-      "observed": 0.12
+      "n": 26,
+      "mean_p": 0.684,
+      "observed": 0.115
      },
      {
       "band": "Very likely",
@@ -761,38 +766,38 @@
     "level": "amber",
     "lead_days": 4,
     "threshold": 3000.0,
-    "n": 1343,
-    "events": 145,
+    "n": 1411,
+    "events": 149,
     "points": 19,
     "points_with_events": 10,
-    "brier": 0.1077,
-    "base_rate": 0.108,
-    "skill": -0.118,
+    "brier": 0.1047,
+    "base_rate": 0.1056,
+    "skill": -0.109,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1204,
+      "n": 1262,
       "mean_p": 0.001,
-      "observed": 0.097
+      "observed": 0.093
      },
      {
       "band": "Very unlikely",
-      "n": 48,
+      "n": 52,
       "mean_p": 0.12,
-      "observed": 0.021
+      "observed": 0.058
      },
      {
       "band": "Unlikely",
-      "n": 26,
-      "mean_p": 0.304,
-      "observed": 0.192
+      "n": 29,
+      "mean_p": 0.305,
+      "observed": 0.241
      },
      {
       "band": "Roughly even chance",
-      "n": 17,
-      "mean_p": 0.508,
-      "observed": 0.235
+      "n": 20,
+      "mean_p": 0.506,
+      "observed": 0.2
      },
      {
       "band": "Likely",
@@ -819,32 +824,32 @@
     "level": "amber",
     "lead_days": 5,
     "threshold": 3000.0,
-    "n": 1309,
-    "events": 153,
+    "n": 1343,
+    "events": 155,
     "points": 19,
     "points_with_events": 10,
-    "brier": 0.1098,
-    "base_rate": 0.1169,
-    "skill": -0.064,
+    "brier": 0.1081,
+    "base_rate": 0.1154,
+    "skill": -0.059,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1169,
+      "n": 1196,
       "mean_p": 0.001,
-      "observed": 0.1
+      "observed": 0.098
      },
      {
       "band": "Very unlikely",
-      "n": 53,
+      "n": 57,
       "mean_p": 0.111,
-      "observed": 0.132
+      "observed": 0.14
      },
      {
       "band": "Unlikely",
-      "n": 31,
+      "n": 34,
       "mean_p": 0.335,
-      "observed": 0.194
+      "observed": 0.206
      },
      {
       "band": "Roughly even chance",
@@ -877,32 +882,32 @@
     "level": "amber",
     "lead_days": 6,
     "threshold": 3000.0,
-    "n": 1261,
-    "events": 148,
+    "n": 1312,
+    "events": 151,
     "points": 19,
     "points_with_events": 9,
-    "brier": 0.11,
-    "base_rate": 0.1174,
-    "skill": -0.062,
+    "brier": 0.1074,
+    "base_rate": 0.1151,
+    "skill": -0.055,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1113,
+      "n": 1153,
       "mean_p": 0.002,
-      "observed": 0.097
+      "observed": 0.094
      },
      {
       "band": "Very unlikely",
-      "n": 63,
+      "n": 72,
       "mean_p": 0.105,
-      "observed": 0.19
+      "observed": 0.194
      },
      {
       "band": "Unlikely",
-      "n": 40,
-      "mean_p": 0.318,
-      "observed": 0.15
+      "n": 42,
+      "mean_p": 0.313,
+      "observed": 0.167
      },
      {
       "band": "Roughly even chance",
@@ -935,38 +940,38 @@
     "level": "red",
     "lead_days": "all",
     "threshold": 1000.0,
-    "n": 9423,
+    "n": 9778,
     "events": 237,
     "points": 20,
     "points_with_events": 5,
-    "brier": 0.0341,
-    "base_rate": 0.0252,
-    "skill": -0.389,
+    "brier": 0.0331,
+    "base_rate": 0.0242,
+    "skill": -0.4,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 8728,
+      "n": 9046,
       "mean_p": 0.001,
       "observed": 0.015
      },
      {
       "band": "Very unlikely",
-      "n": 222,
+      "n": 239,
       "mean_p": 0.119,
-      "observed": 0.045
+      "observed": 0.042
      },
      {
       "band": "Unlikely",
-      "n": 160,
-      "mean_p": 0.324,
-      "observed": 0.188
+      "n": 175,
+      "mean_p": 0.322,
+      "observed": 0.171
      },
      {
       "band": "Roughly even chance",
-      "n": 71,
-      "mean_p": 0.494,
-      "observed": 0.197
+      "n": 76,
+      "mean_p": 0.493,
+      "observed": 0.184
      },
      {
       "band": "Likely",
@@ -993,18 +998,18 @@
     "level": "red",
     "lead_days": 0,
     "threshold": 1000.0,
-    "n": 1220,
+    "n": 1269,
     "events": 15,
     "points": 18,
     "points_with_events": 4,
-    "brier": 0.023,
-    "base_rate": 0.0123,
-    "skill": -0.89,
+    "brier": 0.0225,
+    "base_rate": 0.0118,
+    "skill": -0.928,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1169,
+      "n": 1215,
       "mean_p": 0.0,
       "observed": 0.006
      },
@@ -1016,14 +1021,14 @@
      },
      {
       "band": "Unlikely",
-      "n": 8,
-      "mean_p": 0.278,
-      "observed": 0.125
+      "n": 9,
+      "mean_p": 0.294,
+      "observed": 0.111
      },
      {
       "band": "Roughly even chance",
-      "n": 3,
-      "mean_p": 0.473,
+      "n": 5,
+      "mean_p": 0.465,
       "observed": 0.0
      },
      {
@@ -1051,32 +1056,32 @@
     "level": "red",
     "lead_days": 1,
     "threshold": 1000.0,
-    "n": 1500,
+    "n": 1551,
     "events": 36,
     "points": 19,
     "points_with_events": 5,
-    "brier": 0.0355,
-    "base_rate": 0.024,
-    "skill": -0.515,
+    "brier": 0.0345,
+    "base_rate": 0.0232,
+    "skill": -0.523,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1410,
+      "n": 1456,
       "mean_p": 0.0,
       "observed": 0.014
      },
      {
       "band": "Very unlikely",
-      "n": 20,
-      "mean_p": 0.116,
-      "observed": 0.05
+      "n": 22,
+      "mean_p": 0.115,
+      "observed": 0.045
      },
      {
       "band": "Unlikely",
-      "n": 20,
-      "mean_p": 0.323,
-      "observed": 0.2
+      "n": 23,
+      "mean_p": 0.32,
+      "observed": 0.174
      },
      {
       "band": "Roughly even chance",
@@ -1109,18 +1114,18 @@
     "level": "red",
     "lead_days": 2,
     "threshold": 1000.0,
-    "n": 1441,
+    "n": 1492,
     "events": 36,
     "points": 19,
     "points_with_events": 5,
-    "brier": 0.0348,
-    "base_rate": 0.025,
-    "skill": -0.428,
+    "brier": 0.0339,
+    "base_rate": 0.0241,
+    "skill": -0.438,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1346,
+      "n": 1394,
       "mean_p": 0.0,
       "observed": 0.014
      },
@@ -1132,9 +1137,9 @@
      },
      {
       "band": "Unlikely",
-      "n": 16,
-      "mean_p": 0.331,
-      "observed": 0.375
+      "n": 19,
+      "mean_p": 0.334,
+      "observed": 0.316
      },
      {
       "band": "Roughly even chance",
@@ -1167,38 +1172,38 @@
     "level": "red",
     "lead_days": 3,
     "threshold": 1000.0,
-    "n": 1393,
+    "n": 1444,
     "events": 35,
     "points": 19,
     "points_with_events": 5,
-    "brier": 0.0367,
-    "base_rate": 0.0251,
-    "skill": -0.499,
+    "brier": 0.0358,
+    "base_rate": 0.0242,
+    "skill": -0.514,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1282,
+      "n": 1328,
       "mean_p": 0.001,
       "observed": 0.017
      },
      {
       "band": "Very unlikely",
-      "n": 39,
-      "mean_p": 0.128,
+      "n": 40,
+      "mean_p": 0.127,
       "observed": 0.0
      },
      {
       "band": "Unlikely",
-      "n": 13,
-      "mean_p": 0.328,
-      "observed": 0.154
+      "n": 16,
+      "mean_p": 0.317,
+      "observed": 0.125
      },
      {
       "band": "Roughly even chance",
-      "n": 14,
-      "mean_p": 0.495,
-      "observed": 0.286
+      "n": 15,
+      "mean_p": 0.499,
+      "observed": 0.267
      },
      {
       "band": "Likely",
@@ -1225,38 +1230,38 @@
     "level": "red",
     "lead_days": 4,
     "threshold": 1000.0,
-    "n": 1329,
+    "n": 1397,
     "events": 34,
     "points": 19,
     "points_with_events": 5,
-    "brier": 0.0345,
-    "base_rate": 0.0256,
-    "skill": -0.383,
+    "brier": 0.0334,
+    "base_rate": 0.0243,
+    "skill": -0.405,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1213,
+      "n": 1272,
       "mean_p": 0.001,
       "observed": 0.016
      },
      {
       "band": "Very unlikely",
-      "n": 40,
-      "mean_p": 0.115,
+      "n": 44,
+      "mean_p": 0.118,
       "observed": 0.0
      },
      {
       "band": "Unlikely",
-      "n": 26,
-      "mean_p": 0.329,
-      "observed": 0.115
+      "n": 29,
+      "mean_p": 0.325,
+      "observed": 0.103
      },
      {
       "band": "Roughly even chance",
-      "n": 12,
-      "mean_p": 0.487,
-      "observed": 0.333
+      "n": 14,
+      "mean_p": 0.484,
+      "observed": 0.286
      },
      {
       "band": "Likely",
@@ -1283,32 +1288,32 @@
     "level": "red",
     "lead_days": 5,
     "threshold": 1000.0,
-    "n": 1294,
+    "n": 1328,
     "events": 37,
     "points": 19,
     "points_with_events": 5,
-    "brier": 0.0337,
-    "base_rate": 0.0286,
-    "skill": -0.213,
+    "brier": 0.033,
+    "base_rate": 0.0279,
+    "skill": -0.218,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1184,
+      "n": 1213,
       "mean_p": 0.001,
-      "observed": 0.018
+      "observed": 0.017
      },
      {
       "band": "Very unlikely",
-      "n": 37,
-      "mean_p": 0.118,
-      "observed": 0.081
+      "n": 40,
+      "mean_p": 0.119,
+      "observed": 0.075
      },
      {
       "band": "Unlikely",
-      "n": 33,
-      "mean_p": 0.323,
-      "observed": 0.121
+      "n": 35,
+      "mean_p": 0.319,
+      "observed": 0.114
      },
      {
       "band": "Roughly even chance",
@@ -1341,26 +1346,26 @@
     "level": "red",
     "lead_days": 6,
     "threshold": 1000.0,
-    "n": 1246,
+    "n": 1297,
     "events": 44,
     "points": 19,
     "points_with_events": 5,
-    "brier": 0.0393,
-    "base_rate": 0.0353,
-    "skill": -0.152,
+    "brier": 0.0378,
+    "base_rate": 0.0339,
+    "skill": -0.153,
     "readable": true,
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 1124,
+      "n": 1168,
       "mean_p": 0.001,
-      "observed": 0.022
+      "observed": 0.021
      },
      {
       "band": "Very unlikely",
-      "n": 52,
-      "mean_p": 0.111,
-      "observed": 0.096
+      "n": 59,
+      "mean_p": 0.112,
+      "observed": 0.085
      },
      {
       "band": "Unlikely",
@@ -1399,7 +1404,7 @@
     "level": "amber",
     "lead_days": "all",
     "threshold": 40.0,
-    "n": 9389,
+    "n": 9744,
     "events": 0,
     "points": 19,
     "points_with_events": 0,
@@ -1410,7 +1415,7 @@
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 9389,
+      "n": 9744,
       "mean_p": 0.0,
       "observed": 0.0
      }
@@ -1421,7 +1426,7 @@
     "level": "amber",
     "lead_days": 0,
     "threshold": 40.0,
-    "n": 1221,
+    "n": 1270,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1435,7 +1440,7 @@
     "level": "amber",
     "lead_days": 1,
     "threshold": 40.0,
-    "n": 1492,
+    "n": 1543,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1449,7 +1454,7 @@
     "level": "amber",
     "lead_days": 2,
     "threshold": 40.0,
-    "n": 1437,
+    "n": 1488,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1463,7 +1468,7 @@
     "level": "amber",
     "lead_days": 3,
     "threshold": 40.0,
-    "n": 1387,
+    "n": 1438,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1477,7 +1482,7 @@
     "level": "amber",
     "lead_days": 4,
     "threshold": 40.0,
-    "n": 1324,
+    "n": 1392,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1491,7 +1496,7 @@
     "level": "amber",
     "lead_days": 5,
     "threshold": 40.0,
-    "n": 1289,
+    "n": 1323,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1505,7 +1510,7 @@
     "level": "amber",
     "lead_days": 6,
     "threshold": 40.0,
-    "n": 1239,
+    "n": 1290,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1519,7 +1524,7 @@
     "level": "red",
     "lead_days": "all",
     "threshold": 45.0,
-    "n": 9389,
+    "n": 9744,
     "events": 0,
     "points": 19,
     "points_with_events": 0,
@@ -1530,7 +1535,7 @@
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 9389,
+      "n": 9744,
       "mean_p": 0.0,
       "observed": 0.0
      }
@@ -1541,7 +1546,7 @@
     "level": "red",
     "lead_days": 0,
     "threshold": 45.0,
-    "n": 1221,
+    "n": 1270,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1555,7 +1560,7 @@
     "level": "red",
     "lead_days": 1,
     "threshold": 45.0,
-    "n": 1492,
+    "n": 1543,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1569,7 +1574,7 @@
     "level": "red",
     "lead_days": 2,
     "threshold": 45.0,
-    "n": 1437,
+    "n": 1488,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1583,7 +1588,7 @@
     "level": "red",
     "lead_days": 3,
     "threshold": 45.0,
-    "n": 1387,
+    "n": 1438,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1597,7 +1602,7 @@
     "level": "red",
     "lead_days": 4,
     "threshold": 45.0,
-    "n": 1324,
+    "n": 1392,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1611,7 +1616,7 @@
     "level": "red",
     "lead_days": 5,
     "threshold": 45.0,
-    "n": 1289,
+    "n": 1323,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1625,7 +1630,7 @@
     "level": "red",
     "lead_days": 6,
     "threshold": 45.0,
-    "n": 1239,
+    "n": 1290,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1639,7 +1644,7 @@
     "level": "amber",
     "lead_days": "all",
     "threshold": -15.0,
-    "n": 9389,
+    "n": 9744,
     "events": 0,
     "points": 19,
     "points_with_events": 0,
@@ -1650,7 +1655,7 @@
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 9389,
+      "n": 9744,
       "mean_p": 0.0,
       "observed": 0.0
      }
@@ -1661,7 +1666,7 @@
     "level": "amber",
     "lead_days": 0,
     "threshold": -15.0,
-    "n": 1221,
+    "n": 1270,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1675,7 +1680,7 @@
     "level": "amber",
     "lead_days": 1,
     "threshold": -15.0,
-    "n": 1492,
+    "n": 1543,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1689,7 +1694,7 @@
     "level": "amber",
     "lead_days": 2,
     "threshold": -15.0,
-    "n": 1437,
+    "n": 1488,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1703,7 +1708,7 @@
     "level": "amber",
     "lead_days": 3,
     "threshold": -15.0,
-    "n": 1387,
+    "n": 1438,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1717,7 +1722,7 @@
     "level": "amber",
     "lead_days": 4,
     "threshold": -15.0,
-    "n": 1324,
+    "n": 1392,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1731,7 +1736,7 @@
     "level": "amber",
     "lead_days": 5,
     "threshold": -15.0,
-    "n": 1289,
+    "n": 1323,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1745,7 +1750,7 @@
     "level": "amber",
     "lead_days": 6,
     "threshold": -15.0,
-    "n": 1239,
+    "n": 1290,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1759,7 +1764,7 @@
     "level": "red",
     "lead_days": "all",
     "threshold": -25.0,
-    "n": 9389,
+    "n": 9744,
     "events": 0,
     "points": 19,
     "points_with_events": 0,
@@ -1770,7 +1775,7 @@
     "reliability": [
      {
       "band": "Almost no chance",
-      "n": 9389,
+      "n": 9744,
       "mean_p": 0.0,
       "observed": 0.0
      }
@@ -1781,7 +1786,7 @@
     "level": "red",
     "lead_days": 0,
     "threshold": -25.0,
-    "n": 1221,
+    "n": 1270,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1795,7 +1800,7 @@
     "level": "red",
     "lead_days": 1,
     "threshold": -25.0,
-    "n": 1492,
+    "n": 1543,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1809,7 +1814,7 @@
     "level": "red",
     "lead_days": 2,
     "threshold": -25.0,
-    "n": 1437,
+    "n": 1488,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1823,7 +1828,7 @@
     "level": "red",
     "lead_days": 3,
     "threshold": -25.0,
-    "n": 1387,
+    "n": 1438,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1837,7 +1842,7 @@
     "level": "red",
     "lead_days": 4,
     "threshold": -25.0,
-    "n": 1324,
+    "n": 1392,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1851,7 +1856,7 @@
     "level": "red",
     "lead_days": 5,
     "threshold": -25.0,
-    "n": 1289,
+    "n": 1323,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1865,7 +1870,7 @@
     "level": "red",
     "lead_days": 6,
     "threshold": -25.0,
-    "n": 1239,
+    "n": 1290,
     "events": 0,
     "points": 18,
     "points_with_events": 0,
@@ -1877,19 +1882,19 @@
   ],
   "vis_published": {
    "read": true,
-   "generated_at": "2026-12-20T08:30:50Z",
+   "generated_at": "2026-12-21T08:31:51Z",
    "same_store": false,
    "agrees": null,
    "differences": []
   },
   "stores": {
    "pairs": {
-    "lines": 28582,
-    "sha256": "c94658c70c515d726d755ed1b0a14c4f9dc6436c7f94bd7dea1b397443296c6b"
+    "lines": 29326,
+    "sha256": "47f57d68f8bea9e9d511f7215f38915060b45dbfcdb337aa0bd38e8ff7be985f"
    },
    "observed": {
-    "lines": 4495,
-    "sha256": "0f014a1cdd5c19b042780a89f6b1e4d863442efd661d38a544a58d92a73416d6"
+    "lines": 4619,
+    "sha256": "a474db271465aaceb6ee1c671687fe3b561ffb77f6ddc4ab05486fc09e013500"
    }
   }
  }
