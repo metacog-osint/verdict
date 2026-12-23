@@ -1948,6 +1948,20 @@
       "added": "2026-12-04"
     },
     {
+      "id": "2027-01-05-fr-2026-26073",
+      "date": "2027-01-05",
+      "title": "BIS: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (BIS)",
+        "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and"
+      },
+      "ref": "2026-26073",
+      "origin": "headwind",
+      "added": "2026-12-23"
+    },
+    {
       "id": "2027-01-06-fr-2026-25552",
       "date": "2027-01-06",
       "title": "BIS: Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives (date named in the rule)",
@@ -2070,6 +2084,20 @@
       "ref": "2026-23529",
       "origin": "headwind",
       "added": "2026-11-20"
+    },
+    {
+      "id": "2027-01-21-fr-2026-26073",
+      "date": "2027-01-21",
+      "title": "BIS: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction (effective date)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (BIS)",
+        "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and"
+      },
+      "ref": "2026-26073",
+      "origin": "headwind",
+      "added": "2026-12-23"
     },
     {
       "id": "2027-01-27-fomc-decision",
