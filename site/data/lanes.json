@@ -1,6 +1,6 @@
 {
  "schema": "tic-lane-record/1",
- "as_of": "2026-12-23T12:24:48Z",
+ "as_of": "2026-12-24T12:24:29Z",
  "what": "A lane is one kind of item from one program. Its record counts what it flagged and, once a second source has been checked, how many were confirmed, withdrawn by their source, or left unconfirmed when the lane's horizon ended.",
  "not_a_forecast": "A lane record describes how a measurement has behaved. It is not a warning or a forecast, gives no likelihood to any item, and is kept apart from the Brier score.",
  "counts_only": "Counts only: no rate or skill figure for a lane until it has 30 independently scored items.",
@@ -25,15 +25,15 @@
     "text": "Replay, not live: in Access Now's documented 2025 shutdowns (157 compared, each against its own country's ordinary days), triage read natural on 15.9% of shutdowns and 5.8% of ordinary days; tension context on 13.4% of shutdowns and 8.8% of ordinary days; open on 58.6% of shutdowns and 80.9% of ordinary days."
    },
    "background": {
-    "country_days": 10736,
-    "days": 44,
+    "country_days": 10980,
+    "days": 45,
     "countries": 244,
     "would_read": {
-     "natural": 0.0102,
-     "tension context": 0.0399,
-     "open": 0.95
+     "natural": 0.0101,
+     "tension context": 0.0396,
+     "open": 0.9503
     },
-    "as_of": "2026-12-23T12:21:42Z"
+    "as_of": "2026-12-24T12:21:35Z"
    },
    "outside_check": true,
    "note": null,
@@ -41,14 +41,14 @@
     {
      "method_version": "outage-triage 0.9",
      "since": "2026-11-25",
-     "last": "2026-12-23",
-     "flagged": 94,
-     "flagged_independent": 64,
+     "last": "2026-12-24",
+     "flagged": 97,
+     "flagged_independent": 67,
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 45,
-     "not_checked": 49,
+     "waiting": 33,
+     "not_checked": 64,
      "scored": 0,
      "scored_independent": 0,
      "enough_for_a_rate": false
@@ -72,14 +72,14 @@
      "last": null,
      "flagged": 21,
      "flagged_independent": null,
-     "confirmed": 6.0,
+     "confirmed": 9.0,
      "withdrawn": null,
-     "unconfirmed": 5.0,
-     "waiting": 8,
+     "unconfirmed": 7.0,
+     "waiting": 3,
      "not_checked": null,
      "void": 2,
-     "scored": 11.0,
-     "scored_independent": 11.0,
+     "scored": 16.0,
+     "scored_independent": 16.0,
      "enough_for_a_rate": false
     }
    ]
@@ -128,14 +128,14 @@
     {
      "method_version": "three-signal 0.6",
      "since": "2026-12-16",
-     "last": "2026-12-18",
-     "flagged": 3,
-     "flagged_independent": 1,
+     "last": "2026-12-24",
+     "flagged": 5,
+     "flagged_independent": 2,
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 2,
-     "not_checked": 1,
+     "waiting": 3,
+     "not_checked": 2,
      "scored": 0,
      "scored_independent": 0,
      "enough_for_a_rate": false
