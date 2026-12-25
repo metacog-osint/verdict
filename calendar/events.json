@@ -1685,6 +1685,24 @@
       "added": "2026-12-06"
     },
     {
+      "id": "2026-12-24-japan-mm-regional",
+      "date": "2026-12-24",
+      "title": "Myanmar: Japan changed the danger levels in force in some areas (levels 2, 3 to 1, 2, 3)",
+      "kind": "advisory_change",
+      "countries": [
+        "MM"
+      ],
+      "source": {
+        "publisher": "Ministry of Foreign Affairs of Japan (外務省)",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T105.html",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "MM",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-25"
+    },
+    {
       "id": "2026-12-31-aussom-authorization-expires",
       "date": "2026-12-31",
       "title": "UN Security Council: AUSSOM authorization expires (resolution 2809)",

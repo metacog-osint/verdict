@@ -1,6 +1,6 @@
 {
  "schema": "tic-lane-record/1",
- "as_of": "2026-12-24T12:24:29Z",
+ "as_of": "2026-12-25T12:29:22Z",
  "what": "A lane is one kind of item from one program. Its record counts what it flagged and, once a second source has been checked, how many were confirmed, withdrawn by their source, or left unconfirmed when the lane's horizon ended.",
  "not_a_forecast": "A lane record describes how a measurement has behaved. It is not a warning or a forecast, gives no likelihood to any item, and is kept apart from the Brier score.",
  "counts_only": "Counts only: no rate or skill figure for a lane until it has 30 independently scored items.",
@@ -25,15 +25,15 @@
     "text": "Replay, not live: in Access Now's documented 2025 shutdowns (157 compared, each against its own country's ordinary days), triage read natural on 15.9% of shutdowns and 5.8% of ordinary days; tension context on 13.4% of shutdowns and 8.8% of ordinary days; open on 58.6% of shutdowns and 80.9% of ordinary days."
    },
    "background": {
-    "country_days": 10980,
-    "days": 45,
+    "country_days": 11224,
+    "days": 46,
     "countries": 244,
     "would_read": {
      "natural": 0.0101,
-     "tension context": 0.0396,
-     "open": 0.9503
+     "tension context": 0.0391,
+     "open": 0.9508
     },
-    "as_of": "2026-12-24T12:21:35Z"
+    "as_of": "2026-12-25T12:26:37Z"
    },
    "outside_check": true,
    "note": null,
@@ -42,13 +42,13 @@
      "method_version": "outage-triage 0.9",
      "since": "2026-11-25",
      "last": "2026-12-24",
-     "flagged": 97,
-     "flagged_independent": 67,
+     "flagged": 100,
+     "flagged_independent": 69,
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 33,
-     "not_checked": 64,
+     "waiting": 34,
+     "not_checked": 66,
      "scored": 0,
      "scored_independent": 0,
      "enough_for_a_rate": false
@@ -128,14 +128,14 @@
     {
      "method_version": "three-signal 0.6",
      "since": "2026-12-16",
-     "last": "2026-12-24",
-     "flagged": 5,
+     "last": "2026-12-25",
+     "flagged": 6,
      "flagged_independent": 2,
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
      "waiting": 3,
-     "not_checked": 2,
+     "not_checked": 3,
      "scored": 0,
      "scored_independent": 0,
      "enough_for_a_rate": false
