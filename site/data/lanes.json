@@ -1,6 +1,6 @@
 {
  "schema": "tic-lane-record/1",
- "as_of": "2026-12-25T12:29:22Z",
+ "as_of": "2026-12-26T13:15:07Z",
  "what": "A lane is one kind of item from one program. Its record counts what it flagged and, once a second source has been checked, how many were confirmed, withdrawn by their source, or left unconfirmed when the lane's horizon ended.",
  "not_a_forecast": "A lane record describes how a measurement has behaved. It is not a warning or a forecast, gives no likelihood to any item, and is kept apart from the Brier score.",
  "counts_only": "Counts only: no rate or skill figure for a lane until it has 30 independently scored items.",
@@ -25,15 +25,15 @@
     "text": "Replay, not live: in Access Now's documented 2025 shutdowns (157 compared, each against its own country's ordinary days), triage read natural on 15.9% of shutdowns and 5.8% of ordinary days; tension context on 13.4% of shutdowns and 8.8% of ordinary days; open on 58.6% of shutdowns and 80.9% of ordinary days."
    },
    "background": {
-    "country_days": 11224,
-    "days": 46,
+    "country_days": 11468,
+    "days": 47,
     "countries": 244,
     "would_read": {
-     "natural": 0.0101,
-     "tension context": 0.0391,
-     "open": 0.9508
+     "natural": 0.01,
+     "tension context": 0.0386,
+     "open": 0.9513
     },
-    "as_of": "2026-12-25T12:26:37Z"
+    "as_of": "2026-12-26T13:12:33Z"
    },
    "outside_check": true,
    "note": null,
@@ -41,14 +41,14 @@
     {
      "method_version": "outage-triage 0.9",
      "since": "2026-11-25",
-     "last": "2026-12-24",
-     "flagged": 100,
-     "flagged_independent": 69,
+     "last": "2026-12-26",
+     "flagged": 101,
+     "flagged_independent": 70,
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 34,
-     "not_checked": 66,
+     "waiting": 30,
+     "not_checked": 71,
      "scored": 0,
      "scored_independent": 0,
      "enough_for_a_rate": false
@@ -128,13 +128,13 @@
     {
      "method_version": "three-signal 0.6",
      "since": "2026-12-16",
-     "last": "2026-12-25",
-     "flagged": 6,
+     "last": "2026-12-26",
+     "flagged": 7,
      "flagged_independent": 2,
      "confirmed": 0,
      "withdrawn": 0,
      "unconfirmed": 0,
-     "waiting": 3,
+     "waiting": 4,
      "not_checked": 3,
      "scored": 0,
      "scored_independent": 0,
