@@ -39,8 +39,8 @@ def event_dates(fc: list[dict], cal: list[dict]) -> dict[str, str]:
     return out
 
 
-def build() -> dict[str, str]:
-    """Every file under site/ as {relative path: text}."""
+def build() -> dict[str, str | bytes]:
+    """Every file under site/ as {relative path: text}, or bytes for an image."""
     fc = verdict.read_lines(ROOT / verdict.FORECASTS)
     res = {r["id"]: r for r in verdict.read_lines(ROOT / verdict.RESOLUTIONS)}
     cal = verdict.read_calendar(ROOT)
@@ -106,16 +106,21 @@ def build() -> dict[str, str]:
     }
     for p in sorted(SRC.rglob("*")):
         if p.is_file():
-            files[p.relative_to(SRC).as_posix()] = p.read_text(encoding="utf-8")
+            files[p.relative_to(SRC).as_posix()] = p.read_bytes() if p.suffix == ".png" else p.read_text(encoding="utf-8")
     return files
+
+
+def same(path: Path, body: str | bytes) -> bool:
+    """True when the file holds this body. Line endings in a text file do not count."""
+    if isinstance(body, bytes):
+        return path.read_bytes() == body
+    return path.read_text(encoding="utf-8").replace("\r\n", "\n") == body
 
 
 def main() -> int:
     files = build()
     if "--check" in sys.argv:
-        stale = [rel for rel, text in files.items()
-                 if not (OUT / rel).exists()
-                 or (OUT / rel).read_text(encoding="utf-8").replace("\r\n", "\n") != text]
+        stale = [rel for rel, body in files.items() if not (OUT / rel).exists() or not same(OUT / rel, body)]
         extra = [p.relative_to(OUT).as_posix() for p in OUT.rglob("*") if p.is_file()
                  and p.relative_to(OUT).as_posix() not in files] if OUT.exists() else []
         if stale or extra:
@@ -128,7 +133,10 @@ def main() -> int:
     for rel, text in files.items():
         dest = OUT / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(text, encoding="utf-8", newline="\n")
+        if isinstance(text, bytes):
+            dest.write_bytes(text)
+        else:
+            dest.write_text(text, encoding="utf-8", newline="\n")
     print(f"wrote site/ ({len(files)} files)")
     return 0
 
