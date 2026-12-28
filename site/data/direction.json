@@ -1,12 +1,12 @@
 {
  "schema": "tic-direction-record/1",
- "as_of": "2026-12-24T00:25:41Z",
+ "as_of": "2026-12-28T00:21:25Z",
  "what": "Each Monday COP locks one direction word per place. A word held if the layers that moved still passed COP's move test the following week, against the same baseline that earned the word.",
  "not_a_forecast": "A direction word says which measurements moved against their own recent normal. It is not a warning or a forecast and carries no probability, so this record is kept apart from the Brier score.",
  "first_week": "2026-11-23",
  "skill_min_n": 30,
  "weeks": {
-  "locked": 5,
+  "locked": 6,
   "scored": 4,
   "missed": 0
  },
@@ -46,9 +46,9 @@
     },
     "edging_up": {
      "label": "Edging up",
-     "new_calls": 12,
-     "continued": 3,
-     "pending": 2,
+     "new_calls": 15,
+     "continued": 5,
+     "pending": 5,
      "void": 1,
      "scored": 9.0,
      "held": 5.0,
@@ -104,9 +104,9 @@
     },
     "edging_down": {
      "label": "Edging down",
-     "new_calls": 8,
-     "continued": 4,
-     "pending": 1,
+     "new_calls": 9,
+     "continued": 5,
+     "pending": 2,
      "void": 0,
      "scored": 7.0,
      "held": 4.0,
@@ -136,10 +136,10 @@
    },
    "not_scored": {
     "mixed": 1,
-    "steady": 55,
+    "steady": 65,
     "building": 0
    },
-   "weeks_locked": 5,
+   "weeks_locked": 6,
    "weeks_followed_up": 4
   }
  ]

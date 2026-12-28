@@ -1703,6 +1703,42 @@
       "added": "2026-12-25"
     },
     {
+      "id": "2026-12-28-easa-czib-2026-10-new",
+      "date": "2026-12-28",
+      "title": "Airspace of Cuba: EASA issued conflict-zone bulletin CZIB-2026-10",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CZIB-2026-10",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-netherlands-cub-level",
+      "date": "2026-12-28",
+      "title": "Cuba: Netherlands travel advice raised from \"Orange: travel only if essential\" to \"Red: do not travel\"",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "Ministry of Foreign Affairs of the Netherlands (Nederland Wereldwijd)",
+        "url": "https://www.nederlandwereldwijd.nl/reisadvies/cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CUB",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-28"
+    },
+    {
       "id": "2026-12-31-aussom-authorization-expires",
       "date": "2026-12-31",
       "title": "UN Security Council: AUSSOM authorization expires (resolution 2809)",
@@ -1744,6 +1780,23 @@
       "ref": "2026-25497",
       "origin": "headwind",
       "added": "2026-12-15"
+    },
+    {
+      "id": "2027-01-04-easa-czib-2026-10",
+      "date": "2027-01-04",
+      "title": "EASA conflict-zone bulletin CZIB-2026-10 (airspace of Cuba) expires unless renewed",
+      "kind": "bulletin_expiry",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "CZIB-2026-10, valid until 2027-01-04 (read by Cordon)"
+      },
+      "ref": "CZIB-2026-10",
+      "origin": "cordon",
+      "added": "2026-12-28"
     },
     {
       "id": "2027-01-05-fr-2026-24542",
@@ -2504,20 +2557,6 @@
       "verified": false,
       "note": "Announced by the government (Council of Ministers, 1 Jul 2026); the decree convoking the electorate, which fixes the date in law, is not yet published (due by about early Feb 2027).",
       "added": "2026-11-18"
-    },
-    {
-      "id": "2027-04-20-fr-2026-22049",
-      "date": "2027-04-20",
-      "title": "President: Adjusting Imports of Wind Turbines and Their Parts and Components Into the United States (counted from its signing date)",
-      "kind": "rule_date",
-      "countries": [],
-      "source": {
-        "publisher": "US Federal Register (presidential documents)",
-        "url": "https://www.federalregister.gov/documents/2026/10/28/2026-22049/adjusting-imports-of-wind-turbines-and-their-parts-and-components-into-the-united-states"
-      },
-      "ref": "2026-22049",
-      "origin": "headwind",
-      "added": "2026-11-16"
     },
     {
       "id": "2027-04-26-fr-2026-22385",
