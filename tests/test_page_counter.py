@@ -1,4 +1,5 @@
-"""The page view counter: one on every page, and a Content-Security-Policy that lets it load and report."""
+"""The page view counter: one on every page, and a Content-Security-Policy that lets it load and report.
+"spa" is false: with it on, each move to another #section of a page counts as another page view."""
 import re
 import unittest
 from pathlib import Path
@@ -7,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = "https://static.cloudflareinsights.com"
 REPORT = "https://cloudflareinsights.com"
 TAG = re.compile(r'<script type="module" src="https://static\.cloudflareinsights\.com/beacon\.min\.js" '
-                 r"data-cf-beacon='\{\"token\": \"[0-9a-f]{32}\"\}'></script>\s*</body>")
+                 r"data-cf-beacon='\{\"token\": \"[0-9a-f]{32}\", \"spa\": false\}'></script>\s*</body>")
 
 
 def pages() -> dict[str, str]:
