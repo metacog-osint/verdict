@@ -1,0 +1,11 @@
+{
+ "id": "verdict:2026-12-06:gulf-confirmed-internet-outage",
+ "outcome": 1,
+ "resolved_at": "2026-12-29T05:31:00Z",
+ "source_url": "https://github.com/metacog-osint/cop/releases/download/ledger/2026-12-02.jsonl.gz",
+ "fetched_at": "2026-12-29T05:31:00Z",
+ "body_sha256": "41a28ed87f90626751e368a8a1c5afc4fac262024b858407ef92d5c7e686ce8a",
+ "body_bytes": 164271,
+ "rows": [],
+ "body_stored": false
+}

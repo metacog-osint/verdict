@@ -1,0 +1,11 @@
+{
+ "id": "verdict:2026-11-25:shenzhou-24-in-closure-window",
+ "outcome": 1,
+ "resolved_at": "2026-12-29T05:30:56Z",
+ "source_url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57891.html",
+ "fetched_at": "2026-12-29T05:30:56Z",
+ "body_sha256": "be97354af80a4ea3bf7b3abfa7f74c06216955d3e89cf419ad86ce51c12e0e18",
+ "body_bytes": 30768,
+ "rows": [],
+ "body_stored": false
+}
