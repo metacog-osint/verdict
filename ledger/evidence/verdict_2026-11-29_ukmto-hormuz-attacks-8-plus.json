@@ -1,0 +1,12 @@
+{
+ "id": "verdict:2026-11-29:ukmto-hormuz-attacks-8-plus",
+ "outcome": 0,
+ "resolved_at": "2026-12-29T05:30:57Z",
+ "source_url": "https://web.archive.org/web/20261201032916/https://sccd.royalnavy.mod.uk/api/ukmto/all",
+ "fetched_at": null,
+ "body_sha256": null,
+ "body_bytes": null,
+ "rows": [],
+ "body_stored": false,
+ "snapshot": "none: no rows or fetched body were available when this was resolved"
+}
