@@ -5258,6 +5258,60 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-28-cdc-ebola-kenya-removed",
+    "program": "verdict",
+    "title": "On 2026-12-28: Ebola Bundibugyo Virus Disease in Kenya: CDC removed its level 1 travel health notice",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-29T00:00:00Z",
+    "published_at": "2026-12-29T05:31:01Z",
+    "valid_until": "2026-12-28T00:00:00Z",
+    "countries": [
+     "KE"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya"
+    },
+    "sources": [
+     {
+      "id": "2026-12-28-cdc-ebola-kenya-removed",
+      "publisher": "US Centers for Disease Control and Prevention (CDC), Travelers' Health",
+      "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2026-12-29T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-28",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "ebola-kenya"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2026-12-28-easa-czib-2026-10-new",
     "program": "verdict",
     "title": "On 2026-12-28: Airspace of Cuba: EASA issued conflict-zone bulletin CZIB-2026-10",
@@ -5312,6 +5366,114 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-28-faaprn-kicz-a0060-26-new",
+    "program": "verdict",
+    "title": "On 2026-12-28: Cuba: FAA listed KICZ NOTAM A0060/26 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-29T00:00:00Z",
+    "published_at": "2026-12-29T05:31:01Z",
+    "valid_until": "2026-12-28T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2026-12-28-faaprn-kicz-a0060-26-new",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2026-12-29T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-28",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0060-26"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-28-fcdo-cuba-alert",
+    "program": "verdict",
+    "title": "On 2026-12-28: Cuba: UK FCDO advice changed from \"advises against all but essential travel to the whole country\" to \"advises against all travel to the whole country\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-29T00:00:00Z",
+    "published_at": "2026-12-29T05:31:01Z",
+    "valid_until": "2026-12-28T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/cuba"
+    },
+    "sources": [
+     {
+      "id": "2026-12-28-fcdo-cuba-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2026-12-29T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-28",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "cuba"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2026-12-28-netherlands-cub-level",
     "program": "verdict",
     "title": "On 2026-12-28: Cuba: Netherlands travel advice raised from \"Orange: travel only if essential\" to \"Red: do not travel\"",
@@ -5358,6 +5520,114 @@
      "occurred": true,
      "origin": "cordon",
      "ref": "CUB"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-28-safetravel-cu-level",
+    "program": "verdict",
+    "title": "On 2026-12-28: Cuba: New Zealand SafeTravel advice raised from \"Avoid non-essential travel\" to \"Do not travel\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-29T00:00:00Z",
+    "published_at": "2026-12-29T05:31:01Z",
+    "valid_until": "2026-12-28T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/cuba"
+    },
+    "sources": [
+     {
+      "id": "2026-12-28-safetravel-cu-level",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2026-12-29T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-28",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CU"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-29-state-cu-level",
+    "program": "verdict",
+    "title": "On 2026-12-29: Cuba: US travel advisory raised from level 2 to 3",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-29T00:00:00Z",
+    "published_at": "2026-12-29T05:31:01Z",
+    "valid_until": "2026-12-29T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html"
+    },
+    "sources": [
+     {
+      "id": "2026-12-29-state-cu-level",
+      "publisher": "US Department of State",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html",
+      "licence": "public",
+      "descriptor": "Travel advisory change detected by Cordon",
+      "accessed_at": "2026-12-29T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-29",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CU"
     }
    }
   },

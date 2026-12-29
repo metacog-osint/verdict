@@ -1703,6 +1703,24 @@
       "added": "2026-12-25"
     },
     {
+      "id": "2026-12-28-cdc-ebola-kenya-removed",
+      "date": "2026-12-28",
+      "title": "Ebola Bundibugyo Virus Disease in Kenya: CDC removed its level 1 travel health notice",
+      "kind": "advisory_change",
+      "countries": [
+        "KE"
+      ],
+      "source": {
+        "publisher": "US Centers for Disease Control and Prevention (CDC), Travelers' Health",
+        "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "ebola-kenya",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-29"
+    },
+    {
       "id": "2026-12-28-easa-czib-2026-10-new",
       "date": "2026-12-28",
       "title": "Airspace of Cuba: EASA issued conflict-zone bulletin CZIB-2026-10",
@@ -1721,6 +1739,42 @@
       "added": "2026-12-28"
     },
     {
+      "id": "2026-12-28-faaprn-kicz-a0060-26-new",
+      "date": "2026-12-28",
+      "title": "Cuba: FAA listed KICZ NOTAM A0060/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0060-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-29"
+    },
+    {
+      "id": "2026-12-28-fcdo-cuba-alert",
+      "date": "2026-12-28",
+      "title": "Cuba: UK FCDO advice changed from \"advises against all but essential travel to the whole country\" to \"advises against all travel to the whole country\"",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "cuba",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-29"
+    },
+    {
       "id": "2026-12-28-netherlands-cub-level",
       "date": "2026-12-28",
       "title": "Cuba: Netherlands travel advice raised from \"Orange: travel only if essential\" to \"Red: do not travel\"",
@@ -1737,6 +1791,42 @@
       "origin": "cordon",
       "occurred": true,
       "added": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-safetravel-cu-level",
+      "date": "2026-12-28",
+      "title": "Cuba: New Zealand SafeTravel advice raised from \"Avoid non-essential travel\" to \"Do not travel\"",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CU",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-29"
+    },
+    {
+      "id": "2026-12-29-state-cu-level",
+      "date": "2026-12-29",
+      "title": "Cuba: US travel advisory raised from level 2 to 3",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "CU",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-29"
     },
     {
       "id": "2026-12-31-aussom-authorization-expires",
