@@ -1,4 +1,4 @@
-/*! tic-time.js v1.4 · The Intelligence Company shared time display · canonical copy:
+/*! tic-time.js v1.5.1 · The Intelligence Company shared time display · canonical copy:
  *  the hub's site/shared/tic-time.js (copy this file into each site; keep the version line).
  *  SPDX-License-Identifier: MIT. Copyright (c) 2026 The Intelligence Company. MIT in every repository it is
  *  copied into, whatever that repository's own licence.
@@ -18,6 +18,13 @@
  *    TicTime.mountSettings(el)         adds a "Time" button that opens the settings dialog
  *    TicTime.renderAll(root)           fills every <time datetime="..." data-tic="datetime|time|date"> in root;
  *                                      add data-tic-year for the full date (v1.3)
+ *  v1.5.1: that year is compared in the zone shown, so 8:00 PM on 31 December in Chicago (already 1 January in UTC)
+ *  says its year once the new year has started there.
+ *  v1.5: a date outside the current year carries its year unless year: false is passed, so "21 Dec to 23 Nov" or a
+ *  TFR from "8 Mar 16:00Z" to "8 Mar 15:59Z" (a year apart) no longer reads as running backwards.
+ *  v1.4.1: Zulu dates take the month from MONTHS (en-GB wrote "Sept"); times outside the Zulu path use English
+ *  (en-US) when the browser's language is not English, in the Gregorian calendar with Latin digits, and the Time button
+ *  shows zoneLabel().
  *  v1.4: formatters are built once per zone and option set and reused (a new Intl.DateTimeFormat cost about 1 ms a
  *  call, so pages that format thousands of times drew slowly). Output is unchanged.
  */
@@ -103,12 +110,20 @@
     return null;
   }
 
+  // The calendar year of a time in the zone shown (v1.5.1).
+  function yearIn(d, z) {
+    if (z === "UTC") return d.getUTCFullYear();
+    try { return Number(dtf("en-US", { timeZone: z, year: "numeric" }).format(d)); } catch (e) { return d.getUTCFullYear(); }
+  }
+
   function format(v, opts) {
     opts = opts || {};
     var d = toDate(v);
     if (!d || isNaN(d.getTime())) return "—";
     var z = zone(), h12 = hour12(), showDate = opts.date !== false, showTime = opts.time !== false;
-    if (opts.year && showDate) {
+    // v1.5: outside the current year, say the year (year: false keeps the short form).
+    var withYear = opts.year || (opts.year !== false && showDate && yearIn(d, z) !== yearIn(new Date(), z));
+    if (withYear && showDate) {
       // v1.3: a full date reads the house way, "31 Oct 2026", whatever the zone or clock.
       var q;
       try {
@@ -126,7 +141,7 @@
         hour: "2-digit", minute: "2-digit", second: opts.seconds ? "2-digit" : undefined, hourCycle: "h23" }).formatToParts(d);
       var get = function (t) { var x = p.filter(function (q) { return q.type === t; })[0]; return x ? x.value : ""; };
       var t = get("hour") + ":" + get("minute") + (opts.seconds ? ":" + get("second") : "") + "Z";
-      var day = get("day") + " " + get("month");
+      var day = d.getUTCDate() + " " + MONTHS[d.getUTCMonth()];
       var wd = opts.weekday ? get("weekday") + " " : "";
       return wd + (showDate && showTime ? day + " " + t : showTime ? t : day);
     }
@@ -137,7 +152,14 @@
       o.hour = "numeric"; o.minute = "2-digit"; if (opts.seconds) o.second = "2-digit";
       o.hourCycle = h12 ? "h12" : "h23"; if (opts.zoneName !== false) o.timeZoneName = "short";
     }
-    try { return dtf(undefined, o).format(d); } catch (e) { return d.toISOString(); }
+    o.calendar = "gregory"; o.numberingSystem = "latn";
+    try { return dtf(englishLocale(), o).format(d); } catch (e) { return d.toISOString(); }
+  }
+
+  // The page is English: a non-English browser gets en-US, so dates and zone names don't mix languages (v1.4.1).
+  function englishLocale() {
+    var l = (typeof navigator !== "undefined" && (navigator.language || "")) || "";
+    return /^en/i.test(l) ? undefined : "en-US";
   }
 
   function zoneLabel() {
@@ -165,7 +187,7 @@
       var kind = els[i].getAttribute("data-tic");
       els[i].textContent = format(els[i].getAttribute("datetime"),
         { date: kind !== "time", time: kind !== "date", seconds: els[i].hasAttribute("data-tic-seconds"),
-          year: els[i].hasAttribute("data-tic-year") });
+          year: els[i].hasAttribute("data-tic-year") || undefined });
     }
   }
 
@@ -209,7 +231,7 @@
       var r = dlg.querySelector('input[name="tic-time-clock"][value="' + settings.clock + '"]');
       if (r) r.checked = true;
       preview.textContent = "Now: " + format(new Date(), { seconds: false });
-      btn.textContent = (opts.label || "Time") + " · " + (zone() === "UTC" ? "Z" : format(new Date(), { date: false }).split(" ").pop());
+      btn.textContent = (opts.label || "Time") + " · " + (zone() === "UTC" ? "Z" : zoneLabel());
     }
     zoneSel.addEventListener("change", function () {
       msg.textContent = "";
@@ -231,6 +253,6 @@
     return btn;
   }
 
-  window.TicTime = { version: "1.4", format: format, zone: zone, zoneLabel: zoneLabel, hour12: hour12, get: function () { return Object.assign({}, settings); },
+  window.TicTime = { version: "1.5.1", format: format, zone: zone, zoneLabel: zoneLabel, hour12: hour12, get: function () { return Object.assign({}, settings); },
     set: set, onChange: onChange, renderAll: renderAll, mountSettings: mountSettings, zones: ZONES.slice() };
 })();
