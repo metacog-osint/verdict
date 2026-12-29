@@ -13,7 +13,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-06",
    "known_at": "2026-11-06T08:00:00Z",
    "check_after": null,
@@ -69,7 +69,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-10",
    "known_at": "2026-11-10T05:00:00Z",
    "check_after": null,
@@ -129,7 +129,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-16",
    "known_at": "2026-11-16T00:00:00Z",
    "check_after": "2026-11-17T00:00:00Z",
@@ -192,7 +192,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-16",
    "known_at": "2026-11-16T00:00:00Z",
    "check_after": "2026-11-17T00:00:00Z",
@@ -251,7 +251,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-16",
    "known_at": "2026-11-16T00:00:00Z",
    "check_after": "2026-11-17T00:00:00Z",
@@ -310,7 +310,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-16",
    "known_at": "2026-11-16T00:00:00Z",
    "check_after": "2026-11-17T00:00:00Z",
@@ -369,7 +369,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-16",
    "known_at": "2026-11-16T00:00:00Z",
    "check_after": "2026-11-17T00:00:00Z",
@@ -428,7 +428,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-10-31T20:27:38Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-16",
    "known_at": "2026-11-16T00:00:00Z",
    "check_after": "2026-11-17T00:00:00Z",
@@ -488,7 +488,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-11-21T18:40:23Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-25",
    "known_at": "2026-11-25T02:00:00Z",
    "check_after": null,
@@ -496,11 +496,11 @@
    "cluster": null,
    "reference": {
     "probability": 1.0,
-    "basis": "Crewed Shenzhou flights 14 and 16-23 for which Launch's Joey0609 notice copy holds notices: 9 of 9 lifted off inside a notice window; LL2's update logs for Shenzhou 22 and 23 show no date change after the notices appeared (chosen by Tom, 20 Nov 2026). The plain rule is that record taken as it stands, 9 of 9 = 1.00. A small sample with no failures. For context only: LL2, 99 Chinese launches 3 Nov 2025 to 20 Nov 2026, CASC vehicles 61 of 73 (84%) and commercial vehicles 17 of 26 (65%) had no day-level schedule change logged after LL2 added them 'per NOTAMs'."
+    "basis": "Crewed Shenzhou flights 14 and 16-23 for which Launch's Joey0609 notice copy holds notices: 9 of 9 lifted off inside a notice window; LL2's update logs for Shenzhou 22 and 23 show no date change after the notices appeared (reference chosen 20 Nov 2026). The plain rule is that record taken as it stands, 9 of 9 = 1.00. A small sample with no failures. For context only: LL2, 99 Chinese launches 3 Nov 2025 to 20 Nov 2026, CASC vehicles 61 of 73 (84%) and commercial vehicles 17 of 26 (65%) had no day-level schedule change logged after LL2 added them 'per NOTAMs'."
    },
    "rule": "Yes if Long March 2F/G carrying Shenzhou 24 lifts off from Jiuquan between 00:08:00 and 00:48:59 UTC on 25 Nov 2026 (the window of closure area A6094/26 ZXXX as Launch's feed showed it on 20 Nov 2026). Lift-off time is the time given by Xinhua, CCTV or the China Manned Space Agency, else GCAT's launch time. No otherwise (later, on another day, scrubbed, or a replaced notice with any other window).",
    "resolution_source": "Xinhua, CCTV, China Manned Space Agency (cmse.gov.cn); GCAT (planet4589.org) as fallback; Launch's feed for the registered window",
-   "void_if": "never on a schedule change: notices cancelled or replaced with a different window before or after 00:08 UTC 25 Nov count as No (Tom, 20 Nov 2026). Void only if the registered window cannot be read back from Launch's feed history.",
+   "void_if": "never on a schedule change: notices cancelled or replaced with a different window before or after 00:08 UTC 25 Nov count as No (rule of 20 Nov 2026). Void only if the registered window cannot be read back from Launch's feed history.",
    "alternatives": [
     {
      "hypothesis": "A delay of hours to days (the notices are replaced with a later window)",
@@ -549,7 +549,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-11-21T19:06:58Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-26",
    "known_at": "2026-11-26T09:30:00Z",
    "check_after": "2026-11-28T10:00:00Z",
@@ -622,7 +622,7 @@
     "a scored Verdict record for weekly-call questions of this kind"
    ],
    "published_at": "2026-11-19T03:12:47Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-11-30",
    "known_at": "2026-11-30T00:00:00Z",
    "check_after": "2026-11-30T00:00:00Z",
@@ -676,7 +676,7 @@
     "a scored Verdict record for this method version"
    ],
    "published_at": "2026-11-18T15:47:06Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-12-02",
    "known_at": "2026-12-02T21:00:00Z",
    "check_after": null,
@@ -735,7 +735,7 @@
     "a scored Verdict record for weekly-call questions of this kind"
    ],
    "published_at": "2026-11-19T03:12:47Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-12-07",
    "known_at": "2026-12-07T00:00:00Z",
    "check_after": "2026-12-07T00:00:00Z",
@@ -793,7 +793,7 @@
     "a scored Verdict record for weekly-call questions of this kind"
    ],
    "published_at": "2026-11-19T03:12:47Z",
-   "approved_by": "Tom Brummer",
+   "approved_by": "tic-analyst",
    "event_date": "2026-12-10",
    "known_at": "2026-12-10T00:00:00Z",
    "check_after": null,

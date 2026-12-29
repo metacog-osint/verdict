@@ -22,7 +22,7 @@ import verdict  # noqa: E402
 from test_verdict import ITEM  # noqa: E402  (a forecast item that passes the contract)
 
 WHEN = "2026-11-01T12:00:00Z"
-APPROVER = "Test Approver"
+APPROVER = "tic-tester"
 
 
 def numbers(obj):

@@ -9,14 +9,17 @@ A forecast enters the ledger before its outcome can be known: `published_at` mus
 append-only JSON lines in git, so the commit history locks the timestamp: CI holds each new line's `published_at` to
 within an hour of the commit that adds it, and that commit must be earlier than `known_at`. Where a rule names an
 earliest check time (`resolution.check_after`, or the rule's own words), the forecast is not due and cannot be
-resolved before it. A correction is a new line (msg_type update or cancel, with supersedes); nothing registered is
-edited or deleted. A forecast whose own `void_if` condition, written at registration, is met is voided rather than
-resolved: a line in `ledger/resolutions.jsonl` with no outcome, the reason and the evidence. A void is shown on the
-scorecard and never scored.
+resolved before it. A correction is a new line (msg_type update or cancel, with supersedes); no registered forecast is
+deleted, and its question, probability, rule, dates and outcome are never edited. The role in `approved_by` or
+`resolved_by`, or a note in brackets in the basis or `void_if` text, can be reworded; `ledger/amendments.jsonl` lists
+each line where that was done, and CI refuses any other change. A forecast whose own `void_if` condition, written at
+registration, is met is voided rather than resolved: a line in `ledger/resolutions.jsonl` with no outcome, the reason
+and the evidence. A void is shown on the scorecard and never scored.
 
 ## Who sets the number
-Event forecasts are drafted with sourced reasoning and alternatives; Tom sets the final probability and is recorded in
-`approved_by`. The number is stored as well as the ICD 203 term, and confidence is kept apart from likelihood.
+Event forecasts are drafted with sourced reasoning and alternatives. An analyst sets the final probability, and
+`approved_by` holds the role (`tic-analyst`). The number is stored as well as the ICD 203 term, and confidence is kept
+apart from likelihood.
 
 ## Scores
 The Brier score with Murphy's decomposition (reliability, resolution, uncertainty) and counts, broken out by program.

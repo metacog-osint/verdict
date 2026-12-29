@@ -349,7 +349,7 @@ def evaluate_portwatch_rule(fc: dict, rule: str, portwatch_data: dict | None = N
 
 
 # ---- Blackout US power: EAGLE-I outage history ----------------------------------------------------------------
-# Ground truth for US outage forecasts (Tom, 13 Nov 2026: "use EAGLE-I"). ORNL's EAGLE-I history on figshare
+# Ground truth for US outage forecasts. ORNL's EAGLE-I history on figshare
 # (doi:10.6084/m9.figshare.24237376, CC BY 4.0): one row per county and 15-minute run, UTC, zero rows left out. A
 # year's file comes out the next year (2024 on 10 Apr 2025, 2025 on 24 Feb 2026), so a forecast it settles stays
 # due and skipped until figshare lists that year; nothing is resolved from another source in the meantime. The rule
