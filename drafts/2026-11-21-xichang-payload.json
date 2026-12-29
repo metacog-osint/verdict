@@ -4,7 +4,7 @@
   "note": "Probability set on 21 Nov 2026 after a convergence review. Launch schedule and closure windows re-read the same day; the payload was still unnamed.",
   "drafts": [
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",

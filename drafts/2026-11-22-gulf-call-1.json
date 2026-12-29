@@ -1,10 +1,10 @@
 {
   "batch": "2026-11-22-gulf-call-1",
   "prepared": "2026-11-18T21:00:00Z",
-  "note": "From Gulf and Strait of Hormuz weekly call 1 (week of 23 Nov 2026), the private planning notes. Probabilities are Tom's: set them with --set before registering. The reference probability is what a plain rule gives and is scored beside Tom's.",
+  "note": "From Gulf and Strait of Hormuz weekly call 1 (week of 23 Nov 2026). Probabilities are set with --set before registering. The reference probability is what a plain rule gives and is scored beside the forecast's.",
   "drafts": [
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -104,7 +104,7 @@
       "registered_at": "2026-11-19T03:12:47Z"
     },
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -205,7 +205,7 @@
       "registered_at": "2026-11-19T03:12:47Z"
     },
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",

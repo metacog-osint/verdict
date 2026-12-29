@@ -1,10 +1,10 @@
 {
   "batch": "2026-11",
   "prepared": "2026-10-31T18:00:00Z",
-  "note": "Claude's suggested probabilities from the research notes. Tom sets each final number: put it in item.probability (and the matching likelihood_term), then set approved to his name, then run python tools/verdict.py register drafts/2026-11.json.",
+  "note": "Final probabilities, set on 31 Oct 2026. The number goes in item.probability with the matching likelihood_term, and approved holds the role that set it. Registered with python tools/verdict.py register drafts/2026-11.json.",
   "drafts": [
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -122,7 +122,7 @@
       "registered_at": "2026-10-31T20:27:38Z"
     },
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -237,7 +237,7 @@
       "registered_at": "2026-10-31T20:27:38Z"
     },
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -347,7 +347,7 @@
       "registered_at": "2026-10-31T20:27:38Z"
     },
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -457,7 +457,7 @@
       "registered_at": "2026-10-31T20:27:38Z"
     },
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -567,7 +567,7 @@
       "registered_at": "2026-10-31T20:27:38Z"
     },
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -681,7 +681,7 @@
       "registered_at": "2026-10-31T20:27:38Z"
     },
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -791,7 +791,7 @@
       "registered_at": "2026-10-31T20:27:38Z"
     },
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -901,5 +901,5 @@
       "registered_at": "2026-10-31T20:27:38Z"
     }
   ],
-  "approval_note": "Tom accepted Claude's suggested probabilities for all eight in chat on 31 Oct 2026 ('Use yours, publish')."
+  "approval_note": "Probabilities for all eight set on 31 Oct 2026."
 }

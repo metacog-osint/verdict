@@ -1,10 +1,10 @@
 {
   "batch": "2026-11-21-shenzhou-24",
   "prepared": "2026-11-21T17:36:58Z",
-  "note": "Probability set by Tom Brummer on 21 Nov 2026: 95%, with about 4 points for weather and a negligible chance of a mechanical or crew issue. Closure window and Go status re-read from Launch and LL2 the same day.",
+  "note": "Probability set on 21 Nov 2026: 95%, with about 4 points for weather and a negligible chance of a mechanical or crew issue. Closure window and Go status re-read from Launch and LL2 the same day.",
   "drafts": [
     {
-      "approved": "Tom Brummer",
+      "approved": "tic-analyst",
       "item": {
         "contract": "tic-feed/2",
         "program": "verdict",
@@ -82,12 +82,12 @@
           "source": "Xinhua, CCTV, China Manned Space Agency (cmse.gov.cn); GCAT (planet4589.org) as fallback; Launch's feed for the registered window",
           "resolve_by": "2026-11-28T23:59:00Z",
           "known_at": "2026-11-25T02:00:00Z",
-          "void_if": "never on a schedule change: notices cancelled or replaced with a different window before or after 00:08 UTC 25 Nov count as No (Tom, 20 Nov 2026). Void only if the registered window cannot be read back from Launch's feed history."
+          "void_if": "never on a schedule change: notices cancelled or replaced with a different window before or after 00:08 UTC 25 Nov count as No (rule of 20 Nov 2026). Void only if the registered window cannot be read back from Launch's feed history."
         },
         "valid_until": "2026-11-25T02:00:00Z",
         "reference": {
           "probability": 1.0,
-          "basis": "Crewed Shenzhou flights 14 and 16-23 for which Launch's Joey0609 notice copy holds notices: 9 of 9 lifted off inside a notice window; LL2's update logs for Shenzhou 22 and 23 show no date change after the notices appeared (chosen by Tom, 20 Nov 2026). The plain rule is that record taken as it stands, 9 of 9 = 1.00. A small sample with no failures. For context only: LL2, 99 Chinese launches 3 Nov 2025 to 20 Nov 2026, CASC vehicles 61 of 73 (84%) and commercial vehicles 17 of 26 (65%) had no day-level schedule change logged after LL2 added them 'per NOTAMs'."
+          "basis": "Crewed Shenzhou flights 14 and 16-23 for which Launch's Joey0609 notice copy holds notices: 9 of 9 lifted off inside a notice window; LL2's update logs for Shenzhou 22 and 23 show no date change after the notices appeared (reference chosen 20 Nov 2026). The plain rule is that record taken as it stands, 9 of 9 = 1.00. A small sample with no failures. For context only: LL2, 99 Chinese launches 3 Nov 2025 to 20 Nov 2026, CASC vehicles 61 of 73 (84%) and commercial vehicles 17 of 26 (65%) had no day-level schedule change logged after LL2 added them 'per NOTAMs'."
         },
         "sources": [
           {

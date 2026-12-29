@@ -4,7 +4,7 @@
     python tools/direction_record.py check [--base REF]  # chain intact, first week respected, append-only since REF
     python tools/direction_record.py score               # print the record
 
-Rule adopted by Tom, 21 Nov 2026. COP locks one word per place each Monday. The word held if the layers that moved
+Rule in force from 21 Nov 2026. COP locks one word per place each Monday. The word held if the layers that moved
 still pass COP's own move test in the following Monday-to-Sunday, against the frozen 14-day baseline logged with the
 word. Beside it stands the plain reference: how often the same layers moved that way where they had not moved.
 

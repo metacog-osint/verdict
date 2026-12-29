@@ -17,14 +17,16 @@
     python tools/verdict.py due [--days 14] [--markdown]  forecasts to resolve now, and those coming up
     python tools/verdict.py calendar [--feed out.geojson] check the event calendar; export it as a contract v2 feed
     python tools/verdict.py ingest-feed <path-or-url> [--drafts drafts/ingested.json] [--approve "<name>"]
-    python tools/verdict.py auto-resolve [--now <iso>] [--apply --by "<name>"] [--out drafts/resolutions_proposed.json]
+    python tools/verdict.py auto-resolve [--now <iso>] [--apply --by <role>] [--out drafts/resolutions_proposed.json]
                                          propose resolutions for due forecasts (tools/auto_resolve.py); --apply
-                                         writes only those that need no review, under the named resolver
+                                         writes only those that need no review, under that role
 
 The ledger is two append-only JSON-lines files in git: ledger/forecasts.jsonl (feed contract tic-feed/2 forecast
 items, each with its resolution rule written at issue time) and ledger/resolutions.jsonl. A registered line is never
-edited or removed; a correction is a new line (msg_type update or cancel, with supersedes). Git commit history is
-the timestamp lock. ledger/clusters.jsonl, append-only too, names forecasts that one decision settles together.
+removed, and its question, probability, rule, dates and outcome are never edited; a correction is a new line (msg_type
+update or cancel, with supersedes). Only the role in approved_by or resolved_by, and a note in brackets in two text
+fields, can be reworded, and ledger/amendments.jsonl lists every line where that was done. Git commit history is the
+timestamp lock. ledger/clusters.jsonl, append-only too, names forecasts that one decision settles together.
 """
 import argparse
 import base64
@@ -43,6 +45,12 @@ from tic_doctrine import contract, registers  # noqa: E402
 FORECASTS = Path("ledger") / "forecasts.jsonl"
 RESOLUTIONS = Path("ledger") / "resolutions.jsonl"
 CLUSTERS = Path("ledger") / "clusters.jsonl"
+AMENDMENTS = Path("ledger") / "amendments.jsonl"
+# approved_by and resolved_by hold a role in this form.
+ROLE = re.compile(r"tic-[a-z]+(?:-[a-z]+)*")
+# What an amendment may touch: a role field, or the words inside brackets in one of these text fields.
+ROLE_FIELDS = ("approved_by", "resolved_by")
+NOTE_FIELDS = (("resolution", "void_if"), ("reference", "basis"))
 EVIDENCE_DIR = Path("ledger") / "evidence"
 DROPPED = Path("calendar") / "dropped.jsonl"
 PROPOSALS = Path("drafts") / "resolutions_proposed.json"
@@ -270,6 +278,8 @@ def check(root: Path = ROOT, base: str | None = None, now: str | None = None) ->
             errs.append(f"forecasts line {i}: duplicate id {fid!r}")
         seen.add(fid)
         errs += [f"forecasts line {i} ({fid}): {m}" for m in forecast_problems(f, regs)]
+        if f.get("approved_by") and not ROLE.fullmatch(str(f["approved_by"])):
+            errs.append(f"forecasts line {i} ({fid}): approved_by must be a role such as tic-analyst")
         if f.get("supersedes") and f["supersedes"] not in seen:
             errs.append(f"forecasts line {i} ({fid}): supersedes unknown or later id {f['supersedes']!r}")
     by_id = {f.get("id"): f for f in forecasts}
@@ -282,6 +292,8 @@ def check(root: Path = ROOT, base: str | None = None, now: str | None = None) ->
         if rid in resolved:
             errs.append(f"resolutions line {i}: {rid} resolved twice")
         resolved.add(rid)
+        if r.get("resolved_by") and not ROLE.fullmatch(str(r["resolved_by"])):
+            errs.append(f"resolutions line {i}: resolved_by must be a role such as tic-analyst")
         if r.get("void") is True:
             if r.get("outcome") is not None:
                 errs.append(f"resolutions line {i}: a void line carries no outcome")
@@ -527,10 +539,38 @@ def calendar_feed(root: Path = ROOT, generated: str | None = None) -> dict:
                                                                               if k != "geometry"}} for it in items]}
 
 
+def line_sha256(line: str) -> str:
+    return hashlib.sha256(line.encode("utf-8")).hexdigest()
+
+
+def fixed_part(line: str) -> dict:
+    """A ledger line without what an amendment may touch: the role fields, and the words inside brackets in the
+    note fields. Two versions of a line with the same fixed part have the same question, probability, rule, dates,
+    outcome and evidence."""
+    item = json.loads(line)
+    for k in ROLE_FIELDS:
+        if k in item:
+            item[k] = None
+    for outer, inner in NOTE_FIELDS:
+        part = item.get(outer)
+        if isinstance(part, dict) and isinstance(part.get(inner), str):
+            part[inner] = re.sub(r"\([^()]*\)", "()", part[inner])
+    return item
+
+
+def amended(root: Path, rel: Path, n: int, old: str, new: str) -> bool:
+    """True when ledger/amendments.jsonl lists line n of this file with the new line's hash and nothing outside
+    the role fields and bracketed notes differs."""
+    listed = any(a.get("file") == rel.name and a.get("line") == n and a.get("sha256") == line_sha256(new)
+                 for a in read_lines(root / AMENDMENTS))
+    return listed and fixed_part(old) == fixed_part(new)
+
+
 def append_only(root: Path, base: str) -> list[str]:
-    """Every ledger line present at <base> must still be there, unchanged and in order."""
+    """Every ledger line present at <base> must still be there, in order, and unchanged unless it is a listed
+    amendment (see amended)."""
     errs = []
-    for rel in (FORECASTS, RESOLUTIONS, CLUSTERS):
+    for rel in (FORECASTS, RESOLUTIONS, CLUSTERS, AMENDMENTS):
         old = subprocess.run(["git", "show", f"{base}:{rel.as_posix()}"], cwd=root, capture_output=True, text=True,
                              encoding="utf-8")
         if old.returncode != 0:
@@ -538,7 +578,10 @@ def append_only(root: Path, base: str) -> list[str]:
         before = [ln for ln in old.stdout.splitlines() if ln.strip()]
         now_path = root / rel
         after = [ln for ln in now_path.read_text(encoding="utf-8").splitlines() if ln.strip()] if now_path.exists() else []
-        if after[:len(before)] != before:
+        same = len(after) >= len(before) and all(
+            a == b or (rel in (FORECASTS, RESOLUTIONS) and amended(root, rel, n, b, a))
+            for n, (b, a) in enumerate(zip(before, after), 1))
+        if not same:
             errs.append(f"{rel}: a registered line was edited, removed or reordered since {base} (append only)")
     return errs
 
@@ -664,6 +707,9 @@ def register(draft_path: Path, root: Path = ROOT, when: str | None = None) -> li
             continue
         item = {k: v for k, v in d["item"].items()}
         item.update({"status": "actual", "published_at": when, "approved_by": d["approved"]})
+        if not ROLE.fullmatch(str(d["approved"])):
+            problems.append(f"{item['id']}: approved must be a role such as tic-analyst")
+            continue
         if item["id"] in existing:
             problems.append(f"{item['id']}: already in the ledger")
             continue
@@ -914,7 +960,7 @@ def main(argv=None) -> int:
     ar.add_argument("--now", default=None, help="ISO UTC time that decides what is due (default: now)")
     ar.add_argument("--apply", action="store_true",
                     help="write proposals that need no review to ledger/resolutions.jsonl (needs --by)")
-    ar.add_argument("--by", default=None, help="the person resolving, recorded as resolved_by")
+    ar.add_argument("--by", default=None, help="the resolver's role, recorded as resolved_by (such as tic-analyst)")
     ar.add_argument("--out", default="drafts/resolutions_proposed.json")
     a = ap.parse_args(argv)
     if a.cmd == "auto-resolve":

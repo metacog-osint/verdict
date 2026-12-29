@@ -41,7 +41,7 @@ class Ledger(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
-    def write_drafts(self, *items, approved="Tom Brummer"):
+    def write_drafts(self, *items, approved="tic-analyst"):
         doc = {"drafts": [{"approved": approved, "item": it} for it in items]}
         self.drafts.write_text(json.dumps(doc), encoding="utf-8")
 
@@ -54,7 +54,7 @@ class Ledger(unittest.TestCase):
         self.assertEqual(verdict.check(self.tmp), [])
         line = verdict.read_lines(self.tmp / verdict.FORECASTS)[0]
         self.assertEqual((line["status"], line["published_at"], line["approved_by"]),
-                         ("actual", "2026-11-01T12:00:00Z", "Tom Brummer"))
+                         ("actual", "2026-11-01T12:00:00Z", "tic-analyst"))
         self.assertEqual(verdict.register(self.drafts, self.tmp), [], "registered drafts are not registered twice")
         verdict.resolve("verdict:test:one", 1, "https://example.org/r", root=self.tmp, when="2026-11-06T12:00:00Z")
         verdict.resolve("verdict:test:two", 0, "https://example.org/r", root=self.tmp, when="2026-11-06T12:00:00Z")
@@ -134,6 +134,55 @@ class Ledger(unittest.TestCase):
                         encoding="utf-8")
         self.assertTrue(verdict.append_only(self.tmp, "HEAD"), "an edited line must fail")
 
+    def _committed_ledger(self):
+        run = lambda *a: subprocess.run(["git", *a], cwd=self.tmp, check=True, capture_output=True)  # noqa: E731
+        run("init", "-q", "-b", "main")
+        run("config", "user.email", "t@example.org")
+        run("config", "user.name", "t")
+        self.write_drafts({**ITEM, "reference": {"probability": 0.5, "basis": "The record (first wording) as it stands."}})
+        verdict.register(self.drafts, self.tmp, when="2026-11-01T12:00:00Z")
+        run("add", "-A")
+        run("commit", "-q", "-m", "register")
+        return self.tmp / verdict.FORECASTS
+
+    def _rewrite(self, path, old, new, listed=True):
+        """Edit line 1 of the ledger and, when listed, add its amendment row."""
+        line = path.read_text(encoding="utf-8").splitlines()[0]
+        self.assertIn(old, line)
+        line = line.replace(old, new)
+        path.write_text(line + "\n", encoding="utf-8", newline="\n")
+        if listed:
+            row = {"file": "forecasts.jsonl", "line": 1, "sha256": verdict.line_sha256(line)}
+            (self.tmp / verdict.AMENDMENTS).write_text(json.dumps(row) + "\n", encoding="utf-8")
+
+    @unittest.skipUnless(shutil.which("git"), "git not available")
+    def test_a_listed_amendment_may_reword_a_role_or_a_bracketed_note(self):
+        path = self._committed_ledger()
+        self._rewrite(path, '"approved_by":"tic-analyst"', '"approved_by":"tic-editor"', listed=False)
+        self.assertTrue(verdict.append_only(self.tmp, "HEAD"), "an unlisted change must fail")
+        self._rewrite(path, "(first wording)", "(second wording)")
+        self.assertEqual(verdict.append_only(self.tmp, "HEAD"), [])
+
+    @unittest.skipUnless(shutil.which("git"), "git not available")
+    def test_a_listed_amendment_cannot_touch_anything_else(self):
+        for old, new in (('"probability":0.6', '"probability":0.7'), ("as it stands", "as it stood"),
+                         ('"published_at":"2026-11-01T12:00:00Z"', '"published_at":"2026-11-01T12:10:00Z"'),
+                         ('"known_at":"2026', '"known_at":"2027')):
+            with self.subTest(old):
+                shutil.rmtree(self.tmp / ".git", ignore_errors=True)
+                for f in (verdict.FORECASTS, verdict.AMENDMENTS):
+                    (self.tmp / f).unlink(missing_ok=True)
+                self._rewrite(self._committed_ledger(), old, new)
+                self.assertTrue(verdict.append_only(self.tmp, "HEAD"))
+
+    def test_the_approver_is_a_role(self):
+        self.write_drafts(ITEM, approved="Someone Else")
+        with self.assertRaises(SystemExit):
+            verdict.register(self.drafts, self.tmp, when="2026-11-01T12:00:00Z")
+        root = Path(verdict.__file__).resolve().parents[1]
+        rows = verdict.read_lines(root / verdict.FORECASTS) + verdict.read_lines(root / verdict.RESOLUTIONS)
+        self.assertTrue(all(verdict.ROLE.fullmatch(r.get("approved_by") or r.get("resolved_by")) for r in rows))
+
     def test_due_lists_knowable_unresolved_forecasts(self):
         later = copy.deepcopy(ITEM)
         later.update({"id": "verdict:test:later"})
@@ -169,13 +218,13 @@ class Ledger(unittest.TestCase):
                 {"type": "Feature", "geometry": None, "properties": obs},
             ],
         }
-        r1 = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="Tom Brummer",
+        r1 = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="tic-analyst",
                                  when="2026-11-01T12:00:00Z")
         self.assertEqual(r1["ingested"], ["vis:11-iran-red-sea:2026-11-02:dust"])
         self.assertEqual(r1["registered"], ["vis:11-iran-red-sea:2026-11-02:dust"])
         self.assertEqual(verdict.check(self.tmp), [])
         # Second ingest is a no-op (deduplicated against ledger/drafts)
-        r2 = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="Tom Brummer",
+        r2 = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="tic-analyst",
                                  when="2026-11-01T13:00:00Z")
         self.assertEqual(r2["ingested"], [])
         self.assertEqual(r2["registered"], [])
@@ -214,7 +263,7 @@ class Ledger(unittest.TestCase):
         self.assertEqual(verdict.read_lines(self.tmp / verdict.RESOLUTIONS), [])
 
         # A resolution written by hand is held to the same time, on its own date and on the date of its evidence.
-        early = {"id": ids[0], "outcome": 1, "resolved_at": "2026-11-16T19:00:00Z", "note": "", "resolved_by": "T",
+        early = {"id": ids[0], "outcome": 1, "resolved_at": "2026-11-16T19:00:00Z", "note": "", "resolved_by": "tic-analyst",
                  "evidence": {"url": "https://example.org", "accessed_at": "2026-11-16T19:00:00Z"}}
         for name, line in {"resolved early": early,
                            "evidence read early": {**early, "resolved_at": "2026-11-17T06:00:00Z"}}.items():
@@ -303,7 +352,7 @@ class Ledger(unittest.TestCase):
         def append(fid, published_at, committed_at=None):
             """A ledger line written by hand, as a back-dater would, then committed at the given time."""
             it = copy.deepcopy(ITEM)
-            it.update({"id": fid, "status": "actual", "approved_by": "T", "published_at": published_at})
+            it.update({"id": fid, "status": "actual", "approved_by": "tic-analyst", "published_at": published_at})
             verdict.append_lines(self.tmp / verdict.FORECASTS, [it])
             if committed_at:
                 git("add", "-A")
@@ -491,7 +540,7 @@ class Calendar(unittest.TestCase):
         # a registered forecast whose rule names CZIB-2026-04
         (self.tmp / "ledger").mkdir()
         fc = copy.deepcopy(ITEM)
-        fc.update({"id": "verdict:t:iran", "status": "actual", "approved_by": "T"})
+        fc.update({"id": "verdict:t:iran", "status": "actual", "approved_by": "tic-analyst"})
         fc["resolution"] = {**ITEM["resolution"], "rule": "Yes if EASA shows CZIB-2026-04 active after 16 Nov",
                             "known_at": "2026-11-16T00:00:00Z", "resolve_by": "2026-11-30T23:59:00Z"}
         (self.tmp / "ledger" / "forecasts.jsonl").write_text(json.dumps(fc) + "\n", encoding="utf-8")
@@ -533,7 +582,7 @@ class Calendar(unittest.TestCase):
         """A registered forecast shaped like the ledger's EASA lines: about the 16 Nov expiry, naming the bulletin."""
         (self.tmp / "ledger").mkdir(exist_ok=True)
         fc = copy.deepcopy(ITEM)
-        fc.update({"id": "verdict:t:iran", "status": "actual", "approved_by": "T",
+        fc.update({"id": "verdict:t:iran", "status": "actual", "approved_by": "tic-analyst",
                    "valid_until": "2026-11-17T00:00:00Z"})
         fc["resolution"] = {"rule": AutoResolve.EASA_RULE, "source": "EASA", "known_at": "2026-11-16T00:00:00Z",
                             "resolve_by": "2026-11-30T23:59:00Z"}
@@ -672,7 +721,7 @@ class AutoResolve(unittest.TestCase):
     CZIB_ID = "verdict:2026-11-16:easa-iran-czib-renewed"
 
     def _register(self, *items):
-        doc = {"drafts": [{"approved": "Tom Brummer", "item": it} for it in items]}
+        doc = {"drafts": [{"approved": "tic-analyst", "item": it} for it in items]}
         self.drafts.write_text(json.dumps(doc), encoding="utf-8")
         verdict.register(self.drafts, self.tmp, when="2026-11-01T12:00:00Z")
 
@@ -708,10 +757,10 @@ class AutoResolve(unittest.TestCase):
 
     def test_easa_renewal_on_time_resolves_yes_under_the_named_resolver(self):
         self._register(self._czib_fc())
-        res = self._run(self._easa("2026-11-17T06:00:00Z"), apply=True, by="Tom Brummer")
+        res = self._run(self._easa("2026-11-17T06:00:00Z"), apply=True, by="tic-analyst")
         self.assertEqual(res["applied"], [self.CZIB_ID])
         row = verdict.read_lines(self.tmp / verdict.RESOLUTIONS)[0]
-        self.assertEqual((row["outcome"], row["resolved_by"]), (1, "Tom Brummer"))
+        self.assertEqual((row["outcome"], row["resolved_by"]), (1, "tic-analyst"))
         self.assertIn("CZIB-2026-04-R3 active", row["note"])
         self.assertEqual(verdict.check(self.tmp), [])
 
@@ -719,7 +768,7 @@ class AutoResolve(unittest.TestCase):
         self._register(self._czib_fc())
         # Due from 16 Nov, but the rule checks only after 00:00 UTC on 17 Nov; a later --now does not move the read.
         early = self._easa("2026-11-16T00:30:00Z", valid_until="2026-11-16", revised="2026-09-30")
-        res = self._run(early, now="2026-11-18T00:00:00Z", apply=True, by="Tom Brummer")
+        res = self._run(early, now="2026-11-18T00:00:00Z", apply=True, by="tic-analyst")
         self.assertEqual(res["proposed"], [])
         self.assertIn("only after 2026-11-17T00:00:00Z", res["skipped"][0]["reason"])
         self.assertEqual(verdict.read_lines(self.tmp / verdict.RESOLUTIONS), [])
@@ -730,7 +779,7 @@ class AutoResolve(unittest.TestCase):
             "check_after": "2026-11-17T00:00:00Z",
             "rule": "Yes if EASA's CZIB table shows CZIB-2026-04 active and valid beyond 16 Nov 2026."})
         self._register(fc)
-        res = self._run(self._easa("2026-11-16T00:30:00Z"), now="2026-11-18T00:00:00Z", apply=True, by="Tom Brummer")
+        res = self._run(self._easa("2026-11-16T00:30:00Z"), now="2026-11-18T00:00:00Z", apply=True, by="tic-analyst")
         self.assertEqual((res["proposed"], res["applied"]), ([], []))
         self.assertIn("only after 2026-11-17T00:00:00Z", res["skipped"][0]["reason"])
 
@@ -743,7 +792,7 @@ class AutoResolve(unittest.TestCase):
         }
         for name, change in cases.items():
             with self.subTest(name):
-                res = self._run(self._easa("2026-11-17T06:00:00Z", **change), apply=True, by="Tom Brummer")
+                res = self._run(self._easa("2026-11-17T06:00:00Z", **change), apply=True, by="tic-analyst")
                 self.assertEqual(res["proposed"][0]["outcome"], 0)
                 self.assertTrue(res["proposed"][0]["needs_review"])
                 self.assertEqual((res["held_for_review"], res["applied"]), ([self.CZIB_ID], []))
@@ -775,7 +824,7 @@ class AutoResolve(unittest.TestCase):
         self._register(vis_wind)
         gusts = [20.0] * 22 + [36.5, 38.0]
         full = {"OIKB:2026-11-02": {"url": "fixture", "hourly": {"wind_gusts_10m": gusts}}}
-        res = self._run(None, now="2026-11-08T12:00:00Z", apply=True, by="Tom Brummer", weather_archives=full)
+        res = self._run(None, now="2026-11-08T12:00:00Z", apply=True, by="tic-analyst", weather_archives=full)
         self.assertEqual(res["proposed"][0]["outcome"], 1)
         self.assertIn("METARs", res["proposed"][0]["needs_review"][0])
         self.assertEqual((res["held_for_review"], res["applied"]), (["vis:11-iran-red-sea:2026-11-02:wind"], []))
@@ -825,10 +874,10 @@ class AutoResolve(unittest.TestCase):
         ]
         feed_doc = {"type": "FeatureCollection", "contract": "tic-feed/2", "program": "blackout",
                     "features": [{"type": "Feature", "geometry": None, "properties": it} for it in items]}
-        ing = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="Tom Brummer",
+        ing = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="tic-analyst",
                                   when="2025-01-01T12:00:00Z")
         self.assertEqual(len(ing["registered"]), 3)
-        res = auto_resolve.auto_resolve(root=self.tmp, now="2026-11-22T00:00:00Z", apply=True, by="Tom Brummer",
+        res = auto_resolve.auto_resolve(root=self.tmp, now="2026-11-22T00:00:00Z", apply=True, by="tic-analyst",
                                         eaglei_data=self._eaglei_data(), fetch=False)
         by_id = {r["id"]: r for r in res["proposed"]}
         yes = by_id["blackout:us-power:ca:2025-01-08:500k"]
@@ -870,7 +919,7 @@ class AutoResolve(unittest.TestCase):
             items.append(fc)
         feed_doc = {"type": "FeatureCollection", "contract": "tic-feed/2", "program": "verdict",
                     "features": [{"type": "Feature", "geometry": None, "properties": it} for it in items]}
-        ing = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="Tom Brummer",
+        ing = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="tic-analyst",
                                   when="2026-11-12T03:00:00Z")
         self.assertEqual(len(ing["registered"]), 3)
 
@@ -893,7 +942,7 @@ class AutoResolve(unittest.TestCase):
         # Not due before the rule's check time.
         early = auto_resolve.auto_resolve(root=self.tmp, now="2026-11-15T12:00:00Z", ooni_data=data, fetch=False)
         self.assertEqual(early["proposed"], [])
-        res = auto_resolve.auto_resolve(root=self.tmp, now="2026-11-16T06:00:00Z", apply=True, by="Tom Brummer",
+        res = auto_resolve.auto_resolve(root=self.tmp, now="2026-11-16T06:00:00Z", apply=True, by="tic-analyst",
                                         ooni_data=data, fetch=False)
         by_id = {r["id"]: r for r in res["proposed"]}
         self.assertEqual({k: v["outcome"] for k, v in by_id.items()},
@@ -941,12 +990,12 @@ class AutoResolve(unittest.TestCase):
             "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [43.33, 12.58]},
                           "properties": wake_fc}],
         }
-        ing = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="Tom Brummer",
+        ing = verdict.ingest_feed(self.tmp, feed_doc, draft_path=self.drafts, approved="tic-analyst",
                                   when="2026-11-01T12:00:00Z")
         self.assertEqual(ing["registered"], ["wake:chokepoint6:2026-11-08:depressed"])
 
         pw_fixtures = {"chokepoint6:2026-11-08": {"n_total": 29.4, "url": "https://portwatch.imf.org/"}}
-        res = auto_resolve.auto_resolve(root=self.tmp, now="2026-11-09T12:00:00Z", apply=True, by="Tom Brummer",
+        res = auto_resolve.auto_resolve(root=self.tmp, now="2026-11-09T12:00:00Z", apply=True, by="tic-analyst",
                                         portwatch_data=pw_fixtures, fetch=False)
         self.assertEqual(res["applied"], ["wake:chokepoint6:2026-11-08:depressed"])
         resolved_rows = {r["id"]: r for r in verdict.read_lines(self.tmp / verdict.RESOLUTIONS)}
@@ -981,7 +1030,7 @@ class Retention(unittest.TestCase):
         (self.tmp / "drafts").mkdir()
         (self.tmp / "calendar").mkdir()
         self.drafts = self.tmp / "drafts" / "test.json"
-        self.drafts.write_text(json.dumps({"drafts": [{"approved": "Tom Brummer", "item": ITEM}]}), encoding="utf-8")
+        self.drafts.write_text(json.dumps({"drafts": [{"approved": "tic-analyst", "item": ITEM}]}), encoding="utf-8")
         verdict.register(self.drafts, self.tmp, when="2026-11-01T12:00:00Z")
         self.fid = ITEM["id"]
         self.ev_path = self.tmp / "ledger" / "evidence" / "verdict_test_one.json"
@@ -1055,12 +1104,12 @@ class Retention(unittest.TestCase):
         fc.update({"id": AutoResolve.CZIB_ID, "valid_until": "2026-11-17T00:00:00Z",
                    "resolution": {"rule": AutoResolve.EASA_RULE, "source": "EASA", "known_at": "2026-11-16T00:00:00Z",
                                   "resolve_by": "2026-11-30T23:59:00Z"}})
-        self.drafts.write_text(json.dumps({"drafts": [{"approved": "Tom Brummer", "item": fc}]}), encoding="utf-8")
+        self.drafts.write_text(json.dumps({"drafts": [{"approved": "tic-analyst", "item": fc}]}), encoding="utf-8")
         verdict.register(self.drafts, self.tmp, when="2026-11-01T12:00:00Z")
         easa = AutoResolve._easa("2026-11-17T06:00:00Z")
         easa["body_sha256"], easa["body_bytes"] = "ef" * 32, 1234
         res = auto_resolve.auto_resolve(root=self.tmp, now="2026-11-17T12:00:00Z", easa=easa, fetch=False,
-                                        apply=True, by="Tom Brummer")
+                                        apply=True, by="tic-analyst")
         self.assertEqual(res["applied"], [AutoResolve.CZIB_ID])
         p = self.tmp / "ledger" / "evidence" / "verdict_2026-11-16_easa-iran-czib-renewed.json"
         saved = json.loads(p.read_text(encoding="utf-8"))
@@ -1109,7 +1158,7 @@ class Retention(unittest.TestCase):
     def test_an_event_a_forecast_is_linked_to_is_still_kept_and_not_recorded_as_dropped(self):
         (self.tmp / "ledger").mkdir(exist_ok=True)
         fc = copy.deepcopy(ITEM)
-        fc.update({"id": "verdict:t:iran", "status": "actual", "approved_by": "T"})
+        fc.update({"id": "verdict:t:iran", "status": "actual", "approved_by": "tic-analyst"})
         fc["resolution"] = {"rule": AutoResolve.EASA_RULE, "source": "EASA", "known_at": "2026-12-30T00:00:00Z",
                             "resolve_by": "2026-12-31T23:59:00Z"}
         (self.tmp / "ledger" / "forecasts.jsonl").write_text(json.dumps(fc) + "\n", encoding="utf-8")
