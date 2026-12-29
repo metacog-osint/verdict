@@ -171,8 +171,8 @@ class ContentSecurityPolicy(unittest.TestCase):
                 hashes = "".join(f" 'sha256-{base64.b64encode(hashlib.sha256(s.encode()).digest()).decode()}'"
                                  for s in inline)
                 self.assertEqual(policy["default-src"], "'none'")
-                self.assertEqual(policy["script-src"], "'self'" + hashes)
-                self.assertEqual(policy["connect-src"], "'self' https://cop.theintelligence.company")
+                self.assertEqual(policy["script-src"], "'self'" + hashes + " https://static.cloudflareinsights.com")
+                self.assertEqual(policy["connect-src"], "'self' https://cop.theintelligence.company https://cloudflareinsights.com")
                 self.assertEqual(policy["base-uri"], "'self'" if "createElement(\"base\")" in text else "'none'")
                 self.assertEqual(policy["form-action"], "'none'")
 
