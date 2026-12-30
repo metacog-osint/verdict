@@ -165,7 +165,7 @@ def forecast_problems(item: dict, regs: dict) -> list[str]:
     if item.get("status") != "actual":
         errs.append("verdict: a registered forecast has status 'actual'")
     if not item.get("approved_by"):
-        errs.append("verdict: approved_by missing (who set the final probability)")
+        errs.append("verdict: approved_by missing (the role that approved the final probability)")
     res = item.get("resolution") or {}
     known = res.get("known_at")
     if not known:
@@ -186,6 +186,13 @@ def forecast_problems(item: dict, regs: dict) -> list[str]:
         too_late = False  # a resolve_by that is not a time is the contract's error to report
     if too_late:
         errs.append(f"verdict: check_after {ca} is later than resolve_by, so the rule could never be checked in time")
+    if "suggested" in item:
+        sug = item["suggested"]
+        p = sug.get("probability") if isinstance(sug, dict) else None
+        if isinstance(p, bool) or not isinstance(p, (int, float)) or not 0 <= p <= 1:
+            errs.append("verdict: suggested.probability must be a number from 0 to 1")
+        elif sug.get("by") != "ai":
+            errs.append("verdict: suggested.by must be 'ai' (the number an AI system proposed before approval)")
     if "reference" in item:
         ref = item["reference"]
         p = ref.get("probability") if isinstance(ref, dict) else None

@@ -69,7 +69,7 @@ def build() -> dict[str, str | bytes]:
             "id": f["id"], "title": f["title"], "summary": f.get("summary"),
             "probability": f["probability"], "likelihood": likelihood.label(f["probability"]),
             "confidence": f.get("confidence"), "raise_by": (f.get("confidence_basis") or {}).get("raise_by", []),
-            "published_at": f["published_at"], "approved_by": f.get("approved_by"),
+            "published_at": f["published_at"], "approved_by": f.get("approved_by"), "suggested": f.get("suggested"),
             "event_date": event_date.get(f["id"], (resolution.get("known_at") or "")[:10] or None),
             "known_at": resolution.get("known_at"), "check_after": verdict.check_after(f),
             "resolve_by": resolution.get("resolve_by"),
