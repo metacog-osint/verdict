@@ -1958,6 +1958,7 @@
     "lines": 6045,
     "sha256": "69879492dd484c62863d0ae0e2e0d089c70ab21b775ba285798e9e787fed1dad"
    }
-  }
+  },
+  "method": "verdict-vis/1"
  }
 }
