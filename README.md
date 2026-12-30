@@ -1,7 +1,13 @@
 # Verdict
 
-**The Intelligence Company's forecast record: every forecast registered here is logged before it can be known, then
-scored, misses left in.** Scorecard: https://metacog-osint.github.io/verdict/
+**Verdict is The Intelligence Company's public forecast record: every forecast registered here is logged before its
+outcome can be known, with the rule that will settle it. When it resolves it is scored, and the misses stay in.**
+Scorecard: https://verdict.theintelligence.company/
+
+![Each forecast in the ledger with the probability given and whether the event happened](docs/forecasts.png)
+
+On every push, CI checks that each ledger line is valid, that no earlier forecast was edited or removed, and that each
+forecast was committed before its outcome could be known.
 
 Verdict keeps a public, append-only ledger of probability forecasts, each with the rule that will settle it written
 at the moment it is made. Git's commit history is the timestamp lock: a forecast in `ledger/forecasts.jsonl` was
@@ -14,7 +20,7 @@ removed.
 |---|---|
 | `ledger/forecasts.jsonl` | One forecast per line, in feed contract v2 (`tic-feed/2`): the question, the probability and its ICD 203 term, confidence kept separate, the alternatives, the resolution rule and source, when the outcome becomes knowable (`resolution.known_at`), the earliest time the rule allows a check where it sets one (`resolution.check_after`), and the role that set the number (`approved_by`). From 15 Nov 2026 a forecast may also carry a `reference`: the probability a plain rule (a base rate, a market, no change) gave the question at registration, and where it came from. |
 | `ledger/resolutions.jsonl` | One line per resolved forecast: the outcome (1 or 0), when, and the evidence link. A forecast whose registered `void_if` condition was met gets a void line instead (`"void": true`, no outcome, the reason and the evidence link); it is shown as void and never scored. |
-| `ledger/evidence/<id>.json` | Written with each resolution (`resolve`, `auto-resolve --apply`): the evidence rows read, the source URL, the fetch time (UTC) and the SHA-256 of the fetched body. The body itself is kept only when `resolve --fetch --store-body` is used on a body of 64 KB or less. Create-only, never rewritten. `resolve` picks up what `auto-resolve` left in the git-ignored `drafts/resolutions_proposed.json`, so that file needs no committing. |
+| `ledger/evidence/<id>.json` | Written with each resolution made since 19 Nov 2026 UTC (`resolve`, `auto-resolve --apply`). The eight resolutions before that date have only the evidence link on their line, and so does a void, including the one of 7 Dec 2026. The file holds the evidence rows read, the source URL, the fetch time (UTC) and the SHA-256 of the fetched body. The body itself is kept only when `resolve --fetch --store-body` is used on a body of 64 KB or less. Create-only, never rewritten. `resolve` picks up what `auto-resolve` left in the git-ignored `drafts/resolutions_proposed.json`, so that file needs no committing. |
 | `ledger/clusters.jsonl` | Forecasts that one decision settles together (EASA renewing its Middle East bulletins at once, say), declared before any of them could be known. A cluster counts once in the scores. Append-only, held to its commit like a forecast line. |
 | `ledger/amendments.jsonl` | Registered lines whose role field (`approved_by`, `resolved_by`) or a note in brackets was reworded: the file, line, fields and the SHA-256 of the line as it now stands. CI refuses a change to any other part of a registered line. Append-only. |
 | `ledger/direction-log.jsonl` | COP's locked Monday direction words and the numbers for the week after, copied from COP's `direction-log` branch. Hash-chained and append-only. Scored apart from the forecasts (`tools/direction_record.py`); a direction word is not a forecast and carries no probability. |

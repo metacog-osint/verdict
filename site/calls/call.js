@@ -3,6 +3,7 @@
 (function () {
   "use strict";
   var T = window.TicTime;
+  var S = window.VerdictState;  // ../state.js
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -30,7 +31,10 @@
     var line = pct(f.probability) + ", " + f.likelihood + ". Confidence: " + f.confidence + ".";
     if (f.reference && typeof f.reference.probability === "number") line += " Reference: " + pct(f.reference.probability) + ".";
     box.appendChild(el("p", "call-q-num", line));
-    var state = f.status === "open" ? "Open. Knowable from " + T.format(f.known_at) + "." : "Resolved: " + f.outcome + ".";
+    var settled = S.outcome(f);
+    var state = settled ? "Result: " + settled + "."
+      : S.awaiting(f, new Date().toISOString().slice(0, 10)) ? "Awaiting a result. The event date has passed."
+      : "Open. Knowable from " + T.format(f.known_at) + ".";
     box.appendChild(el("p", "muted small", state));
     var rule = el("details");
     rule.appendChild(el("summary", "", "The rule that settles it"));

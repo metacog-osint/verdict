@@ -188,6 +188,11 @@
    "resolved": 104511
   }
  ],
+ "comparisons": {
+  "made": 2,
+  "agreed": 2,
+  "last": "2026-11-27T13:20:34Z"
+ },
  "latest": {
   "first_day": "2026-11-19",
   "last_day": "2026-12-29",

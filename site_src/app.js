@@ -4,6 +4,7 @@
   "use strict";
   var SVGNS = "http://www.w3.org/2000/svg";
   var T = window.TicTime;
+  var S = window.VerdictState;  // state.js
 
   function h(tag, attrs, kids) {
     var e = document.createElement(tag);
@@ -41,18 +42,23 @@
   }
   function hideTip() { tip.hidden = true; }
 
+  function utcToday() { return new Date().toISOString().slice(0, 10); }
+
   function tiles(rows, scores) {
-    var open = rows.filter(function (r) { return r.status === "open"; });
-    var all = (scores.by_program || {}).all;
-    var next = open.map(function (r) { return r.event_date; }).filter(Boolean).sort()[0];
     var box = document.getElementById("tiles");
-    box.replaceChildren(
-      tile(rows.length, "forecasts registered"),
-      tile(open.length, "open"),
-      tile(scores.resolved || 0, "resolved"),
-      tile(all ? all.brier.toFixed(3) : "—", all ? "Brier score (0 is perfect)" : "Brier score: after the first resolutions"),
-      tile(next ? day(next) : "—", "next event decided"));
-    function tile(n, l) { return h("div", { "class": "tile" }, [h("div", { "class": "n" }, [n]), h("div", { "class": "l" }, [l])]); }
+    box.replaceChildren.apply(box, S.tiles(rows, scores, utcToday(), day).map(function (t) {
+      return h("div", { "class": "tile" }, [h("div", { "class": "n" }, [t.n]), h("div", { "class": "l" }, [t.label])]);
+    }));
+  }
+
+  /* A table that may be wider than its box. The box scrolls sideways, takes the keyboard, and says so while it does. */
+  var fits = window.ResizeObserver ? new ResizeObserver(function (es) {
+    es.forEach(function (e) { e.target.classList.toggle("scrolls", e.target.scrollWidth > e.target.clientWidth + 1); });
+  }) : null;
+  function scroller(table, label) {
+    var box = h("div", { "class": "table-scroll", tabindex: "0", role: "region", "aria-label": label }, [table]);
+    if (fits) fits.observe(box);
+    return box;
   }
 
   function board(rows) {
@@ -75,7 +81,8 @@
       var row = h("div", { "class": "board-row", role: "listitem", tabindex: "0" }, [
         h("div", { "class": "board-q" }, [r.title]),
         h("div", { "class": "track" }, [svg]),
-        h("div", { "class": "board-when" }, [r.status === "resolved" ? (r.outcome ? "✓ happened" : "✗ did not") : r.status === "void" ? "void" : day(r.event_date)])]);
+        h("div", { "class": "board-when" }, [r.status === "resolved" ? (r.outcome ? "✓ happened" : "✗ did not") : r.status === "void" ? "void"
+          : S.awaiting(r, utcToday()) ? "awaiting result" : day(r.event_date)])]);
       // the dot is drawn in an overlay so it stays round however wide the track is
       var track = row.querySelector(".track");
       var dot = s("svg", { "class": "dot", width: 14, height: 26, "aria-hidden": "true",
@@ -151,9 +158,9 @@
         h("td", null, [skillCell(x.skill_vs_base_rate, x.skill_vs_base_rate == null && x.skill_withheld)]),
         h("td", null, [skillCell(x.skill_vs_reference, x.skill_vs_reference == null && x.reference_withheld)])]));
     });
-    sc.replaceChildren.apply(sc, [h("table", { "class": "scores-table" }, [
+    sc.replaceChildren.apply(sc, [scroller(h("table", { "class": "scores-table" }, [
       h("thead", null, [h("tr", null, [h("th", null, ["Program"]), h("th", null, ["Resolved"]), h("th", null, ["Brier"]),
-        h("th", null, ["Skill vs base rate"]), h("th", null, ["Skill vs reference"])])]), tb])].concat(why.map(function (t) {
+        h("th", null, ["Skill vs base rate"]), h("th", null, ["Skill vs reference"])])]), tb]), "Scores by program")].concat(why.map(function (t) {
       return h("p", { "class": "scores-note" }, [t]);
     })));
   }
@@ -192,7 +199,7 @@
   function list(rows) {
     var box = document.getElementById("list");
     box.replaceChildren.apply(box, rows.map(function (r) {
-      var status = r.status === "resolved" ? (r.outcome ? "✓ happened" : "✗ did not happen") : r.status === "void" ? "void, not scored" : r.status;
+      var status = r.status === "resolved" ? (r.outcome ? "✓ happened" : "✗ did not happen") : S.awaiting(r, utcToday()) ? "open, awaiting result" : S.outcome(r) || r.status;
       var dl = h("dl", null, [
         h("dt", null, ["Bottom line"]), h("dd", null, [r.summary || "—"]),
         h("dt", null, ["Settles on"]), h("dd", null, [r.rule || "—"]),
@@ -250,7 +257,7 @@
       var x = rule.words[w], r = x.reference;
       if (x.skill_withheld && x.scored > 0 && why.indexOf(x.skill_withheld) < 0) why.push(x.skill_withheld);
       tb.append(h("tr", null, [h("th", { scope: "row" }, [x.label]), h("td", null, [num(x.scored)]), h("td", null, [num(x.held)]),
-        h("td", { title: r.basis }, [r.share == null ? "—" : pct(r.share) + " of " + r.n]),
+        h("td", { title: r.basis }, [r.share == null ? "—" : pct(r.share) + " (" + r.n + " place-weeks)"]),
         h("td", null, [num(x.faded)]), h("td", null, [num(x.reversed)]),
         h("td", null, [x.skill != null ? x.skill.toFixed(2) : x.scored > 0 ? "held" : "—"])]));
       if (x.scored > 0) {
@@ -261,7 +268,7 @@
     });
     var table = h("table", { "class": "scores-table" }, [h("thead", null, [h("tr", null, ["Word", "Scored", "Held", "No word",
       "Faded", "Reversed", "Skill"].map(function (t) { return h("th", { scope: "col" }, [t]); }))]), tb]);
-    box.replaceChildren.apply(box, [h("div", { "class": "table-scroll" }, [table])].concat(notes.concat(why).map(function (t) {
+    box.replaceChildren.apply(box, [scroller(table, "Direction words")].concat(notes.concat(why).map(function (t) {
       return h("p", { "class": "scores-note" }, [t]);
     })));
   }
@@ -289,7 +296,7 @@
       if (l.id === "cop-direction" && l.segments.length) {
         var v = l.segments.reduce(function (a, g) { return a + (g.void || 0); }, 0);
         notes.push("Direction words: confirmed means the word held the next week, unconfirmed means it faded or reversed" +
-          (v ? ", and " + v + " void because too few days were read" : "") + ". They are checked against the same layers' " +
+          (v ? ", and " + v + " void because a layer that had moved could not be compared the next week" : "") + ". They are checked against the same layers' " +
           "later numbers, not an outside source. Places sharing one press series count once when scored.");
       }
       if (l.replay) notes.push(l.name + ". " + l.replay.text);
@@ -305,7 +312,7 @@
     notes = ["Waiting: the lane's time for a second source to report has not ended. Not checked yet: it has ended and nobody " +
       "has looked, so the item is not counted as unconfirmed. A method change starts a new row, and rows are never added together.",
       d.counts_only + " " + d.independent_rule].concat(notes);
-    box.replaceChildren.apply(box, [h("div", { "class": "table-scroll" }, [table])].concat(notes.map(function (t) {
+    box.replaceChildren.apply(box, [scroller(table, "Lane records")].concat(notes.map(function (t) {
       return h("p", { "class": "scores-note" }, [t]);
     })));
   }
@@ -320,18 +327,20 @@
     var x = v.latest;
     if (!x) { box.replaceChildren(h("p", { "class": "empty" }, ["Vis's forecasts have not been scored yet."])); return; }
     function n(k) { return Number(k).toLocaleString("en-GB"); }
-    function f3(k) { return k == null ? "—" : k.toFixed(3); }
+    /* Figures are shown to the places the data holds (Brier 4, skill 3), so none is rounded twice. */
+    function f4(k) { return k == null ? "—" : k.toFixed(4); }
+    function pc(k, places) { return (k * 100).toFixed(places) + "%"; }
     function thr(c) { return c.threshold == null ? "—" : VIS_DIR[c.hazard] + n(c.threshold) + VIS_UNITS[c.hazard]; }
     function name(c) { return (v.hazards[c.hazard] || c.hazard) + ", " + (c.level === "red" ? "Red" : "Amber"); }
-    function skill(c) { return c.readable ? (c.skill == null ? "—" : c.skill.toFixed(2)) : c.n ? "too few to read" : "—"; }
+    function skill(c) { return c.readable ? (c.skill == null ? "—" : c.skill.toFixed(3)) : c.n ? "too few to read" : "—"; }
     function row(c, first) {
       return h("tr", null, [h("th", { scope: "row" }, [first]), h("td", null, [thr(c)]), h("td", null, [n(c.n)]),
         h("td", null, [n(c.events) + (c.events ? " at " + c.points_with_events + (c.points_with_events === 1 ? " point" : " points") : "")]),
-        h("td", null, [f3(c.brier)]), h("td", null, [c.base_rate == null ? "—" : pct(c.base_rate)]), h("td", null, [skill(c)])]);
+        h("td", null, [f4(c.brier)]), h("td", null, [c.base_rate == null ? "—" : pc(c.base_rate, 2)]), h("td", null, [skill(c)])]);
     }
-    function table(head, rows) {
-      return h("div", { "class": "table-scroll" }, [h("table", { "class": "scores-table" }, [h("thead", null, [h("tr", null,
-        head.map(function (t) { return h("th", { scope: "col" }, [t]); }))]), h("tbody", null, rows)])]);
+    function table(head, rows, label) {
+      return scroller(h("table", { "class": "scores-table" }, [h("thead", null, [h("tr", null,
+        head.map(function (t) { return h("th", { scope: "col" }, [t]); }))]), h("tbody", null, rows)]), label);
     }
     var head = ["Hazard", "Threshold", "Forecasts", "Events", "Brier", "Base rate", "Skill"];
     var all = x.cells.filter(function (c) { return c.lead_days === "all"; });
@@ -339,25 +348,37 @@
       return row(c, name(c) + ", day " + c.lead_days); });
     var rel = x.cells.filter(function (c) { return c.reliability && c.events > 0; }).map(function (c) {
       return h("p", { "class": "scores-note" }, [name(c) + (c.lead_days === "all" ? ", all lead days: " : ", day " + c.lead_days + ": ") +
-        c.reliability.map(function (b) { return b.band + ", " + n(b.n) + " forecasts, mean " + pct(b.mean_p) + ", observed " +
-          pct(b.observed); }).join("; ") + "."]);
+        c.reliability.map(function (b) { return b.band + ", " + n(b.n) + " forecasts, mean " + pc(b.mean_p, 1) + ", observed " +
+          pc(b.observed, 1); }).join("; ") + "."]);
     });
     var none = x.stations_without_reports || [];
     var pub = x.vis_published || {};
-    var agree = !pub.read ? "Vis's own figures could not be read at this sync, so they were not compared."
-      : pub.same_store === false ? "Vis's own figures were built from a different copy of the stores, so they were not compared."
+    var made = v.comparisons || { made: 0, last: null };
+    var agree = !pub.read ? "Vis's own figures could not be read at this scoring, so they were not compared."
+      : pub.same_store === false ? (pub.counted_by === "hazard"
+        ? "Vis's own figures covered a different number of forecasts for these hazards at this scoring, so they were not compared."
+        : "Vis's own figures were not compared at this scoring. The check set Verdict's total beside a Vis total that also counts its low ceiling and thunderstorm trials.")
       : pub.agrees ? "Verdict's figures match Vis's own, published " + when(pub.generated_at) + "."
       : "Verdict's figures differ from Vis's own: " + pub.differences.join("; ") + ".";
+    agree += " The two have been compared at " + made.made + " of " + v.syncs + " scorings" +
+      (made.last ? ", most recently on " + day(made.last) : "") + ".";
+    var fog = all.filter(function (c) { return c.hazard === "vis" && c.level === "red" && c.skill != null; })[0];
+    var FOG_NOTE = "https://github.com/metacog-osint/vis/blob/main/research/visibility-fog.md";
+    var plain = !fog ? null : h("p", null, ["For visibility below " + n(fog.threshold) + " m, Vis's skill is " + fog.skill.toFixed(3) + ". " +
+      (fog.skill < 0 ? "A skill below zero means these forecasts scored worse than always forecasting the usual rate. " : "A skill above zero means these forecasts scored better than always forecasting the usual rate. ") +
+      "Vis's own checks found in December 2026 that its visibility forecasts miss fog and smog, and Verdict scored them again with separate code. ",
+      link(FOG_NOTE, "Vis's note on why"), "."]);
     box.replaceChildren(
       h("p", null, ["Days " + day(x.first_day) + " to " + day(x.last_day) + " (UTC): " + n(x.resolved) + " of " + n(x.counted) +
         " forecasts resolved, one per model run. " + none.length + " of " + x.stations + " stations sent no reports" +
         (none.length ? " (" + none.join(", ") + "); their forecasts stay unresolved and are never filled in" : "") +
         ". Scored " + when(v.as_of) + "."]),
-      table(head, all.map(function (c) { return row(c, name(c)); })),
+      plain || "",
+      table(head, all.map(function (c) { return row(c, name(c)); }), "Vis scores by hazard"),
       h("p", { "class": "scores-note" }, ["Brier: 0 is perfect. Skill: against always forecasting the sample's own frequency " +
         "(above 0 is better, below 0 worse). A row is read only with " + v.readable_when + ", so one station cannot decide it."]),
       h("p", { "class": "scores-note" }, [agree]),
-      h("details", null, [h("summary", null, ["By lead day"]), table(head, leadRows)]),
+      h("details", null, [h("summary", null, ["By lead day"]), table(head, leadRows, "Vis scores by lead day")]),
       h("details", null, [h("summary", null, ["Reliability, rows with events"])].concat(rel.length ? rel :
         [h("p", { "class": "scores-note" }, ["No event has been observed yet."])])),
       h("details", null, [h("summary", null, ["Why forecasts are unresolved"]), h("ul", null, x.unresolved_by_reason.map(function (u) {
@@ -374,7 +395,7 @@
     timeline(data.c);
     list(data.f.forecasts);
     var asof = document.getElementById("asof");
-    asof.setAttribute("datetime", data.f.as_of);
+    asof.setAttribute("datetime", data.f.ledger_updated || data.f.as_of);
     var read = document.getElementById("read");
     if (read) read.setAttribute("datetime", new Date().toISOString());
     T.renderAll(document);

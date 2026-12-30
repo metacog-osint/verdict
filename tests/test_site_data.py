@@ -77,6 +77,10 @@ class CommittedData(unittest.TestCase):
     def test_forecasts_hold_one_row_per_ledger_line(self):
         doc = self.docs["forecasts.json"]
         self.assertTrue(is_time(doc["as_of"]))
+        # a calendar event added later than the last ledger line does not make the ledger newer
+        newest = max([f["published_at"] for f in self.ledger] + [r["resolved_at"] for r in self.resolutions.values()] +
+                     [c["declared_at"] for c in verdict.read_lines(ROOT / verdict.CLUSTERS)])
+        self.assertEqual(doc["ledger_updated"], newest)
         rows = doc["forecasts"]
         self.assertEqual(sorted(r["id"] for r in rows), sorted(f["id"] for f in self.ledger))
         self.assertEqual(len({r["id"] for r in rows}), len(rows))

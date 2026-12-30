@@ -693,9 +693,18 @@ class Site(unittest.TestCase):
         self.assertIn("Earliest check", built["app.js"])
         self.assertIn("r.check_after", built["app.js"])
 
+    def test_the_preview_card_on_every_page_is_the_one_served(self):
+        # A site that has read the card keeps it until its address changes, so ?v= is the picture's own hash.
+        import hashlib
+        import re
+        want = hashlib.sha256((ROOT / "site_src" / "og-card.png").read_bytes()).hexdigest()[:10]
+        for page in sorted((ROOT / "site_src").rglob("*.html")):
+            for v in re.findall(r"og-card\.png\?v=(\w+)", page.read_text(encoding="utf-8")):
+                self.assertEqual(v, want, page.name)
+
     def test_the_claim_is_limited_to_forecasts_registered_here(self):
         # No program's own forecasts are taken into the ledger yet, so nothing may say every forecast is logged.
-        for rel in ("site_src/index.html", "README.md", "doctrine/method.md"):
+        for rel in ("site_src/index.html", "README.md", "doctrine/method.md", "tools/pictures.html"):
             with self.subTest(rel):
                 text = " ".join((ROOT / rel).read_text(encoding="utf-8").split()).lower()
                 self.assertIn("every forecast registered here", text)
