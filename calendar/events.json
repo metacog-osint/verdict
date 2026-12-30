@@ -1811,6 +1811,78 @@
       "added": "2026-12-29"
     },
     {
+      "id": "2026-12-29-faaprn-kicz-a0060-26-removed",
+      "date": "2026-12-29",
+      "title": "Cuba: FAA withdrew KICZ NOTAM A0060/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0060-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-30"
+    },
+    {
+      "id": "2026-12-29-faaprn-kicz-a0061-26-new",
+      "date": "2026-12-29",
+      "title": "Cuba: FAA listed KICZ NOTAM A0061/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0061-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-30"
+    },
+    {
+      "id": "2026-12-29-faaprn-kicz-a0061-26-removed",
+      "date": "2026-12-29",
+      "title": "Cuba: FAA withdrew KICZ NOTAM A0061/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0061-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-30"
+    },
+    {
+      "id": "2026-12-29-faaprn-kicz-a0062-26-new",
+      "date": "2026-12-29",
+      "title": "Cuba: FAA listed KICZ NOTAM A0062/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0062-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-30"
+    },
+    {
       "id": "2026-12-29-state-cu-level",
       "date": "2026-12-29",
       "title": "Cuba: US travel advisory raised from level 2 to 3",
@@ -1827,6 +1899,24 @@
       "origin": "cordon",
       "occurred": true,
       "added": "2026-12-29"
+    },
+    {
+      "id": "2026-12-30-japan-cu-level",
+      "date": "2026-12-30",
+      "title": "Cuba: Japan's danger level raised from \"Level 1: Exercise caution\" to \"Level 3: Do not travel (travel warning)\"",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "Ministry of Foreign Affairs of Japan (外務省)",
+        "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T109.html",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CU",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-30"
     },
     {
       "id": "2026-12-31-aussom-authorization-expires",
@@ -2231,6 +2321,20 @@
       "verified": false,
       "note": "Announced by Treasury and China's commerce ministry; no single legal instrument sets the date.",
       "added": "2026-10-31"
+    },
+    {
+      "id": "2027-01-15-fr-2026-26454",
+      "date": "2027-01-15",
+      "title": "BIS: Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives, Extension of Comment Period (date named in the rule)",
+      "kind": "rule_date",
+      "countries": [],
+      "source": {
+        "publisher": "US Federal Register (BIS)",
+        "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26454/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
+      },
+      "ref": "2026-26454",
+      "origin": "headwind",
+      "added": "2026-12-30"
     },
     {
       "id": "2027-01-19-fr-2026-23529",

@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "contract": "tic-feed/2",
  "program": "verdict",
- "generated_at": "2026-12-29T05:31:01Z",
+ "generated_at": "2026-12-30T00:00:00Z",
  "licence": "Verdict (code GNU AGPL-3.0); each event's source as cited",
  "attribution": "Verdict event calendar, The Intelligence Company",
  "language_key": "https://github.com/metacog-osint/tic-doctrine/blob/main/docs/language-key.md",
@@ -24,7 +24,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2024-11-03T00:00:00Z",
     "countries": [
      "MD"
@@ -78,7 +78,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2024-11-05T00:00:00Z",
     "countries": [
      "US"
@@ -132,7 +132,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2024-11-05T00:00:00Z",
     "countries": [
      "US"
@@ -186,7 +186,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2024-11-16T00:00:00Z",
     "countries": [
      "GA"
@@ -240,7 +240,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2024-11-17T00:00:00Z",
     "countries": [
      "SN"
@@ -294,7 +294,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2024-11-24T00:00:00Z",
     "countries": [
      "RO"
@@ -348,7 +348,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2024-12-01T00:00:00Z",
     "countries": [
      "RO"
@@ -402,7 +402,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2024-12-29T00:00:00Z",
     "countries": [
      "TD"
@@ -456,7 +456,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-02-23T00:00:00Z",
     "countries": [
      "DE"
@@ -510,7 +510,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-04-12T00:00:00Z",
     "countries": [
      "GA"
@@ -564,7 +564,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-05-03T00:00:00Z",
     "countries": [
      "AU"
@@ -618,7 +618,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-05-04T00:00:00Z",
     "countries": [
      "RO"
@@ -672,7 +672,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-05-18T00:00:00Z",
     "countries": [
      "PL"
@@ -726,7 +726,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-05-18T00:00:00Z",
     "countries": [
      "RO"
@@ -780,7 +780,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-06-01T00:00:00Z",
     "countries": [
      "PL"
@@ -834,7 +834,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-06-08T00:00:00Z",
     "countries": [
      "IT"
@@ -888,7 +888,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-08-23T00:00:00Z",
     "countries": [
      "TW"
@@ -942,7 +942,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-09-27T00:00:00Z",
     "countries": [
      "GA"
@@ -996,7 +996,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-09-28T00:00:00Z",
     "countries": [
      "MD"
@@ -1050,7 +1050,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-10-11T00:00:00Z",
     "countries": [
      "GA"
@@ -1104,7 +1104,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-10-12T00:00:00Z",
     "countries": [
      "CM"
@@ -1158,7 +1158,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-10-25T00:00:00Z",
     "countries": [
      "CI"
@@ -1212,7 +1212,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-10-29T00:00:00Z",
     "countries": [
      "NL"
@@ -1266,7 +1266,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-11-11T00:00:00Z",
     "countries": [
      "IQ"
@@ -1320,7 +1320,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2025-12-27T00:00:00Z",
     "countries": [
      "CI"
@@ -1374,7 +1374,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-03-08T00:00:00Z",
     "countries": [
      "CO"
@@ -1428,7 +1428,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-03-22T00:00:00Z",
     "countries": [
      "IT"
@@ -1482,7 +1482,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-04-12T00:00:00Z",
     "countries": [
      "HU"
@@ -1536,7 +1536,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-04-19T00:00:00Z",
     "countries": [
      "BG"
@@ -1590,7 +1590,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-05-30T00:00:00Z",
     "countries": [
      "MT"
@@ -1644,7 +1644,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-05-31T00:00:00Z",
     "countries": [
      "CO"
@@ -1698,7 +1698,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-06-07T00:00:00Z",
     "countries": [
      "AM"
@@ -1752,7 +1752,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-06-21T00:00:00Z",
     "countries": [
      "CO"
@@ -1806,7 +1806,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-09-20T00:00:00Z",
     "countries": [
      "RU"
@@ -1860,7 +1860,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-10-03T00:00:00Z",
     "countries": [
      "LV"
@@ -1914,7 +1914,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-10-04T00:00:00Z",
     "countries": [
      "BA"
@@ -1968,7 +1968,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-10-04T00:00:00Z",
     "countries": [
      "BA"
@@ -2022,7 +2022,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-10-25T00:00:00Z",
     "countries": [
      "BG"
@@ -2076,7 +2076,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-10-26T00:00:00Z",
     "countries": [
      "JP"
@@ -2130,7 +2130,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-10-27T00:00:00Z",
     "countries": [
      "IL"
@@ -2184,7 +2184,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-01T00:00:00Z",
     "countries": [
      "BG"
@@ -2238,7 +2238,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-03T00:00:00Z",
     "countries": [
      "CN"
@@ -2292,7 +2292,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-03T00:00:00Z",
     "countries": [
      "NP"
@@ -2346,7 +2346,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-03T00:00:00Z",
     "countries": [
      "US"
@@ -2400,7 +2400,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-06T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -2454,7 +2454,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-10T00:00:00Z",
     "countries": [
      "US",
@@ -2511,7 +2511,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-12T00:00:00Z",
     "countries": [
      "MX"
@@ -2565,7 +2565,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "IR"
@@ -2621,7 +2621,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "IQ"
@@ -2677,7 +2677,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "LB"
@@ -2733,7 +2733,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "BH",
@@ -2793,7 +2793,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "JO"
@@ -2849,7 +2849,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "SA"
@@ -2905,7 +2905,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-17T00:00:00Z",
     "countries": [
      "PA"
@@ -2959,7 +2959,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-18T00:00:00Z",
     "countries": [
      "CN"
@@ -3013,7 +3013,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-19T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-18T00:00:00Z",
     "countries": [
      "YE"
@@ -3067,7 +3067,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-19T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-18T00:00:00Z",
     "countries": [
      "SN"
@@ -3121,7 +3121,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-23T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-23T00:00:00Z",
     "countries": [
      "CN"
@@ -3175,7 +3175,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-24T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-23T00:00:00Z",
     "countries": [
      "SA"
@@ -3229,7 +3229,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-24T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-24T00:00:00Z",
     "countries": [
      "CN"
@@ -3283,7 +3283,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-25T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-25T00:00:00Z",
     "countries": [
      "HN"
@@ -3337,7 +3337,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-25T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-25T00:00:00Z",
     "countries": [
      "SS"
@@ -3391,7 +3391,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-26T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-27T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -3443,7 +3443,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-28T00:00:00Z",
     "countries": [
      "TW"
@@ -3497,7 +3497,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-11-29T00:00:00Z",
     "countries": [
      "ES"
@@ -3551,7 +3551,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-02T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-01T00:00:00Z",
     "countries": [
      "OM"
@@ -3605,7 +3605,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-02T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-01T00:00:00Z",
     "countries": [
      "OM"
@@ -3659,7 +3659,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-01T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-01T00:00:00Z",
     "countries": [
      "SA"
@@ -3713,7 +3713,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-03T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-02T00:00:00Z",
     "countries": [
      "VE"
@@ -3767,7 +3767,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-03T00:00:00Z",
     "countries": [
      "MX"
@@ -3821,7 +3821,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-05T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-04T00:00:00Z",
     "countries": [
      "ID"
@@ -3875,7 +3875,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-04T00:00:00Z",
     "countries": [
      "CA",
@@ -3930,7 +3930,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-04T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -3982,7 +3982,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-08T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-07T00:00:00Z",
     "countries": [
      "CN"
@@ -4036,7 +4036,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-08T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-07T00:00:00Z",
     "countries": [
      "NP"
@@ -4090,7 +4090,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-07T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-07T00:00:00Z",
     "countries": [
      "OM"
@@ -4144,7 +4144,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-09T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-08T00:00:00Z",
     "countries": [
      "MX"
@@ -4198,7 +4198,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-09T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-08T00:00:00Z",
     "countries": [
      "CU"
@@ -4252,7 +4252,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-08T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-08T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -4304,7 +4304,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-10T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-09T00:00:00Z",
     "countries": [
      "CO"
@@ -4358,7 +4358,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-10T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-09T00:00:00Z",
     "countries": [
      "MX"
@@ -4412,7 +4412,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-09T00:00:00Z",
     "countries": [
      "US"
@@ -4466,7 +4466,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-11T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-11T00:00:00Z",
     "countries": [
      "BB"
@@ -4520,7 +4520,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-14T00:00:00Z",
     "countries": [
      "TD"
@@ -4574,7 +4574,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-14T00:00:00Z",
     "countries": [
      "NC"
@@ -4628,7 +4628,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-15T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -4680,7 +4680,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-15T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -4732,7 +4732,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-15T00:00:00Z",
     "countries": [
      "LY"
@@ -4786,7 +4786,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-15T00:00:00Z",
     "countries": [
      "MU"
@@ -4840,7 +4840,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-17T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-16T00:00:00Z",
     "countries": [
      "IN"
@@ -4894,7 +4894,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-17T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-16T00:00:00Z",
     "countries": [
      "JO"
@@ -4948,7 +4948,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-17T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -5000,7 +5000,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-19T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-18T00:00:00Z",
     "countries": [
      "CO"
@@ -5054,7 +5054,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-18T00:00:00Z",
     "countries": [
      "DZ"
@@ -5108,7 +5108,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-18T00:00:00Z",
     "countries": [
      "TT"
@@ -5162,7 +5162,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-06T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-20T00:00:00Z",
     "countries": [
      "CD"
@@ -5216,7 +5216,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-25T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-24T00:00:00Z",
     "countries": [
      "MM"
@@ -5270,7 +5270,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "KE"
@@ -5324,7 +5324,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-28T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5378,7 +5378,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5432,7 +5432,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5486,7 +5486,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-28T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5540,7 +5540,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5582,6 +5582,222 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-29-faaprn-kicz-a0060-26-removed",
+    "program": "verdict",
+    "title": "On 2026-12-29: Cuba: FAA withdrew KICZ NOTAM A0060/26 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-30T00:00:00Z",
+    "published_at": "2026-12-30T00:00:00Z",
+    "valid_until": "2026-12-29T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2026-12-29-faaprn-kicz-a0060-26-removed",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2026-12-30T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-29",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0060-26"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-29-faaprn-kicz-a0061-26-new",
+    "program": "verdict",
+    "title": "On 2026-12-29: Cuba: FAA listed KICZ NOTAM A0061/26 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-30T00:00:00Z",
+    "published_at": "2026-12-30T00:00:00Z",
+    "valid_until": "2026-12-29T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2026-12-29-faaprn-kicz-a0061-26-new",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2026-12-30T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-29",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0061-26"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-29-faaprn-kicz-a0061-26-removed",
+    "program": "verdict",
+    "title": "On 2026-12-29: Cuba: FAA withdrew KICZ NOTAM A0061/26 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-30T00:00:00Z",
+    "published_at": "2026-12-30T00:00:00Z",
+    "valid_until": "2026-12-29T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2026-12-29-faaprn-kicz-a0061-26-removed",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2026-12-30T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-29",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0061-26"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-29-faaprn-kicz-a0062-26-new",
+    "program": "verdict",
+    "title": "On 2026-12-29: Cuba: FAA listed KICZ NOTAM A0062/26 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-30T00:00:00Z",
+    "published_at": "2026-12-30T00:00:00Z",
+    "valid_until": "2026-12-29T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2026-12-29-faaprn-kicz-a0062-26-new",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2026-12-30T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-29",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0062-26"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2026-12-29-state-cu-level",
     "program": "verdict",
     "title": "On 2026-12-29: Cuba: US travel advisory raised from level 2 to 3",
@@ -5594,7 +5810,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-29T00:00:00Z",
     "countries": [
      "CU"
@@ -5636,6 +5852,60 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2026-12-30-japan-cu-level",
+    "program": "verdict",
+    "title": "On 2026-12-30: Cuba: Japan's danger level raised from \"Level 1: Exercise caution\" to \"Level 3: Do not travel (travel warning)\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-30T00:00:00Z",
+    "published_at": "2026-12-30T00:00:00Z",
+    "valid_until": "2026-12-30T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T109.html"
+    },
+    "sources": [
+     {
+      "id": "2026-12-30-japan-cu-level",
+      "publisher": "Ministry of Foreign Affairs of Japan (外務省)",
+      "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T109.html",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2026-12-30T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2026-12-30",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CU"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2026-12-31-aussom-authorization-expires",
     "program": "verdict",
     "title": "Scheduled 2026-12-31: UN Security Council: AUSSOM authorization expires (resolution 2809)",
@@ -5648,7 +5918,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-06T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2026-12-31T00:00:00Z",
     "countries": [
      "SO"
@@ -5702,7 +5972,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-01T00:00:00Z",
     "countries": [
      "CL",
@@ -5766,7 +6036,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-28T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-04T00:00:00Z",
     "countries": [
      "CU"
@@ -5820,7 +6090,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "MY"
@@ -5874,7 +6144,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -5926,7 +6196,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "ID"
@@ -5980,7 +6250,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "VN"
@@ -6034,7 +6304,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "SG"
@@ -6088,7 +6358,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "CH"
@@ -6142,7 +6412,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "BD"
@@ -6196,7 +6466,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "CN"
@@ -6250,7 +6520,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "IN"
@@ -6304,7 +6574,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "JP"
@@ -6358,7 +6628,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "TH"
@@ -6412,7 +6682,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -6464,7 +6734,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "TW"
@@ -6518,7 +6788,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "KH"
@@ -6572,7 +6842,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-23T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -6624,7 +6894,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-06T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -6676,7 +6946,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-08T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -6728,7 +6998,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-09T00:00:00Z",
     "countries": [
      "CN"
@@ -6782,7 +7052,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-09T00:00:00Z",
     "countries": [
      "CN"
@@ -6836,7 +7106,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-09T00:00:00Z",
     "countries": [
      "US",
@@ -6891,7 +7161,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-10T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -6943,7 +7213,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-10T00:00:00Z",
     "countries": [
      "US",
@@ -6986,6 +7256,58 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-15-fr-2026-26454",
+    "program": "verdict",
+    "title": "Scheduled 2027-01-15: BIS: Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives, Extension of Comment Period (date named in the rule)",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2026-12-30T00:00:00Z",
+    "published_at": "2026-12-30T00:00:00Z",
+    "valid_until": "2027-01-15T00:00:00Z",
+    "countries": [],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26454/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
+    },
+    "sources": [
+     {
+      "id": "2027-01-15-fr-2026-26454",
+      "publisher": "US Federal Register (BIS)",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26454/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+      "licence": "public",
+      "descriptor": "BIS: Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives, Extension of Comment Period (date named in the rule)",
+      "accessed_at": "2026-12-30T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "rule_date",
+     "date": "2027-01-15",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": false,
+     "origin": "headwind",
+     "ref": "2026-26454"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2027-01-19-fr-2026-23529",
     "program": "verdict",
     "title": "Scheduled 2027-01-19: BIS: Addressing Remote Access to Advanced Semiconductors (comments close)",
@@ -6998,7 +7320,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-20T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-19T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7050,7 +7372,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-23T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-21T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7102,7 +7424,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-27T00:00:00Z",
     "countries": [
      "US"
@@ -7156,7 +7478,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-08T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-27T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7208,7 +7530,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "LY"
@@ -7262,7 +7584,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "AF"
@@ -7316,7 +7638,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "PK"
@@ -7370,7 +7692,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "UA"
@@ -7424,7 +7746,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "SD"
@@ -7478,7 +7800,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "RU"
@@ -7532,7 +7854,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "IR"
@@ -7586,7 +7908,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "IQ"
@@ -7640,7 +7962,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "LB"
@@ -7694,7 +8016,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "BH",
@@ -7752,7 +8074,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "JO"
@@ -7806,7 +8128,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "SA"
@@ -7860,7 +8182,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-02-04T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7912,7 +8234,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-02-04T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7964,7 +8286,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-02-07T00:00:00Z",
     "countries": [
      "CM"
@@ -8018,7 +8340,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-02-16T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8070,7 +8392,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-22T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-02-19T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8122,7 +8444,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-03-05T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8174,7 +8496,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-03-17T00:00:00Z",
     "countries": [
      "US"
@@ -8228,7 +8550,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-03-18T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8280,7 +8602,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-04-02T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8332,7 +8654,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-04-18T00:00:00Z",
     "countries": [
      "FR"
@@ -8386,7 +8708,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-04-26T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8438,7 +8760,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-04-28T00:00:00Z",
     "countries": [
      "US"
@@ -8492,7 +8814,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-04-29T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8544,7 +8866,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-04-30T00:00:00Z",
     "countries": [
      "ML"
@@ -8598,7 +8920,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-04-30T00:00:00Z",
     "countries": [
      "SY"
@@ -8652,7 +8974,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-04-30T00:00:00Z",
     "countries": [
      "SO"
@@ -8706,7 +9028,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-04-30T00:00:00Z",
     "countries": [
      "YE"
@@ -8760,7 +9082,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-05-02T00:00:00Z",
     "countries": [
      "FR"
@@ -8814,7 +9136,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-05-07T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8866,7 +9188,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-22T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-06-01T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8918,7 +9240,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-06T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-06-04T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8970,7 +9292,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-11T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-06-09T00:00:00Z",
     "countries": [
      "US"
@@ -9024,7 +9346,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-12T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-06-10T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -9076,7 +9398,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-07T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-08-15T00:00:00Z",
     "countries": [
      "LY"
@@ -9130,7 +9452,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-09-11T00:00:00Z",
     "countries": [
      "PS"
@@ -9184,7 +9506,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-29T05:31:01Z",
+    "published_at": "2026-12-30T00:00:00Z",
     "valid_until": "2027-09-11T00:00:00Z",
     "countries": [
      "PS"
