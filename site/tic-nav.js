@@ -1,10 +1,10 @@
-/*! tic-nav.js v2.5.2 · The Intelligence Company house bar: a link home and a Programs menu · canonical copy:
+/*! tic-nav.js v2.8 · The Intelligence Company house bar: a link home and a Programs menu · canonical copy:
  *  the hub's site/shared/tic-nav.js (copy into each site with tic-nav.css; keep the version line).
  *  SPDX-License-Identifier: MIT. Copyright (c) 2026 The Intelligence Company. MIT in every repository it is
  *  copied into, whatever that repository's own licence.
  *
- *  1 Nov 2026: every program site needs a link back to the home page, and a dropdown of all programs, each
- *  labelled with its primary layer or topic, with a fuller description on mouse-over.
+ *  Gives every program site a link back to the home page and a menu of all the programs, each labelled with its
+ *  primary layer or topic, with a fuller description on mouse-over.
  *
  *  Classic script, no dependencies, CSP-safe (DOM calls only: no inline styles, no HTML strings). Load it at the end
  *  of <body> or with `defer`. It puts the bar first in <body> (after the page's skip link, if <body> opens with one),
@@ -14,13 +14,11 @@
  *  this is site navigation. Keep PROGRAMS in step with the hub's oe/oe.js and product list.
  *    TicNav.mount(el?)   mounts the bar (done automatically once)
  *    TicNav.programs     the list below
- *  On the hub itself (v1.11, 14 Nov 2026: the Programs menu on theintelligence.company too), load it with
- *  data-home="here": the home link becomes plain text, since the reader is already home.
+ *  On the hub itself (since v1.11), load it with data-home="here": the home link becomes plain text, since the
+ *  reader is already home.
  *
- *  v1.12 (14 Nov 2026: "each page's header should freeze as the page scrolls down… If the user chooses to
- *  minimize the header bar, we should have a button for that, too, on the header"): the bar is fixed to the top of
- *  the window, with an empty spacer after it holding its place in the page, so it stays put whether it is first in
- *  <body> or inside #tic-nav. A button at its right end minimizes it to a small tab (the Programs button and a
+ *  v1.12 (14 Nov 2026): the bar is fixed to the top of the window, with an empty spacer after it holding its place
+ *  in the page, so it stays put whether it is first in <body> or inside #tic-nav. A button at its right end minimizes it to a small tab (the Programs button and a
  *  button to bring the bar back); the choice is kept like the time settings, in a cookie for the whole
  *  theintelligence.company domain (else localStorage), so it follows the visitor from site to site.
  *  While mounted, <html> has the class tic-house-on (and tic-house-minimized when minimized), and tic-nav.css sets
@@ -29,6 +27,13 @@
  *    TicNav.minimized()      true when the bar is minimized
  *    TicNav.minimize(bool)   minimizes (true) or restores (false) it, and remembers the choice
  *  v1.13 (15 Nov 2026): Wake (shipping through maritime chokepoints, beta) in the Programs menu.
+ *
+ *  v2.8 (30 Dec 2026): the lines for Verdict, Watchfloor, Undertow, Orbit, Launch and Wake say what each one publishes
+ *  today. Watchfloor's topic reads "conflict news".
+ *
+ *  v2.7 (30 Dec 2026): Vigil shows as Beta. The hub defines Live and Beta at /methods/#live-and-beta.
+ *
+ *  v2.6 (28 Dec 2026): the Programs menu lists only the programs whose findings COP shows. The Tools heading leaves.
  *
  *  v2.5.2 (7 Dec 2026): a health state is read only if FRESH has it as its own key ("constructor" no longer passes),
  *  and a health file whose programs is not a list is ignored.
@@ -49,7 +54,7 @@
  *  v2.3.1 (25 Nov 2026): Verdict's menu entry links to its own address, verdict.theintelligence.company (the old
  *  github.io address redirects there).
  *
- *  v2.3 (24 Nov 2026: the Programs menu lists only the suite): PropertyCast and the Title 10 Field Guide leave
+ *  v2.3 (24 Nov 2026): PropertyCast and the Title 10 Field Guide leave
  *  the menu and "Other projects" goes; the hub groups its other work by category (Veterans, Experimental).
  *  data-menu="off" mounts the bar with its home link and no Programs menu, for pages on the domain that are not
  *  suite programs (PropertyCast, Title 10, Listening Post).
@@ -59,7 +64,7 @@
  *
  *  v2.1 (15 Nov 2026): Relief (humanitarian appeals and disease outbreaks, live) in the Programs menu, Human layer.
  *
- *  v2.0 (15 Nov 2026, from the suite design review): the menu groups programs by their home layer, in the hub
+ *  v2.0 (15 Nov 2026): the menu groups programs by their home layer, in the hub
  *  drawing's order (COP first as every layer, then Systems down to Land and maritime, then other tools); each item
  *  shows its topic under its layer's heading. COP's text says what COP is: every layer on one map, so places where
  *  more than one layer reports stand out (15 Nov 2026). The panel ends with "See it on COP", which opens COP
@@ -87,12 +92,12 @@
       long: "The common operational picture: every layer's findings on one map, so a place or topic that turns up in more than one layer stands out. Outages are already read against hazards, notices and press attention in the same country; convergence scoring, checked by Verdict, is in development." },
     { id: "verdict", name: "Verdict", href: "https://verdict.theintelligence.company/", status: "beta", group: "layers", layer: "all",
       label: "Every layer · forecast ledger",
-      short: "Every forecast logged before its outcome, then scored; misses stay in.",
-      long: "Logs every forecast and warning with the rule that will settle it, syncs the event calendar, and scores calibration in public." },
+      short: "Each forecast in the ledger is logged before its outcome, then scored, and misses stay in.",
+      long: "Logs each forecast registered there with the rule that will settle it, syncs the event calendar, and scores calibration in public." },
     { id: "watchfloor", name: "Watchfloor", href: "https://watchfloor.theintelligence.company", status: "beta", group: "layers", layer: "systems",
-      label: "Systems · conflict warning",
-      short: "A daily warning picture for each watched conflict zone and topic.",
-      long: "A daily warning picture for the conflict zones and strategic topics on its watch list, built from the world's news against each zone's own usual level, and split by source group." },
+      label: "Systems · conflict news",
+      short: "A daily picture of news coverage for each watched conflict zone and topic.",
+      long: "A daily picture of news coverage for the conflict zones and strategic topics on its watch list, read against each zone's own usual level and split by source group." },
     { id: "headwind", name: "Headwind", href: "https://headwind.theintelligence.company", status: "beta", group: "layers", layer: "systems",
       label: "Systems · economic stress",
       short: "Currencies, energy and food prices against their own normal range, and sanctions-list changes.",
@@ -104,12 +109,12 @@
     { id: "undertow", name: "Undertow", href: "https://undertow.theintelligence.company", status: "beta", group: "layers", layer: "human",
       label: "Human · influence operations",
       short: "Covert influence operations that platforms and governments have taken down, at the level of the operation.",
-      long: "Covert influence operations as the platforms and governments that disrupted them report them: Meta's takedown networks, Google's influence-operations bulletins, OpenAI's threat reports, TikTok's reports under the EU Code of Conduct, and the EEAS's named operations. Each gives the origin the publisher assessed, the targets, and the DISARM techniques described, with a STIX 2.1 export. Operations only: no account handles, links or names of individuals." },
+      long: "Covert influence operations as the platforms and governments that disrupted them report them: Meta's takedown networks, Google's influence-operations bulletins, OpenAI's and Anthropic's threat reports, TikTok's reports under the EU Code of Conduct, and the EEAS's named operations. Each gives the origin the publisher assessed, the targets, and the DISARM techniques described, with a STIX 2.1 export. Operations only: no account handles, links or names of individuals." },
     { id: "relief", name: "Relief", href: "https://relief.theintelligence.company", status: "beta", group: "layers", layer: "human",
       label: "Human · humanitarian response",
       short: "Where the Red Cross and Red Crescent are asking for help, and where WHO is reporting outbreaks.",
       long: "Where the Red Cross and Red Crescent are asking for help, and where WHO is reporting outbreaks: IFRC GO appeals and WHO Disease Outbreak News, as they publish them. Measurements only. Updated every six hours." },
-    { id: "vigil", name: "Vigil", href: "https://vigil.theintelligence.company", status: "live", group: "layers", layer: "cyber",
+    { id: "vigil", name: "Vigil", href: "https://vigil.theintelligence.company", status: "beta", group: "layers", layer: "cyber",
       label: "Cyberspace · threat intelligence",
       short: "Ransomware, exploited vulnerabilities and threat indicators.",
       long: "Cyber threat intelligence that records why it believes things: ransomware groups and their leak-site claims, exploited vulnerabilities and advisories, and threat indicators, with the history and every judgment call kept." },
@@ -124,11 +129,11 @@
     { id: "orbit", name: "Orbit", href: "https://orbit.theintelligence.company", status: "beta", group: "layers", layer: "space",
       label: "Space · orbital activity",
       short: "What is in Earth orbit and what changed: objects new to orbit, reentries, satellite catalog changes and the GEO belt.",
-      long: "What is in Earth orbit and what changed, from public catalogs: objects new to orbit in the last 7 and 30 days with each launch's payloads, reentries, changes to the satellite catalog between Orbit's own readings, orbit changes in a watch list of satellites, and the GEO belt, with objects in orbit counted by owner. Each launch links to its record on Launch, which holds the schedule. From Jonathan McDowell's GCAT (CC BY 4.0) and Space-Track. Measurements and reports only; Orbit adds no judgment. Updated every six hours." },
+      long: "What is in Earth orbit and what changed, from public catalogs: objects new to orbit in the last 7 and 30 days with each launch's payloads, reentries, changes to the satellite catalog between Orbit's own readings, orbit changes in a watch list of satellites, and the GEO belt, with objects in orbit counted by owner. Each launch links to its record on Launch, which holds the schedule. From Jonathan McDowell's GCAT (CC BY 4.0) and Space-Track. Orbit gives what was measured or reported, flags behaviour by published rules, and does not say why a satellite moved. Updated every six hours." },
     { id: "launch", name: "Launch", href: "https://launch.theintelligence.company", status: "beta", group: "layers", layer: "space",
       label: "Space · launches and closures",
       short: "Scheduled launches and their closure areas: what is announced now, which launches coincide, and each pad's history.",
-      long: "Launches and the closure areas around them: launches scheduled from The Space Devs' Launch Library 2, the FAA's space-operations flight restrictions in force, scheduled launches that coincide with an announced closure area in time, in time and place, or as a launch since dated, a searchable history of launches since 2012 and closures since 2023 with each notice's own text, and where each pad's closures fall. Each orbital launch links to its objects on Orbit. Observations only; Launch makes no forecasts. Worldwide NOTAMs wait on FAA access." },
+      long: "Launches and the closure areas around them: launches scheduled from The Space Devs' Launch Library 2, the FAA's space-operations flight restrictions in force, scheduled launches that coincide with an announced closure area in time, in time and place, or as a launch since dated, a searchable history of launches since 2012 with the closure notices that sources list for them, and where each pad's closures fall. Each orbital launch links to its objects on Orbit. Observations, and Launch's own scored calls on them. A call is a forecast and is never an alert. Worldwide NOTAMs come from the FAA's NOTAM service, read through Cordon." },
     { id: "cordon", name: "Cordon", href: "https://cordon.theintelligence.company", status: "beta", group: "layers", layer: "air",
       label: "Air · hazard notices",
       short: "Where authorities warn people away.",
@@ -144,16 +149,12 @@
     { id: "wake", name: "Wake", href: "https://wake.theintelligence.company", status: "beta", group: "layers", layer: "land",
       label: "Land and maritime · shipping chokepoints",
       short: "Ships crossing the world's maritime chokepoints, week by week, against their own normal.",
-      long: "Vessel transits through 28 maritime chokepoints, from Hormuz and Bab el-Mandeb to Malacca and Panama: IMF PortWatch's daily counts by ship type, as weekly means compared with the 90 days before and the same weeks a year earlier. Updated by hand once a week. Measurements only." },
-    { id: "deaddrop", name: "Dead Drop", href: "https://deaddrop.theintelligence.company", status: "beta", group: "tools",
-      label: "Tools · analyst toolbox",
-      short: "Standalone analyst tools that run in the browser, each showing its method and reference.",
-      long: "A toolbox of 44 standalone analyst tools that run in the browser: orbits and space, launch, RF and comms, geography and maps, images and files, time, and reference. Each tool shows its method and its reference, and each is backed by an offline test." }
+      long: "Vessel transits through 28 maritime chokepoints, from Hormuz and Bab el-Mandeb to Malacca and Panama: IMF PortWatch's daily counts by ship type, as weekly means compared with the 90 days before and the same weeks a year earlier. The PortWatch counts are read by hand, and each gives the week it covers. Every six hours Wake also reads ships' AIS signals for gaps near Baltic cables and pipelines. Measurements only." }
   ];
   var STATUS = { live: "Live", beta: "Beta", invite: "Invite only" };
-  // v2.0: one heading per layer, in the hub drawing's order (oe/oe.js LAYERS), then the tools outside the drawing.
+  // v2.0: one heading per layer, in the hub drawing's order (oe/oe.js LAYERS).
   var GROUPS = [["all", "Every layer"], ["systems", "Systems"], ["human", "Human"], ["cyber", "Cyberspace"],
-    ["ems", "Spectrum"], ["space", "Space"], ["air", "Air"], ["land", "Land and maritime"], ["tools", "Tools"]];
+    ["ems", "Spectrum"], ["space", "Space"], ["air", "Air"], ["land", "Land and maritime"]];
   // COP's health states, in words (COP's own legend calls a stale program "no current data").
   var FRESH = { fresh: "On time", late: "Running late", stale: "No current data" };
 
@@ -430,7 +431,7 @@
   }
 
   window.TicNav = {
-    version: "2.5.2", programs: PROGRAMS.slice(), mount: mount,
+    version: "2.8", programs: PROGRAMS.slice(), mount: mount,
     minimized: function () { return document.documentElement.classList.contains("tic-house-minimized"); },
     minimize: function (min) { if (setMini) setMini(min !== false, true); }
   };
