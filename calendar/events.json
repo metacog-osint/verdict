@@ -1901,6 +1901,42 @@
       "added": "2026-12-29"
     },
     {
+      "id": "2026-12-30-faaprn-kicz-a0062-26-removed",
+      "date": "2026-12-30",
+      "title": "Cuba: FAA withdrew KICZ NOTAM A0062/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0062-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-31"
+    },
+    {
+      "id": "2026-12-30-faaprn-kicz-a0064-26-new",
+      "date": "2026-12-30",
+      "title": "Cuba: FAA listed KICZ NOTAM A0064/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0064-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2026-12-31"
+    },
+    {
       "id": "2026-12-30-japan-cu-level",
       "date": "2026-12-30",
       "title": "Cuba: Japan's danger level raised from \"Level 1: Exercise caution\" to \"Level 3: Do not travel (travel warning)\"",
