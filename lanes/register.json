@@ -1,7 +1,7 @@
 {
  "schema": "tic-lane-register/1",
  "source": "https://cop.theintelligence.company/data/lanes.json",
- "as_of": "2027-01-01T12:24:10Z",
+ "as_of": "2027-01-01T20:23:53Z",
  "lanes": [
   {
    "id": "blackout-outage-triage",
@@ -27,7 +27,7 @@
      "tension context": 0.0321,
      "open": 0.9588
     },
-    "as_of": "2027-01-01T12:21:44Z"
+    "as_of": "2027-01-01T20:21:40Z"
    }
   },
   {
