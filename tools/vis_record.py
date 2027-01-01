@@ -23,6 +23,7 @@ import subprocess
 import sys
 import urllib.error
 import urllib.request
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -33,7 +34,7 @@ from tic_doctrine import likelihood  # noqa: E402
 
 LOG = Path("ledger") / "vis-skill.jsonl"
 SCHEMA = "tic-vis-skill/1"
-METHOD = "verdict-vis/1"
+METHOD = "verdict-vis/2"  # 2: readable rows also carry `station_days`; every figure of 1 is worked out as before
 GENESIS = "0" * 64
 UA = "Verdict/1.0 (The Intelligence Company)"
 STORE_BASE = "https://raw.githubusercontent.com/metacog-osint/vis/main/history/verify/"
@@ -147,6 +148,39 @@ def _r(x, n=4):
     return None if x is None else round(x, n)
 
 
+def _skill(rows: list[dict], weights: list[float] | None = None) -> float | None:
+    """Brier skill against the sample's own frequency, with a weight for each row."""
+    w = weights or [1.0] * len(rows)
+    total = sum(w)
+    if not total:
+        return None
+    base = sum(wi * r["outcome"] for wi, r in zip(w, rows)) / total
+    brier = sum(wi * (r["p"] - r["outcome"]) ** 2 for wi, r in zip(w, rows)) / total
+    return 1 - brier / (base * (1 - base)) if 0 < base < 1 else None
+
+
+def station_days(rows: list[dict]) -> dict:
+    """The same rows counted by station and day, since one foggy day at one station meets many forecasts.
+
+    skill: each station-day weighs once, however many forecasts were made for it. skill_range: the lowest and highest
+    skill (each forecast weighing once) with one station left out in turn. skill_vs_station_rate: against always
+    forecasting each station's own frequency in this sample, which Vis also publishes.
+    """
+    station = [r.get("icao") or r["zone"] for r in rows]
+    keys = [(s, r["day"]) for s, r in zip(station, rows)]
+    held = Counter(keys)
+    hit = {k for k, r in zip(keys, rows) if r["outcome"]}
+    without = [_skill([r for r, s in zip(rows, station) if s != out]) for out in sorted(set(station))]
+    without = [x for x in without if x is not None]
+    seen, met = Counter(station), Counter(s for s, r in zip(station, rows) if r["outcome"])
+    own = sum((met[s] / seen[s] - r["outcome"]) ** 2 for s, r in zip(station, rows))
+    miss = sum((r["p"] - r["outcome"]) ** 2 for r in rows)
+    return {"n": len(held), "events": len(hit), "stations_with_events": len({s for s, _ in hit}),
+            "skill": _r(_skill(rows, [1 / held[k] for k in keys]), 3),
+            "skill_range": [_r(min(without), 3), _r(max(without), 3)] if without else None,
+            "skill_vs_station_rate": _r(1 - miss / own, 3) if own else None}
+
+
 def cell(rows: list[dict]) -> dict:
     n = len(rows)
     ev = sum(r["outcome"] for r in rows)
@@ -166,6 +200,7 @@ def cell(rows: list[dict]) -> dict:
     return {"n": n, "events": ev, "points": len({r["zone"] for r in rows}), "points_with_events": pts_ev,
             "brier": _r(brier), "base_rate": _r(base),
             "skill": _r(1 - brier / clim, 3) if readable and clim else None, "readable": readable,
+            **({"station_days": station_days(rows)} if readable else {}),
             "reliability": [{"band": t, "n": bands[t][0], "mean_p": _r(bands[t][1] / bands[t][0], 3),
                              "observed": _r(bands[t][2] / bands[t][0], 3)} for t in order if t in bands]}
 
@@ -320,7 +355,7 @@ def record(root: Path = ROOT) -> dict:
     if not last:
         return base | {"latest": None}
     keep = ("first_day", "last_day", "counted", "resolved", "unresolved", "unresolved_by_reason", "stations",
-            "stations_without_reports", "cells", "vis_published", "stores")
+            "stations_without_reports", "cells", "vis_published", "stores", "method")
     return base | {"latest": {k: last[k] for k in keep}}
 
 

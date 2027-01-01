@@ -351,6 +351,21 @@
         c.reliability.map(function (b) { return b.band + ", " + n(b.n) + " forecasts, mean " + pc(b.mean_p, 1) + ", observed " +
           pc(b.observed, 1); }).join("; ") + "."]);
     });
+    /* The readable rows again, by station and day (method verdict-vis/2; older lines do not carry it). */
+    var byDay = all.filter(function (c) { return c.station_days; });
+    function sk(k) { return k == null ? "—" : k.toFixed(3); }
+    var dayTable = byDay.length ? [
+      table(["Hazard", "Station-days", "With the event", "Skill, each station-day once", "Skill with one station left out", "Skill against each station's own rate"],
+        byDay.map(function (c) {
+          var d = c.station_days;
+          return h("tr", null, [h("th", { scope: "row" }, [name(c)]), h("td", null, [n(d.n)]),
+            h("td", null, [n(d.events) + " at " + d.stations_with_events + (d.stations_with_events === 1 ? " station" : " stations")]),
+            h("td", null, [sk(d.skill)]), h("td", null, [d.skill_range ? sk(d.skill_range[0]) + " to " + sk(d.skill_range[1]) : "—"]),
+            h("td", null, [sk(d.skill_vs_station_rate)])]);
+        }), "Vis scores by station and day"),
+      h("p", { "class": "scores-note" }, ["Many forecasts are made for the same station and day, so one foggy day counts many times in the first table. " +
+        "This table counts each station-day once, then gives the lowest and highest skill when one station is left out. " +
+        "The last column compares the forecasts with always forecasting each station's own rate."])] : [];
     var none = x.stations_without_reports || [];
     var pub = x.vis_published || {};
     var made = v.comparisons || { made: 0, last: null };
@@ -368,7 +383,7 @@
       (fog.skill < 0 ? "A skill below zero means these forecasts scored worse than always forecasting the usual rate. " : "A skill above zero means these forecasts scored better than always forecasting the usual rate. ") +
       "Vis's own checks found in December 2026 that its visibility forecasts miss fog and smog, and Verdict scored them again with separate code. ",
       link(FOG_NOTE, "Vis's note on why"), "."]);
-    box.replaceChildren(
+    box.replaceChildren.apply(box, [
       h("p", null, ["Days " + day(x.first_day) + " to " + day(x.last_day) + " (UTC): " + n(x.resolved) + " of " + n(x.counted) +
         " forecasts resolved, one per model run. " + none.length + " of " + x.stations + " stations sent no reports" +
         (none.length ? " (" + none.join(", ") + "); their forecasts stay unresolved and are never filled in" : "") +
@@ -376,13 +391,13 @@
       plain || "",
       table(head, all.map(function (c) { return row(c, name(c)); }), "Vis scores by hazard"),
       h("p", { "class": "scores-note" }, ["Brier: 0 is perfect. Skill: against always forecasting the sample's own frequency " +
-        "(above 0 is better, below 0 worse). A row is read only with " + v.readable_when + ", so one station cannot decide it."]),
+        "(above 0 is better, below 0 worse). A row is read only with " + v.readable_when + ", so one station cannot decide it."])].concat(dayTable, [
       h("p", { "class": "scores-note" }, [agree]),
       h("details", null, [h("summary", null, ["By lead day"]), table(head, leadRows, "Vis scores by lead day")]),
       h("details", null, [h("summary", null, ["Reliability, rows with events"])].concat(rel.length ? rel :
         [h("p", { "class": "scores-note" }, ["No event has been observed yet."])])),
       h("details", null, [h("summary", null, ["Why forecasts are unresolved"]), h("ul", null, x.unresolved_by_reason.map(function (u) {
-        return h("li", null, [(v.hazards[u.hazard] || u.hazard) + ": " + u.why + ", " + n(u.n)]); }))]));
+        return h("li", null, [(v.hazards[u.hazard] || u.hazard) + ": " + u.why + ", " + n(u.n)]); }))])]));
   }
 
   function render(data) {
