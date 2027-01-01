@@ -21,6 +21,9 @@ jobs:
           python tests/test_ledger_integrity.py
           python tests/test_calendar_sync.py
           python tests/test_site_data.py
+          python tests/test_page_state.py
+          python tests/test_time_years.py
+          python tests/test_page_counter.py
       - name: Ledger valid, linted, and append-only since the previous commit
         env:
           BASE: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || github.event.before }}

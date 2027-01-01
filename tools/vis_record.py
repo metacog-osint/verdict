@@ -201,6 +201,20 @@ def score(pairs: list[dict], observed: list[dict]) -> dict:
             "cells": cells}
 
 
+def _counted(published: dict) -> tuple[int | None, str]:
+    """How many of the forecasts Vis counted are for the hazards Verdict scores, and how that was worked out.
+
+    Vis's own total (forecasts_counted) also holds hazards Verdict does not score, such as its low ceiling and
+    thunderstorm trials, so the two totals cannot be compared. The scored and unresolved rows give a count by hazard.
+    """
+    if "unresolved_by_reason" not in published:
+        return published.get("forecasts_counted"), "total"
+    done = sum(c.get("n") or 0 for c in published.get("scores", [])
+               if c["hazard"] in SCORED and str(c["lead_days"]) == "all")
+    left = sum(u.get("n") or 0 for u in published["unresolved_by_reason"] if u.get("hazard") in SCORED)
+    return done + left, "hazard"
+
+
 def compare(mine: dict, published: dict | None) -> dict:
     """Verdict's figures against Vis's own verification.json: counts and Brier per hazard, level and lead day."""
     if not published:
@@ -218,8 +232,9 @@ def compare(mine: dict, published: dict | None) -> dict:
                          f"here, {t.get('n')} and {t.get('events')} in Vis's")
         elif c["brier"] is not None and t.get("brier") is not None and abs(c["brier"] - t["brier"]) > BRIER_TOLERANCE:
             diffs.append(f"{c['hazard']} {c['level']} lead {c['lead_days']}: Brier {c['brier']} here, {t['brier']} in Vis's")
-    same_store = published.get("forecasts_counted") == mine["counted"]
-    return {"read": True, "generated_at": published.get("generated_at"), "same_store": same_store,
+    counted, by = _counted(published)
+    same_store = counted == mine["counted"]
+    return {"read": True, "generated_at": published.get("generated_at"), "same_store": same_store, "counted_by": by,
             "agrees": not diffs if same_store else None, "differences": diffs[:20]}
 
 
@@ -286,6 +301,13 @@ def sync(root: Path = ROOT, texts: dict[str, str] | None = None, published: dict
 
 # --- the record the site shows -------------------------------------------------------------------------------------
 
+def comparisons(lines: list[dict]) -> dict:
+    """At how many scorings Verdict's figures were set beside Vis's for the same forecasts, and when that last was."""
+    made = [x for x in lines if (x.get("vis_published") or {}).get("agrees") is not None]
+    return {"made": len(made), "agreed": sum(x["vis_published"]["agrees"] for x in made),
+            "last": made[-1]["scored_at"] if made else None}
+
+
 def record(root: Path = ROOT) -> dict:
     lines = read(root)
     last = lines[-1] if lines else None
@@ -293,7 +315,8 @@ def record(root: Path = ROOT) -> dict:
     base = {"schema": "tic-vis-record/1", "as_of": last["scored_at"] if last else None, "what": WHAT, "caveat": CAVEAT,
             "not_scored": NOT_SCORED, "readable_when": READABLE_WHEN, "first_day": FIRST_DAY,
             "observations": "METARs from the NOAA Aviation Weather Center (aviationweather.gov), US public domain",
-            "hazards": HAZARDS, "source": STORE_BASE, "published": PUBLISHED_URL, "syncs": len(lines), "trend": trend}
+            "hazards": HAZARDS, "source": STORE_BASE, "published": PUBLISHED_URL, "syncs": len(lines), "trend": trend,
+            "comparisons": comparisons(lines)}
     if not last:
         return base | {"latest": None}
     keep = ("first_day", "last_day", "counted", "resolved", "unresolved", "unresolved_by_reason", "stations",

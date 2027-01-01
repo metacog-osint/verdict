@@ -49,6 +49,9 @@ def build() -> dict[str, str | bytes]:
     stamps = [f["published_at"] for f in fc] + [r["resolved_at"] for r in res.values()] + \
              [f"{e['added']}T00:00:00Z" for e in cal] + [c["declared_at"] for c in clusters]
     as_of = max(stamps) if stamps else "1970-01-01T00:00:00Z"
+    # the newest ledger line alone: a calendar event added today does not make the ledger newer
+    ledger_updated = max([f["published_at"] for f in fc] + [r["resolved_at"] for r in res.values()] +
+                         [c["declared_at"] for c in clusters], default=None)
 
     superseded = {f.get("supersedes") for f in fc if f.get("supersedes")}
     # the calendar date a forecast is about (a plain date, shown without time-zone conversion)
@@ -96,7 +99,7 @@ def build() -> dict[str, str | bytes]:
                           "properties": {k: v for k, v in f.items() if k != "geometry"}} for f in fc]}
     dump = lambda o: json.dumps(o, indent=1, ensure_ascii=False) + "\n"  # noqa: E731
     files = {
-        "data/forecasts.json": dump({"as_of": as_of, "forecasts": rows}),
+        "data/forecasts.json": dump({"as_of": as_of, "ledger_updated": ledger_updated, "forecasts": rows}),
         "data/scores.json": dump(scores),
         "data/direction.json": dump(direction_record.record(ROOT)),
         "data/lanes.json": dump(lane_record.record(ROOT)),

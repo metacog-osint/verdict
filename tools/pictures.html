@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Link preview card and README chart</title>
+<!-- Source for two pictures, drawn from site/data/forecasts.json. Not deployed: only site/ is published.
+       site_src/og-card.png (1200x630) is what LinkedIn, Slack, Signal and others show when a Verdict link is pasted.
+       docs/forecasts.png is the forecast chart in README.md. It is this page opened with ?chart.
+     Redraw both when the ledger changes. From the repository's root, after tools/build_site.py:
+       python -m http.server 5072 --bind 127.0.0.1
+       msedge --headless=new --disable-gpu --hide-scrollbars --virtual-time-budget=5000 --window-size=1200,630
+         --screenshot=FULL_PATH/site_src/og-card.png http://127.0.0.1:5072/tools/pictures.html
+     For the chart, use --window-size=1200,HEIGHT (the page's title gives the height), docs/forecasts.png and
+     pictures.html?chart. When the card changes, put the first ten characters of its SHA-256 after ?v= in the
+     og:image lines of the pages, or a site that has already read the card keeps showing the old one. -->
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; width: 1200px; background: #f8f6f2; color: #142235; font-family: system-ui, "Segoe UI", Roboto, sans-serif; }
+.mast { display: flex; align-items: center; gap: 16px; margin: 0 48px; padding: 32px 0 20px; border-bottom: 2px solid #142235; }
+.mast b { font-size: 46px; line-height: 1; }
+.mast span { font-size: 22px; color: #5b6573; }
+.mast .at { margin-left: auto; font-size: 22px; color: #142235; }
+h1 { margin: 20px 48px 6px; font-size: 42px; line-height: 1.16; font-weight: 600; }
+.sub { margin: 0 48px 14px; font-size: 20px; color: #4d5764; }
+.rows { background: #fff; border-top: 2px solid #c9cfd6; }
+.row { display: grid; grid-template-columns: 500px 1fr 150px; gap: 24px; align-items: center; min-height: 70px; padding: 6px 24px;
+  border-top: 1px solid #e4e8ed; font-size: 19px; line-height: 1.25; }
+.row:first-child { border-top: 0; }
+.track { position: relative; height: 24px; background: linear-gradient(#d9dee5, #d9dee5) center / 100% 2px no-repeat; }
+.track i { position: absolute; left: 0; top: 11px; height: 2px; background: #1f5fbf; opacity: .5; }
+.track em { position: absolute; top: 4px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; border: 3px solid #1f5fbf; background: #fff; }
+.track em.done { background: #1f5fbf; }
+.track small { position: absolute; top: -9px; font-size: 14px; color: #4d5764; transform: translateX(14px); }
+.track small.left { transform: translateX(calc(-100% - 14px)); }
+.end { text-align: right; color: #4d5764; font-size: 17px; }
+.chart .mast, .chart h1 { display: none; }
+.chart .sub { margin: 0; padding: 16px 24px; }
+</style>
+</head>
+<body>
+<div class="mast">
+  <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="17.5" fill="none" stroke="#e3a83b" stroke-width="6"/><circle cx="22" cy="22" r="6" fill="#142235"/></svg>
+  <b>Verdict</b><span>The Intelligence Company</span><span class="at">verdict.theintelligence.company</span>
+</div>
+<h1>Every forecast registered here is logged before its outcome can be known, then scored.</h1>
+<p class="sub" id="sub"></p>
+<div class="rows" id="rows"></div>
+<script>
+const chart = location.search === "?chart";
+document.body.classList.toggle("chart", chart);
+const add = (to, tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; to.append(e); return e; };
+const day = (iso) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+(async () => {
+  const d = await (await fetch("../site/data/forecasts.json")).json();
+  const by = (s) => d.forecasts.filter((f) => f.status === s);
+  const open = by("open"), settled = d.forecasts.filter((f) => f.status !== "open")
+    .sort((a, b) => (a.resolved_at < b.resolved_at ? 1 : -1));
+  // the card shows up to two open forecasts, then the newest settled ones; the chart shows them all, oldest event first
+  const show = chart ? [...d.forecasts].sort((a, b) => (a.event_date < b.event_date ? -1 : 1))
+    : [...open.slice(0, 2), ...settled].slice(0, 4);
+  document.getElementById("sub").textContent = "Each dot is the probability given that the event would happen. On " + day(d.ledger_updated) +
+    ": " + d.forecasts.length + " registered, " + by("resolved").length + " resolved, " + by("void").length + " void, " + (open.length || "none") + " open.";
+  for (const f of show) {
+    const row = add(document.getElementById("rows"), "div", "row");
+    add(row, "div", "", f.title);
+    const track = add(row, "div", "track"), at = f.probability * 100 + "%";
+    add(track, "i").style.width = at;
+    add(track, "em", f.status === "resolved" ? "done" : "").style.left = at;
+    add(track, "small", f.probability > 0.5 ? "left" : "", Math.round(f.probability * 100) + "%").style.left = at;
+    add(row, "div", "end", f.status === "resolved" ? (f.outcome ? "✓ happened" : "✗ did not") : f.status === "void" ? "void" : "open");
+  }
+  document.title = "height " + Math.ceil(document.body.getBoundingClientRect().height);
+})();
+</script>
+</body>
+</html>

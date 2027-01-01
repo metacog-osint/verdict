@@ -1,12 +1,12 @@
 :root {
   --bg: #f6f7f9; --panel: #ffffff; --ink: #14181f; --muted: #5b6573; --line: #d9dee5; --soft: #eef1f5;
-  --mark: #1f5fbf; --mark-soft: rgba(31, 95, 191, .14); --diag: #9aa3ae;
+  --mark: #1f5fbf; --mark-soft: rgba(31, 95, 191, .14); --diag: #9aa3ae; --edge: rgba(20, 24, 31, .28);
   --radius: 10px; --gap: 16px;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #0f1318; --panel: #171c23; --ink: #e8ecf1; --muted: #9aa4b2; --line: #2b333d; --soft: #1e252e;
-    --mark: #6aa3ff; --mark-soft: rgba(106, 163, 255, .18); --diag: #5d6672; color-scheme: dark; }
+    --mark: #6aa3ff; --mark-soft: rgba(106, 163, 255, .18); --diag: #5d6672; --edge: rgba(0, 0, 0, .75); color-scheme: dark; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.5; }
@@ -25,9 +25,20 @@ a { color: var(--mark); }
 .top-nav { display: flex; gap: 14px; align-items: center; font-size: 14px; flex-wrap: wrap; }
 .hero h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.2; margin: 28px 0 10px; max-width: 40ch; }
 .lede { color: var(--muted); max-width: 70ch; margin: 0 0 18px; }
-.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 18px; }
+.tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+/* Five boxes fill their rows at every width: three over two, then two, two and one across. */
+@media (max-width: 860px) {
+  .tiles { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .tile { grid-column: span 2; }
+  .tile:nth-child(n+4) { grid-column: span 3; }
+}
+@media (max-width: 520px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile, .tile:nth-child(n+4) { grid-column: auto; }
+  .tile:last-child { grid-column: 1 / -1; }
+}
 .tile { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
-.tile .n { font-size: 28px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tile .n { font-size: 26px; line-height: 1.25; font-weight: 650; font-variant-numeric: tabular-nums; }
 .tile .l { color: var(--muted); font-size: 13px; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px;
   margin-bottom: var(--gap); }
@@ -67,7 +78,14 @@ a { color: var(--mark); }
   .scores-table th, .scores-table td { padding: 4px 3px; overflow-wrap: anywhere; }
 }
 .scores-note { color: var(--muted); margin: 8px 0 0; }
-.table-scroll { overflow-x: auto; }
+/* A wide table scrolls inside its box. The edge shadows show only where there is more to see on that side. */
+.table-scroll { overflow-x: auto; background:
+    linear-gradient(to right, var(--panel) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--panel) 30%, transparent) right / 40px 100% no-repeat local,
+    linear-gradient(to right, var(--edge), transparent) left / 14px 100% no-repeat scroll,
+    linear-gradient(to left, var(--edge), transparent) right / 14px 100% no-repeat scroll; }
+.table-scroll.scrolls::before { content: "Scroll the table sideways to see every column."; display: block; position: sticky;
+  left: 0; width: fit-content; color: var(--muted); font-size: 12px; }
 #lane-table { min-width: 760px; }
 #lane-table th[scope="row"] { font-weight: 600; width: 34%; }
 .lane-sub { display: block; font-weight: 400; color: var(--muted); font-size: 12px; }

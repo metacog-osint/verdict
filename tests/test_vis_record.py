@@ -85,6 +85,26 @@ class Scoring(unittest.TestCase):
         self.assertIsNone(vr.compare(s, pub)["agrees"])
         self.assertIsNone(vr.compare(s, None)["agrees"])
 
+    def test_compare_leaves_out_hazards_verdict_does_not_score(self):
+        s = vr.score([pair("a", "2026-11-20", 0.2), pair("b", "2026-11-20", 0.2)],
+                     [obs("a", "2026-11-20", 0), obs("b", "2026-11-20", None, reports=0, why="no reports from the station")])
+        ceiling = {"hazard": "ceiling", "level": "amber", "lead_days": "all", "n": 7, "events": 1, "brier": 0.2}
+        pub = {"generated_at": "x", "forecasts_counted": s["counted"] + 10,
+               "scores": [{k: c[k] for k in ("hazard", "level", "lead_days", "n", "events", "brier")} for c in s["cells"]] + [ceiling],
+               "unresolved_by_reason": s["unresolved_by_reason"] + [{"hazard": "ceiling", "why": "w", "n": 3}]}
+        out = vr.compare(s, pub)
+        self.assertEqual((out["same_store"], out["counted_by"], out["agrees"]), (True, "hazard", True))
+        pub["unresolved_by_reason"][0]["n"] += 1  # Vis counted one more wind forecast: not the same forecasts
+        out = vr.compare(s, pub)
+        self.assertEqual((out["same_store"], out["agrees"]), (False, None))
+
+    def test_only_scorings_with_a_comparison_are_counted_as_compared(self):
+        def line(at, agrees):
+            return {"scored_at": at, "vis_published": {"read": True, "agrees": agrees}}
+        self.assertEqual(vr.comparisons([line("a", True), line("b", False), line("c", None)]),
+                         {"made": 2, "agreed": 1, "last": "b"})
+        self.assertEqual(vr.comparisons([]), {"made": 0, "agreed": 0, "last": None})
+
 
 class Sync(unittest.TestCase):
     def setUp(self):
