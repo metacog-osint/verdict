@@ -72,6 +72,25 @@ class Scoring(unittest.TestCase):
         self.assertFalse(red["readable"])
         self.assertIsNone(red["skill"])
 
+    def test_a_station_day_weighs_once_however_many_forecasts_it_met(self):
+        def r(icao, day, p, outcome):
+            return {"zone": icao.lower(), "icao": icao, "day": day, "p": p, "outcome": outcome}
+        rows = [r("AAAA", "d1", 0.0, 1)] * 8 + [r("AAAA", "d2", 0.0, 0)] + [r("BBBB", "d1", 1.0, 1), r("BBBB", "d2", 0.0, 0)]
+        d = vr.station_days(rows)
+        self.assertEqual((d["n"], d["events"], d["stations_with_events"]), (4, 2, 2))
+        # one of four station-days is missed: Brier 0.25 against 0.25 for the usual rate of 0.5
+        self.assertEqual(d["skill"], 0.0)
+        # by forecast, 8 of 11 are missed; without AAAA every forecast is right
+        self.assertEqual(d["skill_range"][1], 1.0)
+        self.assertLess(d["skill_range"][0], -7)
+        own = (8 * (1 / 9) ** 2 + (8 / 9) ** 2) + 2 * 0.25
+        self.assertAlmostEqual(d["skill_vs_station_rate"], 1 - 8 / own, places=3)
+
+    def test_only_readable_rows_carry_station_days(self):
+        s = vr.score([pair("a", "2026-11-20", 0.2)], [obs("a", "2026-11-20", 0)])
+        self.assertFalse(any("station_days" in c for c in s["cells"]))
+        self.assertEqual(vr.METHOD, "verdict-vis/2")
+
     def test_compare_agrees_and_differs(self):
         s = vr.score([pair("a", "2026-11-20", 0.2)], [obs("a", "2026-11-20", 0)])
         pub = {"generated_at": "x", "forecasts_counted": s["counted"],
