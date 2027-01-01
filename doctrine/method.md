@@ -17,8 +17,12 @@ registration, is met is voided rather than resolved: a line in `ledger/resolutio
 and the evidence. A void is shown on the scorecard and never scored.
 
 ## Who sets the number
-Event forecasts are drafted with sourced reasoning and alternatives. An analyst sets the final probability, and
-`approved_by` holds the role (`tic-analyst`). The number is stored as well as the ICD 203 term, and confidence is kept
+An AI system (Anthropic's Claude) researches and drafts each forecast, with its sources and alternatives, and may
+suggest a probability. An analyst decides the final probability, and `approved_by` holds the role of the person who
+approved it (`tic-analyst`). The first eight forecasts, registered on 31 Oct 2026, carry probabilities that the AI
+suggested and the analyst accepted together as one batch. The six registered between 18 and 21 Nov 2026 do not record
+whether the AI suggested a number first. A later forecast can carry the suggestion in `suggested`, so a reader can
+compare it with the approved number. The approved number is the only one that is scored. The number is stored as well as the ICD 203 term, and confidence is kept
 apart from likelihood.
 
 ## Scores

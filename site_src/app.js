@@ -217,7 +217,8 @@
         h("dt", null, ["Sources"]), h("dd", null, [h("ul", null, r.sources.map(function (x) {
           return h("li", null, [link(x.url, x.publisher), x.descriptor ? ": " + x.descriptor : ""]); }))]),
         h("dt", null, ["To raise confidence"]), h("dd", null, [r.raise_by.join("; ") || "—"]),
-        h("dt", null, ["Registered"]), h("dd", null, [when(r.published_at) + (r.approved_by ? ", number set by " + r.approved_by : "")])]);
+        h("dt", null, ["Registered"]), h("dd", null, [when(r.published_at) + (r.approved_by ? ", number approved by " + r.approved_by : "") +
+          (r.suggested ? ". The AI suggested " + pct(r.suggested.probability) + " before approval" : "") + "."])]);
       if (r.status === "resolved") {
         dl.append(h("dt", null, ["Resolved"]), h("dd", null, [when(r.resolved_at) + ": " + status + ", Brier " + r.brier.toFixed(3) + " ",
           link(r.evidence, "evidence")]));

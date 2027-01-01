@@ -63,6 +63,17 @@ class Ledger(unittest.TestCase):
         self.assertAlmostEqual(s["brier"], ((0.6 - 1) ** 2 + 0.15 ** 2) / 2, places=4)
         self.assertEqual(verdict.check(self.tmp), [])
 
+    def test_a_forecast_can_carry_the_number_an_ai_suggested(self):
+        it = copy.deepcopy(ITEM)
+        it["suggested"] = {"probability": 0.7, "by": "ai"}
+        self.write_drafts(it)
+        verdict.register(self.drafts, self.tmp, when="2026-11-01T12:00:00Z")
+        line = verdict.read_lines(self.tmp / verdict.FORECASTS)[0]
+        self.assertEqual((line["suggested"], line["probability"]), ({"probability": 0.7, "by": "ai"}, ITEM["probability"]))
+        self.assertEqual(verdict.check(self.tmp), [])
+        for bad in ({"probability": 1.2, "by": "ai"}, {"probability": True, "by": "ai"}, {"probability": 0.7}, 0.7):
+            self.assertTrue(any("suggested" in e for e in verdict.forecast_problems(it | {"suggested": bad}, {})), bad)
+
     def test_unapproved_drafts_stay_out(self):
         self.write_drafts(ITEM, approved=None)
         self.assertEqual(verdict.register(self.drafts, self.tmp), [])
