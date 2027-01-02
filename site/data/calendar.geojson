@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "contract": "tic-feed/2",
  "program": "verdict",
- "generated_at": "2026-12-31T00:00:00Z",
+ "generated_at": "2027-01-02T00:00:00Z",
  "licence": "Verdict (code GNU AGPL-3.0); each event's source as cited",
  "attribution": "Verdict event calendar, The Intelligence Company",
  "language_key": "https://github.com/metacog-osint/tic-doctrine/blob/main/docs/language-key.md",
@@ -24,7 +24,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2024-11-03T00:00:00Z",
     "countries": [
      "MD"
@@ -78,7 +78,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2024-11-05T00:00:00Z",
     "countries": [
      "US"
@@ -132,7 +132,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2024-11-05T00:00:00Z",
     "countries": [
      "US"
@@ -186,7 +186,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2024-11-16T00:00:00Z",
     "countries": [
      "GA"
@@ -240,7 +240,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2024-11-17T00:00:00Z",
     "countries": [
      "SN"
@@ -294,7 +294,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2024-11-24T00:00:00Z",
     "countries": [
      "RO"
@@ -348,7 +348,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2024-12-01T00:00:00Z",
     "countries": [
      "RO"
@@ -402,7 +402,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2024-12-29T00:00:00Z",
     "countries": [
      "TD"
@@ -456,7 +456,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-02-23T00:00:00Z",
     "countries": [
      "DE"
@@ -510,7 +510,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-04-12T00:00:00Z",
     "countries": [
      "GA"
@@ -564,7 +564,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-05-03T00:00:00Z",
     "countries": [
      "AU"
@@ -618,7 +618,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-05-04T00:00:00Z",
     "countries": [
      "RO"
@@ -672,7 +672,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-05-18T00:00:00Z",
     "countries": [
      "PL"
@@ -726,7 +726,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-05-18T00:00:00Z",
     "countries": [
      "RO"
@@ -780,7 +780,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-06-01T00:00:00Z",
     "countries": [
      "PL"
@@ -834,7 +834,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-06-08T00:00:00Z",
     "countries": [
      "IT"
@@ -888,7 +888,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-08-23T00:00:00Z",
     "countries": [
      "TW"
@@ -942,7 +942,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-09-27T00:00:00Z",
     "countries": [
      "GA"
@@ -996,7 +996,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-09-28T00:00:00Z",
     "countries": [
      "MD"
@@ -1050,7 +1050,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-10-11T00:00:00Z",
     "countries": [
      "GA"
@@ -1104,7 +1104,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-10-12T00:00:00Z",
     "countries": [
      "CM"
@@ -1158,7 +1158,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-10-25T00:00:00Z",
     "countries": [
      "CI"
@@ -1212,7 +1212,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-10-29T00:00:00Z",
     "countries": [
      "NL"
@@ -1266,7 +1266,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-11-11T00:00:00Z",
     "countries": [
      "IQ"
@@ -1320,7 +1320,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2025-12-27T00:00:00Z",
     "countries": [
      "CI"
@@ -1374,7 +1374,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-03-08T00:00:00Z",
     "countries": [
      "CO"
@@ -1428,7 +1428,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-03-22T00:00:00Z",
     "countries": [
      "IT"
@@ -1482,7 +1482,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-04-12T00:00:00Z",
     "countries": [
      "HU"
@@ -1536,7 +1536,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-04-19T00:00:00Z",
     "countries": [
      "BG"
@@ -1590,7 +1590,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-05-30T00:00:00Z",
     "countries": [
      "MT"
@@ -1644,7 +1644,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-05-31T00:00:00Z",
     "countries": [
      "CO"
@@ -1698,7 +1698,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-06-07T00:00:00Z",
     "countries": [
      "AM"
@@ -1752,7 +1752,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-06-21T00:00:00Z",
     "countries": [
      "CO"
@@ -1806,7 +1806,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-09-20T00:00:00Z",
     "countries": [
      "RU"
@@ -1860,7 +1860,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-10-03T00:00:00Z",
     "countries": [
      "LV"
@@ -1914,7 +1914,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-10-04T00:00:00Z",
     "countries": [
      "BA"
@@ -1968,7 +1968,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-10-04T00:00:00Z",
     "countries": [
      "BA"
@@ -2022,7 +2022,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-10-25T00:00:00Z",
     "countries": [
      "BG"
@@ -2076,7 +2076,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-10-26T00:00:00Z",
     "countries": [
      "JP"
@@ -2130,7 +2130,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-10-27T00:00:00Z",
     "countries": [
      "IL"
@@ -2184,7 +2184,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-01T00:00:00Z",
     "countries": [
      "BG"
@@ -2238,7 +2238,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-03T00:00:00Z",
     "countries": [
      "CN"
@@ -2292,7 +2292,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-03T00:00:00Z",
     "countries": [
      "NP"
@@ -2346,7 +2346,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-03T00:00:00Z",
     "countries": [
      "US"
@@ -2400,7 +2400,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-06T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -2454,7 +2454,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-10T00:00:00Z",
     "countries": [
      "US",
@@ -2511,7 +2511,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-12T00:00:00Z",
     "countries": [
      "MX"
@@ -2565,7 +2565,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "IR"
@@ -2621,7 +2621,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "IQ"
@@ -2677,7 +2677,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "LB"
@@ -2733,7 +2733,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "BH",
@@ -2793,7 +2793,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "JO"
@@ -2849,7 +2849,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-16T00:00:00Z",
     "countries": [
      "SA"
@@ -2905,7 +2905,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-17T00:00:00Z",
     "countries": [
      "PA"
@@ -2959,7 +2959,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-18T00:00:00Z",
     "countries": [
      "CN"
@@ -3013,7 +3013,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-19T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-18T00:00:00Z",
     "countries": [
      "YE"
@@ -3067,7 +3067,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-19T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-18T00:00:00Z",
     "countries": [
      "SN"
@@ -3121,7 +3121,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-23T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-23T00:00:00Z",
     "countries": [
      "CN"
@@ -3175,7 +3175,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-24T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-23T00:00:00Z",
     "countries": [
      "SA"
@@ -3229,7 +3229,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-24T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-24T00:00:00Z",
     "countries": [
      "CN"
@@ -3283,7 +3283,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-25T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-25T00:00:00Z",
     "countries": [
      "HN"
@@ -3337,7 +3337,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-25T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-25T00:00:00Z",
     "countries": [
      "SS"
@@ -3391,7 +3391,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-26T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-27T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -3443,7 +3443,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-28T00:00:00Z",
     "countries": [
      "TW"
@@ -3497,7 +3497,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-11-29T00:00:00Z",
     "countries": [
      "ES"
@@ -3551,7 +3551,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-02T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-01T00:00:00Z",
     "countries": [
      "OM"
@@ -3605,7 +3605,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-02T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-01T00:00:00Z",
     "countries": [
      "OM"
@@ -3659,7 +3659,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-01T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-01T00:00:00Z",
     "countries": [
      "SA"
@@ -3713,7 +3713,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-03T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-02T00:00:00Z",
     "countries": [
      "VE"
@@ -3767,7 +3767,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-03T00:00:00Z",
     "countries": [
      "MX"
@@ -3821,7 +3821,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-05T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-04T00:00:00Z",
     "countries": [
      "ID"
@@ -3875,7 +3875,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-04T00:00:00Z",
     "countries": [
      "CA",
@@ -3930,7 +3930,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-04T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -3982,7 +3982,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-08T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-07T00:00:00Z",
     "countries": [
      "CN"
@@ -4036,7 +4036,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-08T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-07T00:00:00Z",
     "countries": [
      "NP"
@@ -4090,7 +4090,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-07T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-07T00:00:00Z",
     "countries": [
      "OM"
@@ -4144,7 +4144,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-09T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-08T00:00:00Z",
     "countries": [
      "MX"
@@ -4198,7 +4198,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-09T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-08T00:00:00Z",
     "countries": [
      "CU"
@@ -4252,7 +4252,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-08T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-08T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -4304,7 +4304,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-10T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-09T00:00:00Z",
     "countries": [
      "CO"
@@ -4358,7 +4358,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-10T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-09T00:00:00Z",
     "countries": [
      "MX"
@@ -4412,7 +4412,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-09T00:00:00Z",
     "countries": [
      "US"
@@ -4466,7 +4466,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-11T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-11T00:00:00Z",
     "countries": [
      "BB"
@@ -4520,7 +4520,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-14T00:00:00Z",
     "countries": [
      "TD"
@@ -4574,7 +4574,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-14T00:00:00Z",
     "countries": [
      "NC"
@@ -4628,7 +4628,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-15T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -4680,7 +4680,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-15T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -4732,7 +4732,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-15T00:00:00Z",
     "countries": [
      "LY"
@@ -4786,7 +4786,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-15T00:00:00Z",
     "countries": [
      "MU"
@@ -4840,7 +4840,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-17T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-16T00:00:00Z",
     "countries": [
      "IN"
@@ -4894,7 +4894,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-17T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-16T00:00:00Z",
     "countries": [
      "JO"
@@ -4948,7 +4948,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-17T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -5000,7 +5000,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-19T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-18T00:00:00Z",
     "countries": [
      "CO"
@@ -5054,7 +5054,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-18T00:00:00Z",
     "countries": [
      "DZ"
@@ -5108,7 +5108,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-18T00:00:00Z",
     "countries": [
      "TT"
@@ -5162,7 +5162,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-06T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-20T00:00:00Z",
     "countries": [
      "CD"
@@ -5216,7 +5216,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-25T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-24T00:00:00Z",
     "countries": [
      "MM"
@@ -5270,7 +5270,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "KE"
@@ -5324,7 +5324,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-28T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5378,7 +5378,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5432,7 +5432,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5486,7 +5486,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-28T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5540,7 +5540,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-28T00:00:00Z",
     "countries": [
      "CU"
@@ -5594,7 +5594,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-30T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-29T00:00:00Z",
     "countries": [
      "CU"
@@ -5648,7 +5648,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-30T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-29T00:00:00Z",
     "countries": [
      "CU"
@@ -5702,7 +5702,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-30T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-29T00:00:00Z",
     "countries": [
      "CU"
@@ -5756,7 +5756,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-30T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-29T00:00:00Z",
     "countries": [
      "CU"
@@ -5810,7 +5810,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-29T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-29T00:00:00Z",
     "countries": [
      "CU"
@@ -5864,7 +5864,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-30T00:00:00Z",
     "countries": [
      "CU"
@@ -5918,7 +5918,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-30T00:00:00Z",
     "countries": [
      "CU"
@@ -5972,7 +5972,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-30T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-30T00:00:00Z",
     "countries": [
      "CU"
@@ -6026,7 +6026,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-06T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2026-12-31T00:00:00Z",
     "countries": [
      "SO"
@@ -6068,6 +6068,708 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-faaprn-kicz-a0001-27-new",
+    "program": "verdict",
+    "title": "On 2027-01-01: Cuba: FAA listed KICZ NOTAM A0001/27 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-faaprn-kicz-a0001-27-new",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0001-27"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-faaprn-kicz-a0001-27-removed",
+    "program": "verdict",
+    "title": "On 2027-01-01: Cuba: FAA withdrew KICZ NOTAM A0001/27 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-faaprn-kicz-a0001-27-removed",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0001-27"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-faaprn-kicz-a0064-26-new",
+    "program": "verdict",
+    "title": "On 2027-01-01: Cuba: FAA listed KICZ NOTAM A0064/26 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-faaprn-kicz-a0064-26-new",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0064-26"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-faaprn-kicz-a0064-26-removed",
+    "program": "verdict",
+    "title": "On 2027-01-01: Cuba: FAA withdrew KICZ NOTAM A0064/26 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-faaprn-kicz-a0064-26-removed",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0064-26"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-fcdo-bahrain-alert",
+    "program": "verdict",
+    "title": "On 2027-01-01: Bahrain: UK FCDO advice changed from \"no advice against travel\" to \"advises against all but essential travel to the whole country\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "BH"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/bahrain"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-fcdo-bahrain-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "bahrain"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-fcdo-israel-alert",
+    "program": "verdict",
+    "title": "On 2027-01-01: Israel: UK FCDO advice changed from \"advises against all travel to parts and all but essential travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "IL"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/israel"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-fcdo-israel-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/israel",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "israel"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-fcdo-jordan-alert",
+    "program": "verdict",
+    "title": "On 2027-01-01: Jordan: UK FCDO advice changed from \"advises against all travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "JO"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/jordan"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-fcdo-jordan-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "jordan"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-fcdo-kuwait-alert",
+    "program": "verdict",
+    "title": "On 2027-01-01: Kuwait: UK FCDO advice changed from \"no advice against travel\" to \"advises against all but essential travel to the whole country\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "KW"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/kuwait"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-fcdo-kuwait-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "kuwait"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-fcdo-lebanon-alert",
+    "program": "verdict",
+    "title": "On 2027-01-01: Lebanon: UK FCDO advice changed from \"advises against all travel to parts and all but essential travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "LB"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/lebanon"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-fcdo-lebanon-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "lebanon"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-fcdo-palestine-alert",
+    "program": "verdict",
+    "title": "On 2027-01-01: Palestine: UK FCDO advice changed from \"advises against all travel to parts and all but essential travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "PS"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/palestine"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-fcdo-palestine-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "palestine"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-fcdo-qatar-alert",
+    "program": "verdict",
+    "title": "On 2027-01-01: Qatar: UK FCDO advice changed from \"no advice against travel\" to \"advises against all but essential travel to the whole country\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "QA"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/qatar"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-fcdo-qatar-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/qatar",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "qatar"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-fcdo-saudi-arabia-alert",
+    "program": "verdict",
+    "title": "On 2027-01-01: Saudi Arabia: UK FCDO advice changed from \"advises against all travel to parts and all but essential travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "SA"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-fcdo-saudi-arabia-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "saudi-arabia"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-fcdo-united-arab-emirates-alert",
+    "program": "verdict",
+    "title": "On 2027-01-01: United Arab Emirates: UK FCDO advice changed from \"no advice against travel\" to \"advises against all but essential travel to the whole country\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "AE"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-fcdo-united-arab-emirates-alert",
+      "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "united-arab-emirates"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2027-01-01-fr-2026-25497",
     "program": "verdict",
     "title": "Scheduled 2027-01-01: USTR: Determination of Trade Surplus in Certain Sugar and Syrup Goods and Sugar-Containing Products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama (date named in the rule)",
@@ -6080,7 +6782,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-01T00:00:00Z",
     "countries": [
      "CL",
@@ -6132,6 +6834,1588 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-01-state-bh-level",
+    "program": "verdict",
+    "title": "On 2027-01-01: Bahrain: US travel advisory raised from level 3 to 4",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-01T00:00:00Z",
+    "countries": [
+     "BH"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html"
+    },
+    "sources": [
+     {
+      "id": "2027-01-01-state-bh-level",
+      "publisher": "US Department of State",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html",
+      "licence": "public",
+      "descriptor": "Travel advisory change detected by Cordon",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-01",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "BH"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-easa-czib-2017-03-status",
+    "program": "verdict",
+    "title": "On 2027-01-02: Airspace of Syria: EASA withdrew conflict-zone bulletin CZIB-2017-03R21",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "SY"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-easa-czib-2017-03-status",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CZIB-2017-03"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-easa-czib-2026-04-status",
+    "program": "verdict",
+    "title": "On 2027-01-02: Airspace of Iran: EASA withdrew conflict-zone bulletin CZIB-2026-04-R3",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "IR"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-easa-czib-2026-04-status",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CZIB-2026-04"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-easa-czib-2026-05-status",
+    "program": "verdict",
+    "title": "On 2027-01-02: Airspace of Iraq: EASA withdrew conflict-zone bulletin CZIB-2026-05-R3",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "IQ"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-easa-czib-2026-05-status",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CZIB-2026-05"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-easa-czib-2026-06-status",
+    "program": "verdict",
+    "title": "On 2027-01-02: Airspace of Lebanon: EASA withdrew conflict-zone bulletin CZIB-2026-06-R3",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "LB"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-easa-czib-2026-06-status",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CZIB-2026-06"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-easa-czib-2026-07-status",
+    "program": "verdict",
+    "title": "On 2027-01-02: Airspace of the Persian Gulf and Gulf of Oman: EASA withdrew conflict-zone bulletin CZIB-2026-07R4",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "BH",
+     "KW",
+     "QA",
+     "OM",
+     "AE"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-easa-czib-2026-07-status",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CZIB-2026-07"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-easa-czib-2026-08-status",
+    "program": "verdict",
+    "title": "On 2027-01-02: Airspace of Jordan: EASA withdrew conflict-zone bulletin CZIB-2026-08-R4",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "JO"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-easa-czib-2026-08-status",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CZIB-2026-08"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-easa-czib-2026-09-status",
+    "program": "verdict",
+    "title": "On 2027-01-02: Airspace of Saudi Arabia: EASA withdrew conflict-zone bulletin CZIB-2026-09-R2",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "SA"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-easa-czib-2026-09-status",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CZIB-2026-09"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-easa-czib-2027-01-new",
+    "program": "verdict",
+    "title": "On 2027-01-02: Airspace of the Middle East: EASA issued conflict-zone bulletin CZIB-2027-01",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "BH",
+     "IR",
+     "IQ",
+     "IL",
+     "JO",
+     "KW",
+     "LB",
+     "OM",
+     "QA",
+     "AE",
+     "SA",
+     "SY"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-easa-czib-2027-01-new",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "CZIB-2027-01"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-faaprn-kicz-a0001-27-new",
+    "program": "verdict",
+    "title": "On 2027-01-02: Cuba: FAA listed KICZ NOTAM A0001/27 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-faaprn-kicz-a0001-27-new",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0001-27"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-faaprn-kicz-a0064-26-removed",
+    "program": "verdict",
+    "title": "On 2027-01-02: Cuba: FAA withdrew KICZ NOTAM A0064/26 (prohibition) for US operators",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "CU"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-faaprn-kicz-a0064-26-removed",
+      "publisher": "US Federal Aviation Administration (FAA)",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KICZ-A0064-26"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-netherlands-isr-regional",
+    "program": "verdict",
+    "title": "On 2027-01-02: Israel: Netherlands changed the colours in force in some areas (yellow, red to red)",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "IL"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.nederlandwereldwijd.nl/reisadvies/israel"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-netherlands-isr-regional",
+      "publisher": "Ministry of Foreign Affairs of the Netherlands (Nederland Wereldwijd)",
+      "url": "https://www.nederlandwereldwijd.nl/reisadvies/israel",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "ISR"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-netherlands-pse-regional",
+    "program": "verdict",
+    "title": "On 2027-01-02: Palestine: Netherlands changed the colours in force in some areas (yellow, orange, red to red)",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "PS"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.nederlandwereldwijd.nl/reisadvies/palestijnse-gebieden"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-netherlands-pse-regional",
+      "publisher": "Ministry of Foreign Affairs of the Netherlands (Nederland Wereldwijd)",
+      "url": "https://www.nederlandwereldwijd.nl/reisadvies/palestijnse-gebieden",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "PSE"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-ae-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: United Arab Emirates: New Zealand SafeTravel advice raised from \"Exercise increased caution\" to \"Do not travel\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "AE"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-ae-level",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "AE"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-ae-regional",
+    "program": "verdict",
+    "title": "On 2027-01-02: United Arab Emirates: New Zealand SafeTravel removed its note on other levels in some areas (was: \"with higher advice levels in some areas\")",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "AE"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-ae-regional",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "AE"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-bh-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Bahrain: New Zealand SafeTravel advice raised from \"Avoid non-essential travel\" to \"Do not travel\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "BH"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/bahrain"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-bh-level",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/bahrain",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "BH"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-il-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Israel and the Occupied Palestinian Territories: New Zealand SafeTravel advice raised from \"Avoid non-essential travel\" to \"Do not travel\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "IL",
+     "PS"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/israel-and-the-occupied-palestinian-territories"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-il-level",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/israel-and-the-occupied-palestinian-territories",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "IL"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-jo-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Jordan: New Zealand SafeTravel advice raised from \"Exercise increased caution\" to \"Do not travel\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "JO"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/jordan"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-jo-level",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/jordan",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "JO"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-jo-regional",
+    "program": "verdict",
+    "title": "On 2027-01-02: Jordan: New Zealand SafeTravel removed its note on other levels in some areas (was: \"with higher advice levels in some areas\")",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "JO"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/jordan"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-jo-regional",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/jordan",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "JO"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-kw-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Kuwait: New Zealand SafeTravel advice raised from \"Avoid non-essential travel\" to \"Do not travel\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "KW"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/kuwait"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-kw-level",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/kuwait",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KW"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-om-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Oman: New Zealand SafeTravel advice raised from \"Exercise increased caution\" to \"Do not travel\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "OM"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/oman"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-om-level",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/oman",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "OM"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-qa-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Qatar: New Zealand SafeTravel advice raised from \"Exercise increased caution\" to \"Do not travel\"",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "QA"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/qatar"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-qa-level",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/qatar",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "QA"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-safetravel-qa-regional",
+    "program": "verdict",
+    "title": "On 2027-01-02: Qatar: New Zealand SafeTravel removed its note on other levels in some areas (was: \"with higher advice levels in some areas\")",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "QA"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.safetravel.govt.nz/destinations/qatar"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-safetravel-qa-regional",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "url": "https://www.safetravel.govt.nz/destinations/qatar",
+      "licence": "public",
+      "descriptor": "Change detected by Cordon between two of its reads",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "QA"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-state-ae-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: United Arab Emirates: US travel advisory raised from level 3 to 4",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "AE"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-state-ae-level",
+      "publisher": "US Department of State",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html",
+      "licence": "public",
+      "descriptor": "Travel advisory change detected by Cordon",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "AE"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-state-jo-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Jordan: US travel advisory raised from level 3 to 4",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "JO"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-state-jo-level",
+      "publisher": "US Department of State",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html",
+      "licence": "public",
+      "descriptor": "Travel advisory change detected by Cordon",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "JO"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-state-kw-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Kuwait: US travel advisory raised from level 3 to 4",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "KW"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kwt.html"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-state-kw-level",
+      "publisher": "US Department of State",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kwt.html",
+      "licence": "public",
+      "descriptor": "Travel advisory change detected by Cordon",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "KW"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-state-om-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Oman: US travel advisory raised from level 3 to 4",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "OM"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-state-om-level",
+      "publisher": "US Department of State",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
+      "licence": "public",
+      "descriptor": "Travel advisory change detected by Cordon",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "OM"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-state-qa-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Qatar: US travel advisory raised from level 3 to 4",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "QA"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.qat.html"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-state-qa-level",
+      "publisher": "US Department of State",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.qat.html",
+      "licence": "public",
+      "descriptor": "Travel advisory change detected by Cordon",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "QA"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-02-state-sa-level",
+    "program": "verdict",
+    "title": "On 2027-01-02: Saudi Arabia: US travel advisory raised from level 3 to 4",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-02T00:00:00Z",
+    "countries": [
+     "SA"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html"
+    },
+    "sources": [
+     {
+      "id": "2027-01-02-state-sa-level",
+      "publisher": "US Department of State",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
+      "licence": "public",
+      "descriptor": "Travel advisory change detected by Cordon",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "advisory_change",
+     "date": "2027-01-02",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": true,
+     "origin": "cordon",
+     "ref": "SA"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2027-01-04-easa-czib-2026-10",
     "program": "verdict",
     "title": "Scheduled 2027-01-04: EASA conflict-zone bulletin CZIB-2026-10 (airspace of Cuba) expires unless renewed",
@@ -6144,7 +8428,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-28T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-04T00:00:00Z",
     "countries": [
      "CU"
@@ -6186,6 +8470,71 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
+    "id": "verdict:calendar:2027-01-04-easa-czib-2027-01",
+    "program": "verdict",
+    "title": "Scheduled 2027-01-04: EASA conflict-zone bulletin CZIB-2027-01 (airspace of the Middle East) expires unless renewed",
+    "kind": "observation",
+    "tier": "routine",
+    "status": "actual",
+    "msg_type": "new",
+    "human_review": "full",
+    "us_person_data": "none",
+    "status_class": "reported",
+    "product_category": "current",
+    "data_as_of": "2027-01-02T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
+    "valid_until": "2027-01-04T00:00:00Z",
+    "countries": [
+     "BH",
+     "IR",
+     "IQ",
+     "IL",
+     "JO",
+     "KW",
+     "LB",
+     "OM",
+     "QA",
+     "AE",
+     "SA",
+     "SY"
+    ],
+    "requirement_ids": [
+     "VD-PIR-1"
+    ],
+    "method_version": "verdict-calendar-1.0",
+    "precision_class": "none",
+    "visual": {
+     "type": "page",
+     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
+    },
+    "sources": [
+     {
+      "id": "2027-01-04-easa-czib-2027-01",
+      "publisher": "EASA",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "licence": "public",
+      "descriptor": "CZIB-2027-01, valid until 2027-01-04 (read by Cordon)",
+      "accessed_at": "2027-01-02T00:00:00Z"
+     }
+    ],
+    "event": {
+     "kind": "bulletin_expiry",
+     "date": "2027-01-04",
+     "at": null,
+     "verified": true,
+     "forecast_ids": [],
+     "note": null,
+     "occurred": false,
+     "origin": "cordon",
+     "ref": "CZIB-2027-01"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "contract": "tic-feed/2",
     "id": "verdict:calendar:2027-01-05-fr-2026-24542",
     "program": "verdict",
     "title": "Scheduled 2027-01-05: USTR: Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Malaysia Relating to Structural Excess Capacity and Production in Manufacturing Sectors (date named in the rule)",
@@ -6198,7 +8547,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "MY"
@@ -6252,7 +8601,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -6304,7 +8653,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "ID"
@@ -6358,7 +8707,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "VN"
@@ -6412,7 +8761,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "SG"
@@ -6466,7 +8815,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "CH"
@@ -6520,7 +8869,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "BD"
@@ -6574,7 +8923,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "CN"
@@ -6628,7 +8977,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "IN"
@@ -6682,7 +9031,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "JP"
@@ -6736,7 +9085,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "TH"
@@ -6790,7 +9139,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -6842,7 +9191,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "TW"
@@ -6896,7 +9245,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [
      "KH"
@@ -6950,7 +9299,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-23T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-05T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7002,7 +9351,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-06T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7054,7 +9403,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-08T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7106,7 +9455,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-09T00:00:00Z",
     "countries": [
      "CN"
@@ -7160,7 +9509,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-09T00:00:00Z",
     "countries": [
      "CN"
@@ -7214,7 +9563,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-09T00:00:00Z",
     "countries": [
      "US",
@@ -7269,7 +9618,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-10T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7321,7 +9670,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-10T00:00:00Z",
     "countries": [
      "US",
@@ -7376,7 +9725,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-30T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-15T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7428,7 +9777,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-20T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-19T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7480,7 +9829,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-23T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-21T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7532,7 +9881,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-27T00:00:00Z",
     "countries": [
      "US"
@@ -7586,7 +9935,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-08T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-27T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -7638,7 +9987,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "LY"
@@ -7692,7 +10041,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "AF"
@@ -7746,7 +10095,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "PK"
@@ -7800,7 +10149,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "UA"
@@ -7854,7 +10203,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "SD"
@@ -7908,7 +10257,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-01-31T00:00:00Z",
     "countries": [
      "RU"
@@ -7950,334 +10299,6 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
-    "id": "verdict:calendar:2027-01-31-easa-czib-2026-04",
-    "program": "verdict",
-    "title": "Scheduled 2027-01-31: EASA conflict-zone bulletin CZIB-2026-04-R3 (airspace of Iran) expires unless renewed",
-    "kind": "observation",
-    "tier": "routine",
-    "status": "actual",
-    "msg_type": "new",
-    "human_review": "full",
-    "us_person_data": "none",
-    "status_class": "reported",
-    "product_category": "current",
-    "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
-    "valid_until": "2027-01-31T00:00:00Z",
-    "countries": [
-     "IR"
-    ],
-    "requirement_ids": [
-     "VD-PIR-1"
-    ],
-    "method_version": "verdict-calendar-1.0",
-    "precision_class": "none",
-    "visual": {
-     "type": "page",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
-    },
-    "sources": [
-     {
-      "id": "2027-01-31-easa-czib-2026-04",
-      "publisher": "EASA",
-      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-      "licence": "public",
-      "descriptor": "CZIB-2026-04-R3, valid until 2027-01-31 (read by Cordon)",
-      "accessed_at": "2026-11-16T00:00:00Z"
-     }
-    ],
-    "event": {
-     "kind": "bulletin_expiry",
-     "date": "2027-01-31",
-     "at": null,
-     "verified": true,
-     "forecast_ids": [],
-     "note": null,
-     "occurred": false,
-     "origin": "cordon",
-     "ref": "CZIB-2026-04"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": null,
-   "properties": {
-    "contract": "tic-feed/2",
-    "id": "verdict:calendar:2027-01-31-easa-czib-2026-05",
-    "program": "verdict",
-    "title": "Scheduled 2027-01-31: EASA conflict-zone bulletin CZIB-2026-05-R3 (airspace of Iraq) expires unless renewed",
-    "kind": "observation",
-    "tier": "routine",
-    "status": "actual",
-    "msg_type": "new",
-    "human_review": "full",
-    "us_person_data": "none",
-    "status_class": "reported",
-    "product_category": "current",
-    "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
-    "valid_until": "2027-01-31T00:00:00Z",
-    "countries": [
-     "IQ"
-    ],
-    "requirement_ids": [
-     "VD-PIR-1"
-    ],
-    "method_version": "verdict-calendar-1.0",
-    "precision_class": "none",
-    "visual": {
-     "type": "page",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
-    },
-    "sources": [
-     {
-      "id": "2027-01-31-easa-czib-2026-05",
-      "publisher": "EASA",
-      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-      "licence": "public",
-      "descriptor": "CZIB-2026-05-R3, valid until 2027-01-31 (read by Cordon)",
-      "accessed_at": "2026-11-16T00:00:00Z"
-     }
-    ],
-    "event": {
-     "kind": "bulletin_expiry",
-     "date": "2027-01-31",
-     "at": null,
-     "verified": true,
-     "forecast_ids": [],
-     "note": null,
-     "occurred": false,
-     "origin": "cordon",
-     "ref": "CZIB-2026-05"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": null,
-   "properties": {
-    "contract": "tic-feed/2",
-    "id": "verdict:calendar:2027-01-31-easa-czib-2026-06",
-    "program": "verdict",
-    "title": "Scheduled 2027-01-31: EASA conflict-zone bulletin CZIB-2026-06-R3 (airspace of Lebanon) expires unless renewed",
-    "kind": "observation",
-    "tier": "routine",
-    "status": "actual",
-    "msg_type": "new",
-    "human_review": "full",
-    "us_person_data": "none",
-    "status_class": "reported",
-    "product_category": "current",
-    "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
-    "valid_until": "2027-01-31T00:00:00Z",
-    "countries": [
-     "LB"
-    ],
-    "requirement_ids": [
-     "VD-PIR-1"
-    ],
-    "method_version": "verdict-calendar-1.0",
-    "precision_class": "none",
-    "visual": {
-     "type": "page",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
-    },
-    "sources": [
-     {
-      "id": "2027-01-31-easa-czib-2026-06",
-      "publisher": "EASA",
-      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-      "licence": "public",
-      "descriptor": "CZIB-2026-06-R3, valid until 2027-01-31 (read by Cordon)",
-      "accessed_at": "2026-11-16T00:00:00Z"
-     }
-    ],
-    "event": {
-     "kind": "bulletin_expiry",
-     "date": "2027-01-31",
-     "at": null,
-     "verified": true,
-     "forecast_ids": [],
-     "note": null,
-     "occurred": false,
-     "origin": "cordon",
-     "ref": "CZIB-2026-06"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": null,
-   "properties": {
-    "contract": "tic-feed/2",
-    "id": "verdict:calendar:2027-01-31-easa-czib-2026-07",
-    "program": "verdict",
-    "title": "Scheduled 2027-01-31: EASA conflict-zone bulletin CZIB-2026-07R4 (airspace of the Persian Gulf and Gulf of Oman) expires unless renewed",
-    "kind": "observation",
-    "tier": "routine",
-    "status": "actual",
-    "msg_type": "new",
-    "human_review": "full",
-    "us_person_data": "none",
-    "status_class": "reported",
-    "product_category": "current",
-    "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
-    "valid_until": "2027-01-31T00:00:00Z",
-    "countries": [
-     "BH",
-     "KW",
-     "QA",
-     "OM",
-     "AE"
-    ],
-    "requirement_ids": [
-     "VD-PIR-1"
-    ],
-    "method_version": "verdict-calendar-1.0",
-    "precision_class": "none",
-    "visual": {
-     "type": "page",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
-    },
-    "sources": [
-     {
-      "id": "2027-01-31-easa-czib-2026-07",
-      "publisher": "EASA",
-      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-      "licence": "public",
-      "descriptor": "CZIB-2026-07R4, valid until 2027-01-31 (read by Cordon)",
-      "accessed_at": "2026-11-16T00:00:00Z"
-     }
-    ],
-    "event": {
-     "kind": "bulletin_expiry",
-     "date": "2027-01-31",
-     "at": null,
-     "verified": true,
-     "forecast_ids": [],
-     "note": null,
-     "occurred": false,
-     "origin": "cordon",
-     "ref": "CZIB-2026-07"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": null,
-   "properties": {
-    "contract": "tic-feed/2",
-    "id": "verdict:calendar:2027-01-31-easa-czib-2026-08",
-    "program": "verdict",
-    "title": "Scheduled 2027-01-31: EASA conflict-zone bulletin CZIB-2026-08-R4 (airspace of Jordan) expires unless renewed",
-    "kind": "observation",
-    "tier": "routine",
-    "status": "actual",
-    "msg_type": "new",
-    "human_review": "full",
-    "us_person_data": "none",
-    "status_class": "reported",
-    "product_category": "current",
-    "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
-    "valid_until": "2027-01-31T00:00:00Z",
-    "countries": [
-     "JO"
-    ],
-    "requirement_ids": [
-     "VD-PIR-1"
-    ],
-    "method_version": "verdict-calendar-1.0",
-    "precision_class": "none",
-    "visual": {
-     "type": "page",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
-    },
-    "sources": [
-     {
-      "id": "2027-01-31-easa-czib-2026-08",
-      "publisher": "EASA",
-      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-      "licence": "public",
-      "descriptor": "CZIB-2026-08-R4, valid until 2027-01-31 (read by Cordon)",
-      "accessed_at": "2026-11-16T00:00:00Z"
-     }
-    ],
-    "event": {
-     "kind": "bulletin_expiry",
-     "date": "2027-01-31",
-     "at": null,
-     "verified": true,
-     "forecast_ids": [],
-     "note": null,
-     "occurred": false,
-     "origin": "cordon",
-     "ref": "CZIB-2026-08"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": null,
-   "properties": {
-    "contract": "tic-feed/2",
-    "id": "verdict:calendar:2027-01-31-easa-czib-2026-09",
-    "program": "verdict",
-    "title": "Scheduled 2027-01-31: EASA conflict-zone bulletin CZIB-2026-09-R2 (airspace of Saudi Arabia) expires unless renewed",
-    "kind": "observation",
-    "tier": "routine",
-    "status": "actual",
-    "msg_type": "new",
-    "human_review": "full",
-    "us_person_data": "none",
-    "status_class": "reported",
-    "product_category": "current",
-    "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
-    "valid_until": "2027-01-31T00:00:00Z",
-    "countries": [
-     "SA"
-    ],
-    "requirement_ids": [
-     "VD-PIR-1"
-    ],
-    "method_version": "verdict-calendar-1.0",
-    "precision_class": "none",
-    "visual": {
-     "type": "page",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
-    },
-    "sources": [
-     {
-      "id": "2027-01-31-easa-czib-2026-09",
-      "publisher": "EASA",
-      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-      "licence": "public",
-      "descriptor": "CZIB-2026-09-R2, valid until 2027-01-31 (read by Cordon)",
-      "accessed_at": "2026-11-16T00:00:00Z"
-     }
-    ],
-    "event": {
-     "kind": "bulletin_expiry",
-     "date": "2027-01-31",
-     "at": null,
-     "verified": true,
-     "forecast_ids": [],
-     "note": null,
-     "occurred": false,
-     "origin": "cordon",
-     "ref": "CZIB-2026-09"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": null,
-   "properties": {
-    "contract": "tic-feed/2",
     "id": "verdict:calendar:2027-02-04-ecb-decision",
     "program": "verdict",
     "title": "Scheduled 2027-02-04: ECB Governing Council monetary policy decision",
@@ -8290,7 +10311,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-02-04T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8342,7 +10363,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-02-04T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8394,7 +10415,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-02-07T00:00:00Z",
     "countries": [
      "CM"
@@ -8448,7 +10469,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-02-16T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8500,7 +10521,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-22T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-02-19T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8552,7 +10573,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-03-05T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8604,7 +10625,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-03-17T00:00:00Z",
     "countries": [
      "US"
@@ -8658,7 +10679,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-03-18T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8710,7 +10731,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-04-02T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8762,7 +10783,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-04-18T00:00:00Z",
     "countries": [
      "FR"
@@ -8804,58 +10825,6 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
-    "id": "verdict:calendar:2027-04-26-fr-2026-22385",
-    "program": "verdict",
-    "title": "Scheduled 2027-04-26: President: Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States (counted from its signing date)",
-    "kind": "observation",
-    "tier": "routine",
-    "status": "actual",
-    "msg_type": "new",
-    "human_review": "full",
-    "us_person_data": "none",
-    "status_class": "reported",
-    "product_category": "current",
-    "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
-    "valid_until": "2027-04-26T00:00:00Z",
-    "countries": [],
-    "requirement_ids": [
-     "VD-PIR-1"
-    ],
-    "method_version": "verdict-calendar-1.0",
-    "precision_class": "none",
-    "visual": {
-     "type": "page",
-     "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united"
-    },
-    "sources": [
-     {
-      "id": "2027-04-26-fr-2026-22385",
-      "publisher": "US Federal Register (presidential documents)",
-      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united",
-      "licence": "public",
-      "descriptor": "President: Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States (counted from its signing date)",
-      "accessed_at": "2026-11-16T00:00:00Z"
-     }
-    ],
-    "event": {
-     "kind": "rule_date",
-     "date": "2027-04-26",
-     "at": null,
-     "verified": true,
-     "forecast_ids": [],
-     "note": null,
-     "occurred": false,
-     "origin": "headwind",
-     "ref": "2026-22385"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": null,
-   "properties": {
-    "contract": "tic-feed/2",
     "id": "verdict:calendar:2027-04-28-fomc-decision",
     "program": "verdict",
     "title": "Scheduled 2027-04-28: Federal Reserve FOMC rate decision",
@@ -8868,7 +10837,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-04-28T00:00:00Z",
     "countries": [
      "US"
@@ -8922,7 +10891,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-15T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-04-29T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -8974,7 +10943,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-04-30T00:00:00Z",
     "countries": [
      "ML"
@@ -9016,60 +10985,6 @@
    "geometry": null,
    "properties": {
     "contract": "tic-feed/2",
-    "id": "verdict:calendar:2027-04-30-easa-czib-2017-03",
-    "program": "verdict",
-    "title": "Scheduled 2027-04-30: EASA conflict-zone bulletin CZIB-2017-03R21 (airspace of Syria) expires unless renewed",
-    "kind": "observation",
-    "tier": "routine",
-    "status": "actual",
-    "msg_type": "new",
-    "human_review": "full",
-    "us_person_data": "none",
-    "status_class": "reported",
-    "product_category": "current",
-    "data_as_of": "2026-11-16T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
-    "valid_until": "2027-04-30T00:00:00Z",
-    "countries": [
-     "SY"
-    ],
-    "requirement_ids": [
-     "VD-PIR-1"
-    ],
-    "method_version": "verdict-calendar-1.0",
-    "precision_class": "none",
-    "visual": {
-     "type": "page",
-     "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs"
-    },
-    "sources": [
-     {
-      "id": "2027-04-30-easa-czib-2017-03",
-      "publisher": "EASA",
-      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-      "licence": "public",
-      "descriptor": "CZIB-2017-03R21, valid until 2027-04-30 (read by Cordon)",
-      "accessed_at": "2026-11-16T00:00:00Z"
-     }
-    ],
-    "event": {
-     "kind": "bulletin_expiry",
-     "date": "2027-04-30",
-     "at": null,
-     "verified": true,
-     "forecast_ids": [],
-     "note": null,
-     "occurred": false,
-     "origin": "cordon",
-     "ref": "CZIB-2017-03"
-    }
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": null,
-   "properties": {
-    "contract": "tic-feed/2",
     "id": "verdict:calendar:2027-04-30-easa-czib-2017-05",
     "program": "verdict",
     "title": "Scheduled 2027-04-30: EASA conflict-zone bulletin CZIB-2017-05R20 (airspace of Somalia) expires unless renewed",
@@ -9082,7 +10997,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-04-30T00:00:00Z",
     "countries": [
      "SO"
@@ -9136,7 +11051,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-10-31T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-04-30T00:00:00Z",
     "countries": [
      "YE"
@@ -9190,7 +11105,7 @@
     "status_class": "claimed",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-05-02T00:00:00Z",
     "countries": [
      "FR"
@@ -9244,7 +11159,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-04T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-05-07T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -9296,7 +11211,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-22T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-06-01T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -9348,7 +11263,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-06T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-06-04T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -9400,7 +11315,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-11T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-06-09T00:00:00Z",
     "countries": [
      "US"
@@ -9454,7 +11369,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-12T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-06-10T00:00:00Z",
     "countries": [],
     "requirement_ids": [
@@ -9506,7 +11421,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-12-07T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-08-15T00:00:00Z",
     "countries": [
      "LY"
@@ -9560,7 +11475,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-09-11T00:00:00Z",
     "countries": [
      "PS"
@@ -9614,7 +11529,7 @@
     "status_class": "reported",
     "product_category": "current",
     "data_as_of": "2026-11-18T00:00:00Z",
-    "published_at": "2026-12-31T00:00:00Z",
+    "published_at": "2027-01-02T00:00:00Z",
     "valid_until": "2027-09-11T00:00:00Z",
     "countries": [
      "PS"

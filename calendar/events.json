@@ -1972,6 +1972,240 @@
       "added": "2026-12-06"
     },
     {
+      "id": "2027-01-01-faaprn-kicz-a0001-27-new",
+      "date": "2027-01-01",
+      "title": "Cuba: FAA listed KICZ NOTAM A0001/27 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0001-27",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-faaprn-kicz-a0001-27-removed",
+      "date": "2027-01-01",
+      "title": "Cuba: FAA withdrew KICZ NOTAM A0001/27 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0001-27",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-faaprn-kicz-a0064-26-new",
+      "date": "2027-01-01",
+      "title": "Cuba: FAA listed KICZ NOTAM A0064/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0064-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-faaprn-kicz-a0064-26-removed",
+      "date": "2027-01-01",
+      "title": "Cuba: FAA withdrew KICZ NOTAM A0064/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0064-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-fcdo-bahrain-alert",
+      "date": "2027-01-01",
+      "title": "Bahrain: UK FCDO advice changed from \"no advice against travel\" to \"advises against all but essential travel to the whole country\"",
+      "kind": "advisory_change",
+      "countries": [
+        "BH"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/bahrain",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "bahrain",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-fcdo-israel-alert",
+      "date": "2027-01-01",
+      "title": "Israel: UK FCDO advice changed from \"advises against all travel to parts and all but essential travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+      "kind": "advisory_change",
+      "countries": [
+        "IL"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/israel",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "israel",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-fcdo-jordan-alert",
+      "date": "2027-01-01",
+      "title": "Jordan: UK FCDO advice changed from \"advises against all travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+      "kind": "advisory_change",
+      "countries": [
+        "JO"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/jordan",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "jordan",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-fcdo-kuwait-alert",
+      "date": "2027-01-01",
+      "title": "Kuwait: UK FCDO advice changed from \"no advice against travel\" to \"advises against all but essential travel to the whole country\"",
+      "kind": "advisory_change",
+      "countries": [
+        "KW"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/kuwait",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "kuwait",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-fcdo-lebanon-alert",
+      "date": "2027-01-01",
+      "title": "Lebanon: UK FCDO advice changed from \"advises against all travel to parts and all but essential travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+      "kind": "advisory_change",
+      "countries": [
+        "LB"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "lebanon",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-fcdo-palestine-alert",
+      "date": "2027-01-01",
+      "title": "Palestine: UK FCDO advice changed from \"advises against all travel to parts and all but essential travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+      "kind": "advisory_change",
+      "countries": [
+        "PS"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/palestine",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "palestine",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-fcdo-qatar-alert",
+      "date": "2027-01-01",
+      "title": "Qatar: UK FCDO advice changed from \"no advice against travel\" to \"advises against all but essential travel to the whole country\"",
+      "kind": "advisory_change",
+      "countries": [
+        "QA"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/qatar",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "qatar",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-fcdo-saudi-arabia-alert",
+      "date": "2027-01-01",
+      "title": "Saudi Arabia: UK FCDO advice changed from \"advises against all travel to parts and all but essential travel to parts\" to \"advises against all but essential travel to the whole country and all travel to parts\"",
+      "kind": "advisory_change",
+      "countries": [
+        "SA"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "saudi-arabia",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-01-fcdo-united-arab-emirates-alert",
+      "date": "2027-01-01",
+      "title": "United Arab Emirates: UK FCDO advice changed from \"no advice against travel\" to \"advises against all but essential travel to the whole country\"",
+      "kind": "advisory_change",
+      "countries": [
+        "AE"
+      ],
+      "source": {
+        "publisher": "UK Foreign, Commonwealth & Development Office (FCDO)",
+        "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "united-arab-emirates",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
       "id": "2027-01-01-fr-2026-25497",
       "date": "2027-01-01",
       "title": "USTR: Determination of Trade Surplus in Certain Sugar and Syrup Goods and Sugar-Containing Products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama (date named in the rule)",
@@ -1998,6 +2232,544 @@
       "added": "2026-12-15"
     },
     {
+      "id": "2027-01-01-state-bh-level",
+      "date": "2027-01-01",
+      "title": "Bahrain: US travel advisory raised from level 3 to 4",
+      "kind": "advisory_change",
+      "countries": [
+        "BH"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "BH",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-easa-czib-2017-03-status",
+      "date": "2027-01-02",
+      "title": "Airspace of Syria: EASA withdrew conflict-zone bulletin CZIB-2017-03R21",
+      "kind": "advisory_change",
+      "countries": [
+        "SY"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CZIB-2017-03",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-easa-czib-2026-04-status",
+      "date": "2027-01-02",
+      "title": "Airspace of Iran: EASA withdrew conflict-zone bulletin CZIB-2026-04-R3",
+      "kind": "advisory_change",
+      "countries": [
+        "IR"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CZIB-2026-04",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-easa-czib-2026-05-status",
+      "date": "2027-01-02",
+      "title": "Airspace of Iraq: EASA withdrew conflict-zone bulletin CZIB-2026-05-R3",
+      "kind": "advisory_change",
+      "countries": [
+        "IQ"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CZIB-2026-05",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-easa-czib-2026-06-status",
+      "date": "2027-01-02",
+      "title": "Airspace of Lebanon: EASA withdrew conflict-zone bulletin CZIB-2026-06-R3",
+      "kind": "advisory_change",
+      "countries": [
+        "LB"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CZIB-2026-06",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-easa-czib-2026-07-status",
+      "date": "2027-01-02",
+      "title": "Airspace of the Persian Gulf and Gulf of Oman: EASA withdrew conflict-zone bulletin CZIB-2026-07R4",
+      "kind": "advisory_change",
+      "countries": [
+        "BH",
+        "KW",
+        "QA",
+        "OM",
+        "AE"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CZIB-2026-07",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-easa-czib-2026-08-status",
+      "date": "2027-01-02",
+      "title": "Airspace of Jordan: EASA withdrew conflict-zone bulletin CZIB-2026-08-R4",
+      "kind": "advisory_change",
+      "countries": [
+        "JO"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CZIB-2026-08",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-easa-czib-2026-09-status",
+      "date": "2027-01-02",
+      "title": "Airspace of Saudi Arabia: EASA withdrew conflict-zone bulletin CZIB-2026-09-R2",
+      "kind": "advisory_change",
+      "countries": [
+        "SA"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CZIB-2026-09",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-easa-czib-2027-01-new",
+      "date": "2027-01-02",
+      "title": "Airspace of the Middle East: EASA issued conflict-zone bulletin CZIB-2027-01",
+      "kind": "advisory_change",
+      "countries": [
+        "BH",
+        "IR",
+        "IQ",
+        "IL",
+        "JO",
+        "KW",
+        "LB",
+        "OM",
+        "QA",
+        "AE",
+        "SA",
+        "SY"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "CZIB-2027-01",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-faaprn-kicz-a0001-27-new",
+      "date": "2027-01-02",
+      "title": "Cuba: FAA listed KICZ NOTAM A0001/27 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0001-27",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-faaprn-kicz-a0064-26-removed",
+      "date": "2027-01-02",
+      "title": "Cuba: FAA withdrew KICZ NOTAM A0064/26 (prohibition) for US operators",
+      "kind": "advisory_change",
+      "countries": [
+        "CU"
+      ],
+      "source": {
+        "publisher": "US Federal Aviation Administration (FAA)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions#cuba",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KICZ-A0064-26",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-netherlands-isr-regional",
+      "date": "2027-01-02",
+      "title": "Israel: Netherlands changed the colours in force in some areas (yellow, red to red)",
+      "kind": "advisory_change",
+      "countries": [
+        "IL"
+      ],
+      "source": {
+        "publisher": "Ministry of Foreign Affairs of the Netherlands (Nederland Wereldwijd)",
+        "url": "https://www.nederlandwereldwijd.nl/reisadvies/israel",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "ISR",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-netherlands-pse-regional",
+      "date": "2027-01-02",
+      "title": "Palestine: Netherlands changed the colours in force in some areas (yellow, orange, red to red)",
+      "kind": "advisory_change",
+      "countries": [
+        "PS"
+      ],
+      "source": {
+        "publisher": "Ministry of Foreign Affairs of the Netherlands (Nederland Wereldwijd)",
+        "url": "https://www.nederlandwereldwijd.nl/reisadvies/palestijnse-gebieden",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "PSE",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-ae-level",
+      "date": "2027-01-02",
+      "title": "United Arab Emirates: New Zealand SafeTravel advice raised from \"Exercise increased caution\" to \"Do not travel\"",
+      "kind": "advisory_change",
+      "countries": [
+        "AE"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "AE",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-ae-regional",
+      "date": "2027-01-02",
+      "title": "United Arab Emirates: New Zealand SafeTravel removed its note on other levels in some areas (was: \"with higher advice levels in some areas\")",
+      "kind": "advisory_change",
+      "countries": [
+        "AE"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/united-arab-emirates",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "AE",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-bh-level",
+      "date": "2027-01-02",
+      "title": "Bahrain: New Zealand SafeTravel advice raised from \"Avoid non-essential travel\" to \"Do not travel\"",
+      "kind": "advisory_change",
+      "countries": [
+        "BH"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/bahrain",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "BH",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-il-level",
+      "date": "2027-01-02",
+      "title": "Israel and the Occupied Palestinian Territories: New Zealand SafeTravel advice raised from \"Avoid non-essential travel\" to \"Do not travel\"",
+      "kind": "advisory_change",
+      "countries": [
+        "IL",
+        "PS"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/israel-and-the-occupied-palestinian-territories",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "IL",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-jo-level",
+      "date": "2027-01-02",
+      "title": "Jordan: New Zealand SafeTravel advice raised from \"Exercise increased caution\" to \"Do not travel\"",
+      "kind": "advisory_change",
+      "countries": [
+        "JO"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/jordan",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "JO",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-jo-regional",
+      "date": "2027-01-02",
+      "title": "Jordan: New Zealand SafeTravel removed its note on other levels in some areas (was: \"with higher advice levels in some areas\")",
+      "kind": "advisory_change",
+      "countries": [
+        "JO"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/jordan",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "JO",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-kw-level",
+      "date": "2027-01-02",
+      "title": "Kuwait: New Zealand SafeTravel advice raised from \"Avoid non-essential travel\" to \"Do not travel\"",
+      "kind": "advisory_change",
+      "countries": [
+        "KW"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/kuwait",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "KW",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-om-level",
+      "date": "2027-01-02",
+      "title": "Oman: New Zealand SafeTravel advice raised from \"Exercise increased caution\" to \"Do not travel\"",
+      "kind": "advisory_change",
+      "countries": [
+        "OM"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/oman",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "OM",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-qa-level",
+      "date": "2027-01-02",
+      "title": "Qatar: New Zealand SafeTravel advice raised from \"Exercise increased caution\" to \"Do not travel\"",
+      "kind": "advisory_change",
+      "countries": [
+        "QA"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/qatar",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "QA",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-safetravel-qa-regional",
+      "date": "2027-01-02",
+      "title": "Qatar: New Zealand SafeTravel removed its note on other levels in some areas (was: \"with higher advice levels in some areas\")",
+      "kind": "advisory_change",
+      "countries": [
+        "QA"
+      ],
+      "source": {
+        "publisher": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+        "url": "https://www.safetravel.govt.nz/destinations/qatar",
+        "descriptor": "Change detected by Cordon between two of its reads"
+      },
+      "ref": "QA",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-state-ae-level",
+      "date": "2027-01-02",
+      "title": "United Arab Emirates: US travel advisory raised from level 3 to 4",
+      "kind": "advisory_change",
+      "countries": [
+        "AE"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "AE",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-state-jo-level",
+      "date": "2027-01-02",
+      "title": "Jordan: US travel advisory raised from level 3 to 4",
+      "kind": "advisory_change",
+      "countries": [
+        "JO"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "JO",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-state-kw-level",
+      "date": "2027-01-02",
+      "title": "Kuwait: US travel advisory raised from level 3 to 4",
+      "kind": "advisory_change",
+      "countries": [
+        "KW"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kwt.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "KW",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-state-om-level",
+      "date": "2027-01-02",
+      "title": "Oman: US travel advisory raised from level 3 to 4",
+      "kind": "advisory_change",
+      "countries": [
+        "OM"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "OM",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-state-qa-level",
+      "date": "2027-01-02",
+      "title": "Qatar: US travel advisory raised from level 3 to 4",
+      "kind": "advisory_change",
+      "countries": [
+        "QA"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.qat.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "QA",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-state-sa-level",
+      "date": "2027-01-02",
+      "title": "Saudi Arabia: US travel advisory raised from level 3 to 4",
+      "kind": "advisory_change",
+      "countries": [
+        "SA"
+      ],
+      "source": {
+        "publisher": "US Department of State",
+        "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html",
+        "descriptor": "Travel advisory change detected by Cordon"
+      },
+      "ref": "SA",
+      "origin": "cordon",
+      "occurred": true,
+      "added": "2027-01-02"
+    },
+    {
       "id": "2027-01-04-easa-czib-2026-10",
       "date": "2027-01-04",
       "title": "EASA conflict-zone bulletin CZIB-2026-10 (airspace of Cuba) expires unless renewed",
@@ -2013,6 +2785,34 @@
       "ref": "CZIB-2026-10",
       "origin": "cordon",
       "added": "2026-12-28"
+    },
+    {
+      "id": "2027-01-04-easa-czib-2027-01",
+      "date": "2027-01-04",
+      "title": "EASA conflict-zone bulletin CZIB-2027-01 (airspace of the Middle East) expires unless renewed",
+      "kind": "bulletin_expiry",
+      "countries": [
+        "BH",
+        "IR",
+        "IQ",
+        "IL",
+        "JO",
+        "KW",
+        "LB",
+        "OM",
+        "QA",
+        "AE",
+        "SA",
+        "SY"
+      ],
+      "source": {
+        "publisher": "EASA",
+        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+        "descriptor": "CZIB-2027-01, valid until 2027-01-04 (read by Cordon)"
+      },
+      "ref": "CZIB-2027-01",
+      "origin": "cordon",
+      "added": "2027-01-02"
     },
     {
       "id": "2027-01-05-fr-2026-24542",
@@ -2533,112 +3333,6 @@
       "added": "2026-10-31"
     },
     {
-      "id": "2027-01-31-easa-czib-2026-04",
-      "date": "2027-01-31",
-      "title": "EASA conflict-zone bulletin CZIB-2026-04-R3 (airspace of Iran) expires unless renewed",
-      "kind": "bulletin_expiry",
-      "countries": [
-        "IR"
-      ],
-      "source": {
-        "publisher": "EASA",
-        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-        "descriptor": "CZIB-2026-04-R3, valid until 2027-01-31 (read by Cordon)"
-      },
-      "ref": "CZIB-2026-04",
-      "origin": "cordon",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "2027-01-31-easa-czib-2026-05",
-      "date": "2027-01-31",
-      "title": "EASA conflict-zone bulletin CZIB-2026-05-R3 (airspace of Iraq) expires unless renewed",
-      "kind": "bulletin_expiry",
-      "countries": [
-        "IQ"
-      ],
-      "source": {
-        "publisher": "EASA",
-        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-        "descriptor": "CZIB-2026-05-R3, valid until 2027-01-31 (read by Cordon)"
-      },
-      "ref": "CZIB-2026-05",
-      "origin": "cordon",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "2027-01-31-easa-czib-2026-06",
-      "date": "2027-01-31",
-      "title": "EASA conflict-zone bulletin CZIB-2026-06-R3 (airspace of Lebanon) expires unless renewed",
-      "kind": "bulletin_expiry",
-      "countries": [
-        "LB"
-      ],
-      "source": {
-        "publisher": "EASA",
-        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-        "descriptor": "CZIB-2026-06-R3, valid until 2027-01-31 (read by Cordon)"
-      },
-      "ref": "CZIB-2026-06",
-      "origin": "cordon",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "2027-01-31-easa-czib-2026-07",
-      "date": "2027-01-31",
-      "title": "EASA conflict-zone bulletin CZIB-2026-07R4 (airspace of the Persian Gulf and Gulf of Oman) expires unless renewed",
-      "kind": "bulletin_expiry",
-      "countries": [
-        "BH",
-        "KW",
-        "QA",
-        "OM",
-        "AE"
-      ],
-      "source": {
-        "publisher": "EASA",
-        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-        "descriptor": "CZIB-2026-07R4, valid until 2027-01-31 (read by Cordon)"
-      },
-      "ref": "CZIB-2026-07",
-      "origin": "cordon",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "2027-01-31-easa-czib-2026-08",
-      "date": "2027-01-31",
-      "title": "EASA conflict-zone bulletin CZIB-2026-08-R4 (airspace of Jordan) expires unless renewed",
-      "kind": "bulletin_expiry",
-      "countries": [
-        "JO"
-      ],
-      "source": {
-        "publisher": "EASA",
-        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-        "descriptor": "CZIB-2026-08-R4, valid until 2027-01-31 (read by Cordon)"
-      },
-      "ref": "CZIB-2026-08",
-      "origin": "cordon",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "2027-01-31-easa-czib-2026-09",
-      "date": "2027-01-31",
-      "title": "EASA conflict-zone bulletin CZIB-2026-09-R2 (airspace of Saudi Arabia) expires unless renewed",
-      "kind": "bulletin_expiry",
-      "countries": [
-        "SA"
-      ],
-      "source": {
-        "publisher": "EASA",
-        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-        "descriptor": "CZIB-2026-09-R2, valid until 2027-01-31 (read by Cordon)"
-      },
-      "ref": "CZIB-2026-09",
-      "origin": "cordon",
-      "added": "2026-11-16"
-    },
-    {
       "id": "2027-02-04-ecb-decision",
       "date": "2027-02-04",
       "title": "ECB Governing Council monetary policy decision",
@@ -2789,20 +3483,6 @@
       "added": "2026-11-18"
     },
     {
-      "id": "2027-04-26-fr-2026-22385",
-      "date": "2027-04-26",
-      "title": "President: Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components Into the United States (counted from its signing date)",
-      "kind": "rule_date",
-      "countries": [],
-      "source": {
-        "publisher": "US Federal Register (presidential documents)",
-        "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22385/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united"
-      },
-      "ref": "2026-22385",
-      "origin": "headwind",
-      "added": "2026-11-16"
-    },
-    {
       "id": "2027-04-28-fomc-decision",
       "date": "2027-04-28",
       "title": "Federal Reserve FOMC rate decision",
@@ -2848,23 +3528,6 @@
       "ref": "CZIB-2017-01",
       "origin": "cordon",
       "added": "2026-10-31"
-    },
-    {
-      "id": "2027-04-30-easa-czib-2017-03",
-      "date": "2027-04-30",
-      "title": "EASA conflict-zone bulletin CZIB-2017-03R21 (airspace of Syria) expires unless renewed",
-      "kind": "bulletin_expiry",
-      "countries": [
-        "SY"
-      ],
-      "source": {
-        "publisher": "EASA",
-        "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
-        "descriptor": "CZIB-2017-03R21, valid until 2027-04-30 (read by Cordon)"
-      },
-      "ref": "CZIB-2017-03",
-      "origin": "cordon",
-      "added": "2026-11-16"
     },
     {
       "id": "2027-04-30-easa-czib-2017-05",
